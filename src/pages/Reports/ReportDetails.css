@@ -1,0 +1,1264 @@
+/* =========================================================
+   REPORT DETAILS
+   PART 1 — MODAL / HEADER / CONTENT / TABLE BASE
+========================================================= */
+
+.report-details-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(15, 23, 42, 0.55);
+
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+
+/* =========================================================
+   MAIN MODAL
+========================================================= */
+
+.report-details {
+  position: relative;
+
+  width: min(1450px, 100%);
+  height: min(820px, calc(100vh - 48px));
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+
+  box-shadow:
+    0 30px 80px rgba(15, 23, 42, 0.22),
+    0 10px 30px rgba(15, 23, 42, 0.10);
+}
+
+
+/* =========================================================
+   TOP MULTI COLOUR LINE
+========================================================= */
+
+.report-details::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 4px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb 0%,
+      #7c3aed 25%,
+      #0891b2 50%,
+      #059669 75%,
+      #ea580c 100%
+    );
+
+  z-index: 10;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.report-details-header {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 22px;
+
+  padding: 23px 28px 21px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fbff 0%,
+      #ffffff 55%,
+      #faf7ff 100%
+    );
+
+  border-bottom: 1px solid #e8edf4;
+}
+
+
+/* =========================================================
+   TITLE AREA
+========================================================= */
+
+.report-details-title-area {
+  min-width: 0;
+
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.report-details-icon {
+  width: 54px;
+  height: 54px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+
+  color: #2563eb;
+
+  font-size: 23px;
+
+  box-shadow:
+    0 8px 20px rgba(37, 99, 235, 0.10);
+}
+
+
+/* Employee */
+
+.report-details:has(.report-details-label:first-child) {
+  --details-blue: #2563eb;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.report-details-label {
+  display: inline-block;
+
+  margin-bottom: 4px;
+
+  font-size: 10.5px;
+  font-weight: 800;
+
+  letter-spacing: 1.1px;
+
+  color: #64748b;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.report-details-header h2 {
+  margin: 0;
+
+  font-size: 23px;
+  line-height: 1.25;
+
+  font-weight: 800;
+
+  color: #172033;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.report-details-header p {
+  margin: 5px 0 0;
+
+  font-size: 12.5px;
+  line-height: 1.5;
+
+  color: #64748b;
+}
+
+
+/* =========================================================
+   RECORD COUNT
+========================================================= */
+
+.report-details-count {
+  flex-shrink: 0;
+
+  min-width: 72px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 5px 12px;
+
+  border-left: 1px solid #e2e8f0;
+}
+
+.report-details-count strong {
+  font-size: 20px;
+  line-height: 1;
+
+  font-weight: 850;
+
+  color: #1e293b;
+}
+
+.report-details-count span {
+  margin-top: 5px;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+
+  color: #94a3b8;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+========================================================= */
+
+.report-details-close {
+  width: 40px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+
+  background: #ffffff;
+
+  color: #64748b;
+
+  font-size: 25px;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+}
+
+.report-details-close:hover {
+  background: #fff1f2;
+  border-color: #fecdd3;
+
+  color: #e11d48;
+
+  transform: rotate(4deg);
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.report-details-content {
+  flex: 1;
+  min-height: 0;
+
+  overflow-x: auto;
+  overflow-y: auto;
+
+  background: #f7f9fc;
+
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f1f5f9;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+.report-details-content::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+.report-details-content::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.report-details-content::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #93c5fd,
+      #c4b5fd
+    );
+}
+
+.report-details-content::-webkit-scrollbar-thumb:hover {
+  background:
+    linear-gradient(
+      90deg,
+      #60a5fa,
+      #a78bfa
+    );
+}
+
+
+/* =========================================================
+   TABLE BASE
+========================================================= */
+
+.report-details-table {
+  width: max-content;
+  min-width: 100%;
+
+  table-layout: fixed;
+
+  border-collapse: separate;
+  border-spacing: 0;
+
+  background: #ffffff;
+
+  color: #334155;
+}
+
+
+/* =========================================================
+   TABLE HEADER BASE
+========================================================= */
+
+.report-details-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+
+  height: 57px;
+
+  padding: 0 14px;
+
+  background: #ffffff;
+
+  border-bottom: 2px solid #e2e8f0;
+  border-right: 1px solid #edf1f5;
+
+  text-align: center;
+  vertical-align: middle;
+
+  font-size: 10.5px;
+  font-weight: 850;
+
+  letter-spacing: 0.65px;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.report-details-table thead th:last-child {
+  border-right: none;
+}
+
+
+/* =========================================================
+   BODY ROWS
+========================================================= */
+
+.report-details-table tbody tr {
+  height: 70px;
+
+  background: #ffffff;
+
+  transition:
+    background 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.report-details-table tbody tr:nth-child(even) {
+  background: #fbfcfe;
+}
+
+.report-details-table tbody tr:hover {
+  background: #f4f8ff;
+
+  box-shadow:
+    inset 4px 0 0 #93c5fd;
+}
+
+
+/* =========================================================
+   BODY CELLS
+========================================================= */
+
+.report-details-table tbody td {
+  height: 70px;
+
+  padding: 10px 14px;
+
+  border-bottom: 1px solid #edf1f5;
+  border-right: 1px solid #f1f4f8;
+
+  text-align: center;
+  vertical-align: middle;
+
+  font-size: 12.5px;
+  font-weight: 550;
+
+  color: #475569;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.report-details-table tbody td:last-child {
+  border-right: none;
+}
+
+
+/* =========================================================
+   FORCE ALL CENTER
+========================================================= */
+
+.report-details-table th,
+.report-details-table td {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+
+/* =========================================================
+   PRIMARY CELL
+========================================================= */
+
+.details-primary-cell {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+}
+
+.details-primary-cell strong {
+  display: block;
+
+  max-width: 190px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  font-size: 13px;
+  font-weight: 750;
+
+  color: #1e293b;
+}
+
+.details-primary-cell small {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 3px 8px;
+
+  border-radius: 999px;
+
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+
+  color: #64748b;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   CONTACT CELL
+========================================================= */
+
+.details-contact-cell {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+}
+
+.details-contact-cell span {
+  max-width: 220px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  color: #7c3aed;
+
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.details-contact-cell small {
+  color: #0891b2;
+
+  font-size: 10.5px;
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   REASON
+========================================================= */
+
+.details-reason {
+  display: block;
+
+  max-width: 260px;
+
+  margin: 0 auto;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  color: #64748b;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.details-status {
+  min-width: 82px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  border: 1px solid transparent;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  line-height: 1;
+
+  white-space: nowrap;
+}
+
+/* =========================================================
+   REPORT DETAILS
+   PART 2 — COLUMN WIDTHS / COLOURS / STATUS / FOOTER
+========================================================= */
+
+
+/* =========================================================
+   EMPLOYEE TABLE
+   6 COLUMNS
+========================================================= */
+
+.report-details-table:has(th:nth-child(6):last-child) {
+  width: 1350px;
+  min-width: 1350px;
+}
+
+
+/* Employee column widths */
+
+.report-details-table thead th:nth-child(1),
+.report-details-table tbody td:nth-child(1) {
+  width: 230px;
+}
+
+.report-details-table thead th:nth-child(2),
+.report-details-table tbody td:nth-child(2) {
+  width: 280px;
+}
+
+.report-details-table thead th:nth-child(3),
+.report-details-table tbody td:nth-child(3) {
+  width: 230px;
+}
+
+.report-details-table thead th:nth-child(4),
+.report-details-table tbody td:nth-child(4) {
+  width: 220px;
+}
+
+.report-details-table thead th:nth-child(5),
+.report-details-table tbody td:nth-child(5) {
+  width: 180px;
+}
+
+.report-details-table thead th:nth-child(6),
+.report-details-table tbody td:nth-child(6) {
+  width: 150px;
+}
+
+
+/* =========================================================
+   EMPLOYEE HEADER COLOURS
+========================================================= */
+
+.report-details-table thead th:nth-child(1) {
+  color: #2563eb;
+}
+
+.report-details-table thead th:nth-child(2) {
+  color: #7c3aed;
+}
+
+.report-details-table thead th:nth-child(3) {
+  color: #059669;
+}
+
+.report-details-table thead th:nth-child(4) {
+  color: #4f46e5;
+}
+
+.report-details-table thead th:nth-child(5) {
+  color: #ea580c;
+}
+
+.report-details-table thead th:nth-child(6) {
+  color: #e11d48;
+}
+
+
+/* =========================================================
+   ATTENDANCE TABLE
+   6 COLUMNS
+========================================================= */
+
+.report-details-table:has(th:nth-child(6):last-child) {
+  width: 1100px;
+  min-width: 1100px;
+}
+
+
+/* =========================================================
+   ATTENDANCE HEADER
+========================================================= */
+
+.report-details-table thead th:nth-child(1) {
+  color: #2563eb;
+}
+
+.report-details-table thead th:nth-child(2) {
+  color: #7c3aed;
+}
+
+.report-details-table thead th:nth-child(3) {
+  color: #0891b2;
+}
+
+.report-details-table thead th:nth-child(4) {
+  color: #059669;
+}
+
+.report-details-table thead th:nth-child(5) {
+  color: #ea580c;
+}
+
+.report-details-table thead th:nth-child(6) {
+  color: #e11d48;
+}
+
+
+/* =========================================================
+   LEAVE TABLE
+   7 COLUMNS
+========================================================= */
+
+.report-details-table:has(th:nth-child(7):last-child) {
+  width: 1300px;
+  min-width: 1300px;
+}
+
+
+/* Leave widths */
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(1),
+.report-details-table:has(th:nth-child(7):last-child)
+  td:nth-child(1) {
+  width: 205px;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(2),
+.report-details-table:has(th:nth-child(7):last-child)
+  td:nth-child(2) {
+  width: 145px;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(3),
+.report-details-table:has(th:nth-child(7):last-child)
+  td:nth-child(3) {
+  width: 145px;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(4),
+.report-details-table:has(th:nth-child(7):last-child)
+  td:nth-child(4) {
+  width: 145px;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(5),
+.report-details-table:has(th:nth-child(7):last-child)
+  td:nth-child(5) {
+  width: 280px;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(6),
+.report-details-table:has(th:nth-child(7):last-child)
+  td:nth-child(6) {
+  width: 140px;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(7),
+.report-details-table:has(th:nth-child(7):last-child)
+  td:nth-child(7) {
+  width: 195px;
+}
+
+
+/* =========================================================
+   LEAVE HEADER COLOURS
+========================================================= */
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(1) {
+  color: #2563eb;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(2) {
+  color: #7c3aed;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(3) {
+  color: #0891b2;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(4) {
+  color: #4f46e5;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(5) {
+  color: #ea580c;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(6) {
+  color: #059669;
+}
+
+.report-details-table:has(th:nth-child(7):last-child)
+  th:nth-child(7) {
+  color: #64748b;
+}
+
+
+/* =========================================================
+   PAYROLL TABLE
+   10 COLUMNS
+========================================================= */
+
+.report-details-table:has(th:nth-child(10):last-child) {
+  width: 1505px;
+  min-width: 1505px;
+}
+
+
+/* Payroll widths */
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(1),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(1) {
+  width: 205px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(2),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(2) {
+  width: 150px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(3),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(3) {
+  width: 165px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(4),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(4) {
+  width: 135px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(5),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(5) {
+  width: 115px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(6),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(6) {
+  width: 125px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(7),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(7) {
+  width: 165px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(8),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(8) {
+  width: 145px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(9),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(9) {
+  width: 165px;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(10),
+.report-details-table:has(th:nth-child(10):last-child)
+  td:nth-child(10) {
+  width: 135px;
+}
+
+
+/* =========================================================
+   PAYROLL HEADER COLOURS
+========================================================= */
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(1) {
+  color: #2563eb;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(2) {
+  color: #7c3aed;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(3) {
+  color: #0891b2;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(4) {
+  color: #64748b;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(5) {
+  color: #059669;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(6) {
+  color: #e11d48;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(7) {
+  color: #ea580c;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(8) {
+  color: #e11d48;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(9) {
+  color: #7c3aed;
+}
+
+.report-details-table:has(th:nth-child(10):last-child)
+  th:nth-child(10) {
+  color: #059669;
+}
+
+
+/* =========================================================
+   STATUS COLOURS
+========================================================= */
+
+.details-status-approved,
+.details-status-present,
+.details-status-active,
+.details-status-paid {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+
+.details-status-pending,
+.details-status-half_day {
+  background: #fffbeb;
+  color: #b45309;
+  border-color: #fde68a;
+}
+
+.details-status-rejected,
+.details-status-absent,
+.details-status-inactive,
+.details-status-failed {
+  background: #fff1f2;
+  color: #be123c;
+  border-color: #fecdd3;
+}
+
+.details-status-on_leave,
+.details-status-leave {
+  background: #f5f3ff;
+  color: #6d28d9;
+  border-color: #ddd6fe;
+}
+
+.details-status-default {
+  background: #f1f5f9;
+  color: #475569;
+  border-color: #e2e8f0;
+}
+
+
+/* =========================================================
+   EMPLOYEE VALUES
+========================================================= */
+
+.report-details-table tbody td:nth-child(1)
+.details-primary-cell strong {
+  color: #2563eb;
+}
+
+.report-details-table tbody td:nth-child(4) {
+  color: #4f46e5;
+  font-weight: 650;
+}
+
+.report-details-table tbody td:nth-child(5) {
+  color: #ea580c;
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   PAYROLL VALUES
+========================================================= */
+
+.details-paid-value {
+  color: #059669 !important;
+  font-weight: 800 !important;
+}
+
+.details-unpaid-value {
+  color: #e11d48 !important;
+  font-weight: 800 !important;
+}
+
+.details-deduction-value {
+  color: #e11d48 !important;
+  font-weight: 800 !important;
+}
+
+.details-net-value {
+  color: #7c3aed !important;
+  font-weight: 850 !important;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.report-details-empty {
+  min-height: 360px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 50px 24px;
+
+  background: #ffffff;
+
+  text-align: center;
+}
+
+.report-details-empty-icon {
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 18px;
+
+  border-radius: 20px;
+
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+
+  color: #2563eb;
+
+  font-size: 30px;
+}
+
+.report-details-empty h3 {
+  margin: 0;
+
+  font-size: 17px;
+  font-weight: 800;
+
+  color: #1e293b;
+}
+
+.report-details-empty p {
+  margin: 7px 0 0;
+
+  font-size: 13px;
+
+  color: #94a3b8;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.report-details-footer {
+  flex-shrink: 0;
+
+  min-height: 66px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 28px;
+
+  background: #ffffff;
+
+  border-top: 1px solid #e8edf4;
+}
+
+.report-details-footer > span {
+  font-size: 12px;
+  font-weight: 600;
+
+  color: #64748b;
+}
+
+.report-details-footer strong {
+  color: #2563eb;
+
+  font-weight: 850;
+}
+
+
+/* =========================================================
+   DONE BUTTON
+========================================================= */
+
+.report-details-done {
+  min-width: 92px;
+  height: 38px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 18px;
+
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+
+  background: #eff6ff;
+
+  color: #2563eb;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.report-details-done:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+
+  color: #ffffff;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .report-details-overlay {
+    padding: 14px;
+  }
+
+  .report-details {
+    height: calc(100vh - 28px);
+    border-radius: 16px;
+  }
+
+  .report-details-header {
+    padding: 20px;
+  }
+
+  .report-details-footer {
+    padding: 11px 20px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .report-details-overlay {
+    padding: 0;
+  }
+
+  .report-details {
+    width: 100%;
+    height: 100vh;
+
+    border-radius: 0;
+  }
+
+  .report-details-header {
+    padding: 17px 16px;
+
+    gap: 12px;
+  }
+
+  .report-details-title-area {
+    gap: 11px;
+  }
+
+  .report-details-icon {
+    width: 44px;
+    height: 44px;
+
+    border-radius: 12px;
+
+    font-size: 19px;
+  }
+
+  .report-details-header h2 {
+    font-size: 18px;
+  }
+
+  .report-details-header p {
+    font-size: 11px;
+  }
+
+  .report-details-count {
+    display: none;
+  }
+
+  .report-details-close {
+    width: 36px;
+    height: 36px;
+  }
+
+  .report-details-table thead th {
+    height: 52px;
+
+    padding: 0 12px;
+
+    font-size: 10px;
+  }
+
+  .report-details-table tbody td {
+    height: 64px;
+
+    padding: 8px 12px;
+
+    font-size: 11.5px;
+  }
+
+  .report-details-footer {
+    padding: 10px 16px;
+  }
+
+}

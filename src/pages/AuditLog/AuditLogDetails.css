@@ -1,0 +1,740 @@
+/* =========================================================
+   P1NOVA ERP
+   AUDIT LOG DETAILS
+   PROFESSIONAL MULTI-COLOR MODAL THEME
+   ========================================================= */
+
+
+/* =========================================================
+   MODAL OVERLAY
+   ========================================================= */
+
+.audit-log-modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 9999;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  background: rgba(15, 23, 42, 0.48);
+
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  animation:
+    auditOverlayIn 0.2s ease;
+}
+
+
+@keyframes auditOverlayIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.audit-log-modal {
+  position: relative;
+
+  width: 100%;
+
+  max-width: 720px;
+
+  max-height: calc(100vh - 48px);
+
+  overflow-y: auto;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 24px 60px rgba(15, 23, 42, 0.20),
+    0 8px 24px rgba(30, 64, 175, 0.10);
+
+  animation:
+    auditModalIn 0.25s ease;
+}
+
+
+@keyframes auditModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* =========================================================
+   TOP MULTI-COLOR ACCENT
+   ========================================================= */
+
+.audit-log-modal::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 4px;
+
+  border-radius: 18px 18px 0 0;
+
+  background: linear-gradient(
+    90deg,
+    #2563eb 0%,
+    #06b6d4 30%,
+    #7c3aed 65%,
+    #059669 100%
+  );
+}
+
+
+/* =========================================================
+   MODAL HEADER
+   ========================================================= */
+
+.audit-log-modal-header {
+  min-height: 100px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 24px 26px;
+
+  box-sizing: border-box;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #f8fbff 100%
+  );
+
+  border-bottom: 1px solid #e8edf4;
+}
+
+
+.audit-log-modal-header h2 {
+  margin: 0;
+
+  color: #172b4d;
+
+  font-size: 22px;
+
+  font-weight: 800;
+
+  letter-spacing: -0.35px;
+}
+
+
+/* Audit icon */
+
+.audit-log-modal-header h2::before {
+  content: "✦";
+
+  width: 38px;
+  height: 38px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-right: 11px;
+
+  vertical-align: -9px;
+
+  border-radius: 11px;
+
+  background: #eff6ff;
+
+  border: 1px solid #dbeafe;
+
+  color: #2563eb;
+
+  font-size: 18px;
+
+  font-weight: 800;
+}
+
+
+.audit-log-modal-header p {
+  margin: 6px 0 0 49px;
+
+  color: #7b8798;
+
+  font-size: 13px;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   CLOSE ICON
+   ========================================================= */
+
+.audit-log-modal-close {
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 10px;
+
+  background: #f8fafc;
+
+  color: #64748b;
+
+  font-size: 23px;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+}
+
+
+.audit-log-modal-close:hover {
+  background: #fff1f2;
+
+  border-color: #fecdd3;
+
+  color: #dc2626;
+
+  transform: rotate(3deg);
+}
+
+
+/* =========================================================
+   DETAILS CONTENT
+   ========================================================= */
+
+.audit-log-details-content {
+  padding: 24px 26px 26px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TOP LOG ID + ACTION
+   ========================================================= */
+
+.audit-log-details-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 22px;
+
+  padding: 16px 18px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #f8fbff 0%,
+    #f9f8ff 100%
+  );
+
+  border: 1px solid #e2e8f0;
+}
+
+
+.audit-log-details-label {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #7b8798;
+
+  font-size: 11px;
+
+  font-weight: 750;
+
+  letter-spacing: 0.45px;
+
+  text-transform: uppercase;
+}
+
+
+.audit-log-details-id {
+  color: #2563eb;
+
+  font-size: 18px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   ACTION BADGES
+   ========================================================= */
+
+.audit-log-action-badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  min-width: 88px;
+
+  padding: 8px 13px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+
+  font-weight: 750;
+}
+
+
+.audit-log-action-dot {
+  width: 8px;
+  height: 8px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* CREATE */
+
+.audit-log-action-badge.create {
+  background: #ecfdf5;
+
+  border: 1px solid #a7f3d0;
+
+  color: #047857;
+}
+
+
+/* UPDATE */
+
+.audit-log-action-badge.update {
+  background: #f5f3ff;
+
+  border: 1px solid #ddd6fe;
+
+  color: #7c3aed;
+}
+
+
+/* DELETE */
+
+.audit-log-action-badge.delete {
+  background: #fff1f2;
+
+  border: 1px solid #fecdd3;
+
+  color: #dc2626;
+}
+
+
+/* REJECT */
+
+.audit-log-action-badge.reject {
+  background: #fff1f2;
+
+  border: 1px solid #fecdd3;
+
+  color: #dc2626;
+}
+
+
+/* LOGIN */
+
+.audit-log-action-badge.login {
+  background: #eff6ff;
+
+  border: 1px solid #bfdbfe;
+
+  color: #2563eb;
+}
+
+
+/* Other / unknown */
+
+.audit-log-action-badge.unknown {
+  background: #f1f5f9;
+
+  border: 1px solid #cbd5e1;
+
+  color: #64748b;
+}
+
+
+/* =========================================================
+   DETAILS GRID
+   ========================================================= */
+
+.audit-log-details-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 13px;
+
+  margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   DETAIL ITEM
+   ========================================================= */
+
+.audit-log-detail-item {
+  min-height: 82px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  padding: 14px 16px;
+
+  box-sizing: border-box;
+
+  border-radius: 11px;
+
+  background: #fbfdff;
+
+  border: 1px solid #e5ebf2;
+
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.audit-log-detail-item:hover {
+  background: #f8fbff;
+
+  border-color: #cfe0fb;
+}
+
+
+.audit-log-detail-label {
+  margin-bottom: 6px;
+
+  color: #7b8798;
+
+  font-size: 10px;
+
+  font-weight: 750;
+
+  letter-spacing: 0.55px;
+
+  text-transform: uppercase;
+}
+
+
+.audit-log-detail-item strong {
+  color: #172b4d;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  line-height: 1.45;
+
+  word-break: break-word;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.audit-log-description-section {
+  width: 100%;
+}
+
+
+.audit-log-description-section
+.audit-log-detail-label {
+  margin-bottom: 8px;
+}
+
+
+.audit-log-description-box {
+  min-height: 88px;
+
+  padding: 15px 17px;
+
+  box-sizing: border-box;
+
+  border-radius: 11px;
+
+  background: linear-gradient(
+    135deg,
+    #f8fbff 0%,
+    #faf9ff 100%
+  );
+
+  border: 1px solid #dfe7f1;
+
+  color: #475467;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+
+  white-space: pre-wrap;
+
+  word-break: break-word;
+}
+
+
+/* =========================================================
+   MODAL FOOTER
+   ========================================================= */
+
+.audit-log-modal-footer {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  padding: 17px 26px;
+
+  box-sizing: border-box;
+
+  background: #fbfcfe;
+
+  border-top: 1px solid #e8edf4;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+   ========================================================= */
+
+.audit-log-close-button {
+  min-width: 90px;
+
+  height: 40px;
+
+  padding: 0 17px;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  border: 1px solid #cbd5e1;
+
+  color: #475569;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+
+.audit-log-close-button:hover {
+  background: #eff6ff;
+
+  border-color: #bfdbfe;
+
+  color: #2563eb;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.audit-log-modal::-webkit-scrollbar {
+  width: 7px;
+}
+
+
+.audit-log-modal::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+
+.audit-log-modal::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+
+  border-radius: 10px;
+}
+
+
+.audit-log-modal::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 700px
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .audit-log-modal-overlay {
+    padding: 16px;
+  }
+
+  .audit-log-modal {
+    max-height: calc(100vh - 32px);
+
+    border-radius: 15px;
+  }
+
+  .audit-log-modal-header {
+    padding: 20px;
+  }
+
+  .audit-log-details-content {
+    padding: 20px;
+  }
+
+  .audit-log-modal-footer {
+    padding: 15px 20px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 560px
+   ========================================================= */
+
+@media (max-width: 560px) {
+
+  .audit-log-modal-header {
+    align-items: flex-start;
+  }
+
+  .audit-log-modal-header h2 {
+    font-size: 19px;
+  }
+
+  .audit-log-modal-header h2::before {
+    width: 34px;
+    height: 34px;
+
+    margin-right: 8px;
+
+    font-size: 16px;
+
+    vertical-align: -8px;
+  }
+
+  .audit-log-modal-header p {
+    margin-left: 0;
+
+    font-size: 12px;
+  }
+
+  .audit-log-details-top {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 12px;
+  }
+
+  .audit-log-details-grid {
+    grid-template-columns: 1fr;
+
+    gap: 10px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 400px
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+  .audit-log-modal-overlay {
+    padding: 8px;
+  }
+
+  .audit-log-modal {
+    max-height: calc(100vh - 16px);
+
+    border-radius: 13px;
+  }
+
+  .audit-log-modal-header {
+    padding: 17px;
+  }
+
+  .audit-log-details-content {
+    padding: 17px;
+  }
+
+  .audit-log-modal-footer {
+    padding: 13px 17px;
+  }
+
+  .audit-log-close-button {
+    width: 100%;
+  }
+
+}

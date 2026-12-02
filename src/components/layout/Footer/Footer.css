@@ -1,0 +1,131 @@
+/* =========================================================
+   ERP FOOTER
+========================================================= */
+
+.erp-footer {
+    width: 100%;
+    background: linear-gradient(135deg,
+            #ffffff 0%,
+            #f8fbff 45%,
+            #f5f3ff 100%);
+    border-top: 1px solid #dbe5f1;
+    padding: 14px 24px;
+    box-shadow:
+        0 -4px 18px rgba(37, 99, 235, 0.05);
+}
+
+/* =========================================================
+   FOOTER CONTENT
+========================================================= */
+
+.erp-footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    font-size: 12px;
+    line-height: 1.5;
+    color: #64748b;
+}
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.erp-footer-brand {
+    font-weight: 800;
+    letter-spacing: 0.35px;
+
+    background: linear-gradient(90deg,
+            #2563eb 0%,
+            #06b6d4 35%,
+            #6366f1 68%,
+            #7c3aed 100%);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    text-shadow:
+        0 1px 8px rgba(37, 99, 235, 0.16);
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.erp-footer-divider {
+    color: #a78bfa;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   COPYRIGHT
+========================================================= */
+
+.erp-footer-copy {
+    font-weight: 600;
+
+    background: linear-gradient(90deg,
+            #64748b 0%,
+            #475569 45%,
+            #0f766e 100%);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+
+/* =========================================================
+   VERSION — GREEN CAPSULE
+========================================================= */
+
+.erp-footer-version {
+    margin-left: 4px;
+    padding: 5px 11px;
+
+    border: 1px solid #86efac;
+    border-radius: 999px;
+
+    background: linear-gradient(135deg,
+            #ecfdf5 0%,
+            #dcfce7 50%,
+            #d1fae5 100%);
+
+    color: #047857;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 0.2px;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.95),
+        0 3px 12px rgba(16, 185, 129, 0.14);
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+    .erp-footer {
+        padding: 12px 16px;
+    }
+
+    .erp-footer-content {
+        gap: 6px 8px;
+        text-align: center;
+    }
+
+    .erp-footer-divider {
+        display: none;
+    }
+
+    .erp-footer-version {
+        margin-left: 0;
+    }
+}

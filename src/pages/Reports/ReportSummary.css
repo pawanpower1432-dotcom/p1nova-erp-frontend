@@ -1,0 +1,651 @@
+/* =========================================================
+   REPORT SUMMARY
+========================================================= */
+
+.report-summary {
+  width: 100%;
+  margin-top: 28px;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.report-summary-heading {
+  position: relative;
+  padding: 4px 4px 20px 20px;
+  border-left: 4px solid #2563eb;
+}
+
+.report-summary-label {
+  display: block;
+  margin-bottom: 7px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.report-summary-heading h2 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.report-summary-heading p {
+  margin: 8px 0 0;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   SUMMARY GRID
+========================================================= */
+
+.report-summary-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+
+/* =========================================================
+   COMMON SUMMARY CARD
+========================================================= */
+
+.report-summary .summary-card {
+  position: relative;
+  min-height: 160px;
+  padding: 22px 22px 20px;
+
+  overflow: hidden;
+
+  border: 1px solid #dbe4f0;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 7px 22px rgba(15, 23, 42, 0.055),
+    0 2px 5px rgba(15, 23, 42, 0.025);
+
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.report-summary .summary-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 30px rgba(15, 23, 42, 0.09),
+    0 3px 8px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================================
+   SOFT BACKGROUND SHAPE
+========================================================= */
+
+.report-summary .summary-card::after {
+  content: "";
+  position: absolute;
+
+  width: 120px;
+  height: 120px;
+
+  right: -35px;
+  bottom: -55px;
+
+  border-radius: 50%;
+
+  opacity: 0.75;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   EMPLOYEES CARD
+========================================================= */
+
+.report-summary .summary-card-employees {
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff 0%,
+      #f8fbff 68%,
+      #edf5ff 100%
+    );
+
+  border-color: #bfdbfe;
+}
+
+.summary-card-employees::after {
+  background: #dbeafe;
+}
+
+.summary-card-employees .summary-card-icon {
+  background: #e8f2ff;
+  color: #2563eb;
+  border-color: #c9defc;
+}
+
+.summary-card-employees .summary-card-label {
+  color: #2563eb;
+}
+
+.summary-card-employees .summary-card-value strong {
+  color: #173f7a;
+}
+
+
+/* =========================================================
+   ATTENDANCE CARD
+========================================================= */
+
+.report-summary .summary-card-attendance {
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff 0%,
+      #f8fffb 68%,
+      #edfff4 100%
+    );
+
+  border-color: #bbebcd;
+}
+
+.summary-card-attendance::after {
+  background: #dcfce7;
+}
+
+.summary-card-attendance .summary-card-icon {
+  background: #e9f9ee;
+  color: #059669;
+  border-color: #c9efd7;
+}
+
+.summary-card-attendance .summary-card-label {
+  color: #059669;
+}
+
+.summary-card-attendance .summary-card-value strong {
+  color: #166534;
+}
+
+
+/* =========================================================
+   LEAVES CARD
+========================================================= */
+
+.report-summary .summary-card-leaves {
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff 0%,
+      #fffaf5 68%,
+      #fff3e5 100%
+    );
+
+  border-color: #fed7aa;
+}
+
+.summary-card-leaves::after {
+  background: #ffedd5;
+}
+
+.summary-card-leaves .summary-card-icon {
+  background: #fff3e4;
+  color: #ea580c;
+  border-color: #feddbb;
+}
+
+.summary-card-leaves .summary-card-label {
+  color: #ea580c;
+}
+
+.summary-card-leaves .summary-card-value strong {
+  color: #9a3412;
+}
+
+
+/* =========================================================
+   PAYROLL CARD
+========================================================= */
+
+.report-summary .summary-card-payroll {
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff 0%,
+      #fbf9ff 68%,
+      #f4efff 100%
+    );
+
+  border-color: #ddd0ff;
+}
+
+.summary-card-payroll::after {
+  background: #ede9fe;
+}
+
+.summary-card-payroll .summary-card-icon {
+  background: #f2edff;
+  color: #6d28d9;
+  border-color: #ddd0ff;
+}
+
+.summary-card-payroll .summary-card-label {
+  color: #6d28d9;
+}
+
+.summary-card-payroll .summary-card-value strong {
+  color: #4c1d95;
+}
+
+
+/* =========================================================
+   CARD TOP
+========================================================= */
+
+.report-summary .summary-card-top {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+
+/* =========================================================
+   CARD ICON
+========================================================= */
+
+.report-summary .summary-card-icon {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid;
+  border-radius: 12px;
+
+  font-size: 21px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   CARD LABEL
+========================================================= */
+
+.report-summary .summary-card-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.9px;
+}
+
+
+/* =========================================================
+   CARD VALUE
+========================================================= */
+
+.report-summary .summary-card-value {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+
+  margin-top: 17px;
+  padding-left: 2px;
+}
+
+.report-summary .summary-card-value strong {
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 850;
+}
+
+.report-summary .summary-card-value span {
+  margin-top: 8px;
+
+  color: #667085;
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   PAYROLL STATUS OVERVIEW
+========================================================= */
+
+.report-summary-payroll {
+  position: relative;
+
+  width: 100%;
+  margin-top: 20px;
+
+  padding: 22px 24px;
+
+  overflow: hidden;
+
+  border: 1px solid #dbe4f0;
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      120deg,
+      #ffffff 0%,
+      #f8fbff 48%,
+      #faf7ff 100%
+    );
+
+  box-shadow:
+    0 7px 24px rgba(15, 23, 42, 0.055);
+}
+
+
+/* =========================================================
+   PAYROLL TOP ACCENT
+========================================================= */
+
+.report-summary-payroll::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 3px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb,
+      #059669,
+      #ea580c,
+      #7c3aed
+    );
+}
+
+
+/* =========================================================
+   PAYROLL HEADING
+========================================================= */
+
+.summary-payroll-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+  padding-bottom: 19px;
+
+  border-bottom: 1px solid #e8edf4;
+}
+
+.summary-payroll-heading span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #7c3aed;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.summary-payroll-heading h3 {
+  margin: 0;
+
+  color: #172b4d;
+
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.summary-payroll-heading > strong {
+  color: #172b4d;
+
+  font-size: 25px;
+  font-weight: 850;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   PAYROLL STATS
+========================================================= */
+
+.summary-payroll-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  margin-top: 18px;
+}
+
+
+/* =========================================================
+   INDIVIDUAL PAYROLL STAT
+========================================================= */
+
+.summary-payroll-stat {
+  min-height: 62px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 3px 22px;
+
+  border-right: 1px solid #e5eaf1;
+}
+
+.summary-payroll-stat:first-child {
+  padding-left: 0;
+}
+
+.summary-payroll-stat:last-child {
+  border-right: none;
+}
+
+.summary-payroll-stat span {
+  color: #7b8798;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.summary-payroll-stat strong {
+  margin-top: 6px;
+
+  color: #172b4d;
+
+  font-size: 21px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   PAID
+========================================================= */
+
+.summary-payroll-stat .summary-value-paid {
+  color: #059669;
+}
+
+
+/* =========================================================
+   GENERATED
+========================================================= */
+
+.summary-payroll-stat .summary-value-generated {
+  color: #2563eb;
+}
+
+
+/* =========================================================
+   MONTHLY SALARY
+========================================================= */
+
+.summary-payroll-stat:last-child strong {
+  color: #7c3aed;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 1100px
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .report-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .summary-payroll-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 15px;
+  }
+
+  .summary-payroll-stat:nth-child(2) {
+    border-right: none;
+  }
+
+  .summary-payroll-stat:nth-child(3) {
+    padding-left: 0;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 700px
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .report-summary {
+    margin-top: 22px;
+  }
+
+  .report-summary-heading {
+    padding-left: 15px;
+  }
+
+  .report-summary-heading h2 {
+    font-size: 24px;
+  }
+
+  .report-summary-heading p {
+    font-size: 13px;
+  }
+
+  .report-summary-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .report-summary .summary-card {
+    min-height: 145px;
+  }
+
+  .report-summary-payroll {
+    padding: 20px 18px;
+  }
+
+  .summary-payroll-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .summary-payroll-heading > strong {
+    font-size: 22px;
+  }
+
+  .summary-payroll-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .summary-payroll-stat {
+    padding: 8px 15px;
+  }
+
+  .summary-payroll-stat:first-child {
+    padding-left: 0;
+  }
+
+  .summary-payroll-stat:nth-child(3) {
+    padding-left: 0;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .report-summary-heading h2 {
+    font-size: 21px;
+  }
+
+  .report-summary-heading p {
+    font-size: 12px;
+  }
+
+  .report-summary .summary-card {
+    min-height: 140px;
+    padding: 18px;
+  }
+
+  .report-summary .summary-card-icon {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+  }
+
+  .report-summary .summary-card-value strong {
+    font-size: 30px;
+  }
+
+  .report-summary-payroll {
+    padding: 18px 15px;
+  }
+
+  .summary-payroll-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-payroll-stat,
+  .summary-payroll-stat:nth-child(3) {
+    padding: 10px 0;
+    border-right: none;
+    border-bottom: 1px solid #e8edf4;
+  }
+
+  .summary-payroll-stat:last-child {
+    border-bottom: none;
+  }
+
+}

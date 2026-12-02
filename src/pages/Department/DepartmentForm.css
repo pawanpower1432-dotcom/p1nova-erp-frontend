@@ -1,0 +1,678 @@
+/* =========================================================
+   P1NOVA ERP
+   DEPARTMENT FORM
+   PURPLE / INDIGO PROFESSIONAL THEME
+========================================================= */
+
+
+/* =========================================================
+   MODAL OVERLAY
+========================================================= */
+
+.department-modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+
+    box-sizing: border-box;
+
+    background: rgba(30, 27, 75, 0.48);
+
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    animation: departmentModalOverlayIn 0.18s ease;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.department-modal {
+    width: 100%;
+    max-width: 520px;
+
+    max-height: calc(100vh - 48px);
+
+    overflow-y: auto;
+
+    box-sizing: border-box;
+
+    border: 1px solid #ddd6fe;
+
+    border-radius: 16px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 24px 70px rgba(49, 46, 129, 0.20),
+        0 8px 24px rgba(79, 70, 229, 0.10);
+
+    animation: departmentModalIn 0.22s ease;
+
+    scrollbar-width: thin;
+    scrollbar-color: #c4b5fd transparent;
+}
+
+.department-modal::-webkit-scrollbar {
+    width: 6px;
+}
+
+.department-modal::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.department-modal::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: #c4b5fd;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.department-modal-header {
+    min-height: 84px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 18px;
+
+    padding: 21px 22px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #ece9f6;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #faf9ff 100%
+        );
+}
+
+
+/* =========================================================
+   HEADER TITLE
+========================================================= */
+
+.department-modal-header h2 {
+    margin: 0;
+
+    color: #29245c;
+
+    font-size: 18px;
+    font-weight: 750;
+
+    line-height: 1.35;
+
+    letter-spacing: -0.2px;
+}
+
+.department-modal-header p {
+    margin: 5px 0 0;
+
+    color: #7b8497;
+
+    font-size: 12px;
+    font-weight: 450;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+========================================================= */
+
+.department-modal-close {
+    flex: 0 0 34px;
+
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 1px solid #e3def5;
+
+    border-radius: 9px;
+
+    background: #f8f7fc;
+
+    color: #77718d;
+
+    font-family: inherit;
+
+    font-size: 21px;
+    font-weight: 500;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        background 0.18s ease,
+        border-color 0.18s ease,
+        color 0.18s ease,
+        transform 0.18s ease;
+}
+
+.department-modal-close:hover:not(:disabled) {
+    border-color: #c4b5fd;
+
+    background: #f1efff;
+
+    color: #5b4ac4;
+
+    transform: rotate(4deg);
+}
+
+.department-modal-close:focus-visible {
+    outline: 2px solid #8b5cf6;
+    outline-offset: 2px;
+}
+
+.department-modal-close:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.department-form {
+    width: 100%;
+
+    padding: 23px 22px 22px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   FORM FIELD
+========================================================= */
+
+.department-form-field {
+    width: 100%;
+
+    margin: 0 0 20px;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.department-form-field label {
+    display: flex;
+    align-items: center;
+
+    gap: 4px;
+
+    margin: 0 0 7px;
+
+    color: #373263;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    line-height: 1.4;
+}
+
+.department-form-field label span {
+    color: #dc3f58;
+
+    font-size: 13px;
+    font-weight: 750;
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.department-form-field input {
+    width: 100%;
+    height: 44px;
+
+    padding: 0 13px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d9d3ec;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #252b3b;
+
+    font-family: inherit;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    transition:
+        border-color 0.18s ease,
+        box-shadow 0.18s ease,
+        background 0.18s ease;
+}
+
+.department-form-field input::placeholder {
+    color: #a0a5b2;
+
+    font-weight: 450;
+}
+
+.department-form-field input:hover:not(:disabled) {
+    border-color: #b9afe0;
+}
+
+.department-form-field input:focus {
+    border-color: #7c3aed;
+
+    background: #fefeff;
+
+    box-shadow:
+        0 0 0 3px rgba(124, 58, 237, 0.10);
+}
+
+.department-form-field input:disabled {
+    background: #f7f6fa;
+
+    color: #8b91a0;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   ERROR INPUT
+========================================================= */
+
+.department-form-field input.has-error {
+    border-color: #f08a99;
+
+    background: #fffafa;
+}
+
+.department-form-field input.has-error:focus {
+    border-color: #e05268;
+
+    box-shadow:
+        0 0 0 3px rgba(224, 82, 104, 0.10);
+}
+
+
+/* =========================================================
+   VALIDATION MESSAGE
+========================================================= */
+
+.department-form-field small {
+    display: block;
+
+    margin: 6px 1px 0;
+
+    color: #c13c53;
+
+    font-size: 11px;
+    font-weight: 550;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   CODE HINT
+========================================================= */
+
+.department-code-hint {
+    margin: 7px 1px 0;
+
+    color: #8b91a0;
+
+    font-size: 10.5px;
+    font-weight: 450;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.department-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 5px;
+    padding-top: 19px;
+
+    border-top: 1px solid #eeeaf6;
+}
+
+
+/* =========================================================
+   CANCEL BUTTON
+========================================================= */
+
+.department-cancel-button {
+    min-width: 92px;
+    height: 40px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 15px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d8d3e7;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #625d70;
+
+    font-family: inherit;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.18s ease,
+        border-color 0.18s ease,
+        color 0.18s ease,
+        box-shadow 0.18s ease;
+}
+
+.department-cancel-button:hover:not(:disabled) {
+    border-color: #c7c0dc;
+
+    background: #f8f7fb;
+
+    color: #403b52;
+
+    box-shadow:
+        0 3px 9px rgba(55, 48, 91, 0.06);
+}
+
+.department-cancel-button:focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 2px;
+}
+
+.department-cancel-button:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   SUBMIT BUTTON
+========================================================= */
+
+.department-submit-button {
+    min-width: 155px;
+    height: 40px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 0 16px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #6947df;
+
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6845df 0%,
+            #7c3aed 100%
+        );
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    box-shadow:
+        0 5px 13px rgba(109, 75, 232, 0.19);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease,
+        background 0.18s ease;
+}
+
+.department-submit-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    background:
+        linear-gradient(
+            135deg,
+            #5b3bd0 0%,
+            #6d28d9 100%
+        );
+
+    box-shadow:
+        0 7px 17px rgba(109, 75, 232, 0.27);
+}
+
+.department-submit-button:active:not(:disabled) {
+    transform: translateY(0);
+
+    box-shadow:
+        0 3px 9px rgba(109, 75, 232, 0.18);
+}
+
+.department-submit-button:focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 3px;
+}
+
+.department-submit-button:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =========================================================
+   SUBMIT SPINNER
+========================================================= */
+
+.department-button-spinner {
+    width: 14px;
+    height: 14px;
+
+    flex: 0 0 14px;
+
+    box-sizing: border-box;
+
+    border: 2px solid rgba(255, 255, 255, 0.40);
+
+    border-top-color: #ffffff;
+
+    border-radius: 50%;
+
+    animation: departmentButtonSpin 0.7s linear infinite;
+}
+
+@keyframes departmentButtonSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   MODAL ANIMATIONS
+========================================================= */
+
+@keyframes departmentModalOverlayIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes departmentModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.985);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .department-modal-overlay {
+        padding: 16px;
+    }
+
+    .department-modal {
+        max-height: calc(100vh - 32px);
+
+        border-radius: 14px;
+    }
+
+    .department-modal-header {
+        padding: 18px;
+    }
+
+    .department-form {
+        padding: 20px 18px 18px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .department-modal-overlay {
+        align-items: flex-end;
+
+        padding: 10px;
+    }
+
+    .department-modal {
+        max-height: calc(100vh - 20px);
+
+        border-radius: 14px;
+    }
+
+    .department-modal-header {
+        min-height: 76px;
+
+        padding: 17px 16px;
+    }
+
+    .department-modal-header h2 {
+        font-size: 16px;
+    }
+
+    .department-modal-header p {
+        font-size: 11px;
+    }
+
+    .department-form {
+        padding: 18px 16px 16px;
+    }
+
+    .department-form-field {
+        margin-bottom: 18px;
+    }
+
+    .department-form-actions {
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+
+        gap: 8px;
+    }
+
+    .department-cancel-button,
+    .department-submit-button {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .department-modal-overlay,
+    .department-modal,
+    .department-form *,
+    .department-form *::before,
+    .department-form *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}

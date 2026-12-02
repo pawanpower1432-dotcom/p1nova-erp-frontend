@@ -1,0 +1,1544 @@
+/* =========================================================
+   P1NOVA ERP
+   TEAM MEMBERS
+   BLUE / INDIGO PROFESSIONAL THEME
+========================================================= */
+
+
+/* =========================================================
+   MAIN CARD
+========================================================= */
+
+.team-members-card {
+    width: 100%;
+    min-width: 0;
+
+    margin-top: 16px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    border: 1px solid #d8e3f3;
+
+    border-radius: 15px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 7px 24px rgba(37, 99, 235, 0.08);
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.team-members-header {
+    min-height: 76px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 17px 21px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #e6edf6;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #f5f9ff 100%
+        );
+}
+
+.team-members-heading {
+    min-width: 0;
+}
+
+.team-members-eyebrow {
+    display: inline-block;
+
+    margin-bottom: 4px;
+
+    color: #3974c9;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    line-height: 1.3;
+}
+
+.team-members-heading h2 {
+    margin: 0;
+
+    overflow: hidden;
+
+    color: #1d3157;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    line-height: 1.3;
+
+    letter-spacing: -0.2px;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+.team-members-heading p {
+    margin: 4px 0 0;
+
+    color: #7c899e;
+
+    font-size: 11px;
+    font-weight: 450;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   HEADER ACTIONS
+========================================================= */
+
+.team-members-header-actions {
+    flex: 0 0 auto;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+/* =========================================================
+   MEMBER COUNT
+========================================================= */
+
+.team-members-count {
+    min-width: 29px;
+    height: 29px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 8px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #cfe0ff;
+
+    border-radius: 8px;
+
+    background: #eef5ff;
+
+    color: #326bc1;
+
+    font-size: 10.5px;
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   ADD MEMBER BUTTON
+========================================================= */
+
+.team-members-add-button {
+    height: 32px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 0 12px;
+
+    box-sizing: border-box;
+
+    border: 1px solid transparent;
+
+    border-radius: 8px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb 0%,
+            #4f46e5 100%
+        );
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 10px;
+    font-weight: 750;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 10px rgba(37, 99, 235, 0.16);
+
+    transition:
+        transform 0.17s ease,
+        box-shadow 0.17s ease,
+        background 0.17s ease;
+}
+
+.team-members-add-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    background:
+        linear-gradient(
+            135deg,
+            #1d4ed8 0%,
+            #4338ca 100%
+        );
+
+    box-shadow:
+        0 6px 13px rgba(37, 99, 235, 0.22);
+}
+
+.team-members-add-button:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+.team-members-add-icon {
+    font-size: 15px;
+    font-weight: 500;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+========================================================= */
+
+.team-members-close {
+    width: 32px;
+    height: 32px;
+
+    flex: 0 0 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 1px solid #d8e1ee;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #718097;
+
+    font-family: inherit;
+
+    font-size: 19px;
+    font-weight: 400;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        background 0.17s ease,
+        border-color 0.17s ease,
+        color 0.17s ease,
+        transform 0.17s ease;
+}
+
+.team-members-close:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    border-color: #c3d4eb;
+
+    background: #edf4ff;
+
+    color: #315fa8;
+}
+
+.team-members-close:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   ADD MEMBER FORM
+========================================================= */
+
+.team-add-member-form {
+    width: 100%;
+
+    padding: 17px 20px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #e4ebf5;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f4f8ff 0%,
+            #f7f6ff 100%
+        );
+}
+
+.team-add-member-content {
+    display: grid;
+
+    grid-template-columns:
+        minmax(220px, 1.1fr)
+        minmax(220px, 1fr)
+        auto;
+
+    align-items: end;
+
+    gap: 17px;
+}
+
+.team-add-member-info {
+    min-width: 0;
+}
+
+.team-add-member-label {
+    display: inline-block;
+
+    margin-bottom: 3px;
+
+    color: #5964c8;
+
+    font-size: 8.5px;
+    font-weight: 800;
+
+    letter-spacing: 0.9px;
+
+    line-height: 1.3;
+}
+
+.team-add-member-info h3 {
+    margin: 0;
+
+    color: #263b61;
+
+    font-size: 13px;
+    font-weight: 750;
+
+    line-height: 1.35;
+}
+
+.team-add-member-info p {
+    margin: 3px 0 0;
+
+    color: #7e8ba0;
+
+    font-size: 10px;
+    font-weight: 450;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   ADD MEMBER FIELD
+========================================================= */
+
+.team-add-member-field {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.team-add-member-field label {
+    color: #435674;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    line-height: 1.3;
+}
+
+.team-add-member-field select {
+    width: 100%;
+    height: 39px;
+
+    padding: 0 11px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #cedbea;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #334766;
+
+    font-family: inherit;
+
+    font-size: 10.5px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.17s ease,
+        box-shadow 0.17s ease;
+}
+
+.team-add-member-field select:focus {
+    border-color: #78a7e7;
+
+    box-shadow:
+        0 0 0 3px rgba(59, 130, 246, 0.10);
+}
+
+.team-add-member-field select:disabled {
+    background: #f1f4f8;
+
+    color: #8b98aa;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   ADD MEMBER ACTIONS
+========================================================= */
+
+.team-add-member-actions {
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+}
+
+
+/* =========================================================
+   ADD MEMBER CANCEL
+========================================================= */
+
+.team-add-member-cancel,
+.team-add-member-submit {
+    height: 39px;
+
+    padding: 0 13px;
+
+    box-sizing: border-box;
+
+    border-radius: 8px;
+
+    font-family: inherit;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.17s ease,
+        border-color 0.17s ease,
+        color 0.17s ease,
+        transform 0.17s ease;
+}
+
+.team-add-member-cancel {
+    border: 1px solid #d1dce9;
+
+    background: #ffffff;
+
+    color: #64748b;
+}
+
+.team-add-member-cancel:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    border-color: #bfcee2;
+
+    background: #f4f7fb;
+
+    color: #40536f;
+}
+
+
+/* =========================================================
+   ADD MEMBER SUBMIT
+========================================================= */
+
+.team-add-member-submit {
+    border: 1px solid transparent;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb 0%,
+            #4f46e5 100%
+        );
+
+    color: #ffffff;
+
+    box-shadow:
+        0 3px 8px rgba(37, 99, 235, 0.14);
+}
+
+.team-add-member-submit:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    background:
+        linear-gradient(
+            135deg,
+            #1d4ed8 0%,
+            #4338ca 100%
+        );
+}
+
+.team-add-member-cancel:disabled,
+.team-add-member-submit:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   ADD MEMBER EMPTY
+========================================================= */
+
+.team-add-member-empty {
+    margin-top: 11px;
+
+    padding: 9px 11px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #f1dfb9;
+
+    border-radius: 7px;
+
+    background: #fffbf2;
+
+    color: #9a6b2d;
+
+    font-size: 9.5px;
+    font-weight: 550;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   TEAM LEAD BOX
+========================================================= */
+
+.team-lead-box {
+    min-height: 62px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    margin: 16px 20px;
+
+    padding: 10px 13px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d8e4f5;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f5f9ff 0%,
+            #f9f8ff 100%
+        );
+}
+
+
+/* =========================================================
+   LEAD AVATAR
+========================================================= */
+
+.team-lead-avatar {
+    width: 37px;
+    height: 37px;
+
+    flex: 0 0 37px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #cbdcf5;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dbeafe 0%,
+            #e0e7ff 100%
+        );
+
+    color: #4054bb;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   LEAD INFO
+========================================================= */
+
+.team-lead-info {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+
+    flex: 1;
+}
+
+.team-lead-info span {
+    color: #7182a0;
+
+    font-size: 8.5px;
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+
+    line-height: 1.3;
+}
+
+.team-lead-info strong {
+    overflow: hidden;
+
+    color: #2a4168;
+
+    font-size: 11.5px;
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   LEAD BADGE
+========================================================= */
+
+.team-lead-badge {
+    min-width: 47px;
+    height: 25px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 9px;
+
+    border: 1px solid #c8bff1;
+
+    border-radius: 999px;
+
+    background: #f1efff;
+
+    color: #604bb8;
+
+    font-size: 9px;
+    font-weight: 750;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.team-members-error {
+    min-height: 40px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    margin: 0 20px 15px;
+
+    padding: 8px 11px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #fecaca;
+
+    border-radius: 8px;
+
+    background: #fff7f7;
+
+    color: #a12620;
+}
+
+.team-members-error > span {
+    width: 20px;
+    height: 20px;
+
+    flex: 0 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #fee2e2;
+
+    color: #b42318;
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.team-members-error p {
+    flex: 1;
+
+    margin: 0;
+
+    color: #a12620;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    line-height: 1.4;
+}
+
+.team-members-error button {
+    width: 24px;
+    height: 24px;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #9f4b45;
+
+    font-family: inherit;
+
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   MEMBERS TABLE SCROLL
+========================================================= */
+
+.team-members-table-scroll {
+    width: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scrollbar-width: thin;
+    scrollbar-color: #bfd2ee transparent;
+}
+
+.team-members-table-scroll::-webkit-scrollbar {
+    height: 7px;
+}
+
+.team-members-table-scroll::-webkit-scrollbar-track {
+    background: #f8faff;
+}
+
+.team-members-table-scroll::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+
+    background: #bfd2ee;
+}
+
+
+/* =========================================================
+   MEMBERS TABLE
+========================================================= */
+
+.team-members-table {
+    width: 100%;
+
+    min-width: 820px;
+
+    table-layout: fixed;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    color: #2d405f;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   MEMBER COLUMN WIDTHS
+========================================================= */
+
+.team-members-table .member-col-employee {
+    width: 29%;
+}
+
+.team-members-table .member-col-department {
+    width: 21%;
+}
+
+.team-members-table .member-col-designation {
+    width: 20%;
+}
+
+.team-members-table .member-col-status {
+    width: 15%;
+}
+
+.team-members-table .member-col-action {
+    width: 15%;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.team-members-table thead tr {
+    background: #f6f9fe;
+}
+
+.team-members-table th {
+    height: 43px;
+
+    padding: 0 17px;
+
+    box-sizing: border-box;
+
+    border-top: 1px solid #e9eef6;
+    border-bottom: 1px solid #e3eaf4;
+
+    color: #71809a;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 0.65px;
+
+    line-height: 1;
+
+    text-align: left;
+
+    text-transform: uppercase;
+
+    white-space: nowrap;
+}
+
+.team-members-table th.member-col-status,
+.team-members-table td.member-col-status,
+.team-members-table th.member-col-action,
+.team-members-table td.member-col-action {
+    text-align: center;
+}
+
+
+/* =========================================================
+   TABLE ROW
+========================================================= */
+
+.team-members-table tbody tr {
+    background: #ffffff;
+
+    transition: background 0.16s ease;
+}
+
+.team-members-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+.team-members-table tbody tr.removing {
+    background: #fff8f8;
+
+    opacity: 0.65;
+}
+
+
+/* =========================================================
+   TABLE CELLS
+========================================================= */
+
+.team-members-table td {
+    height: 66px;
+
+    padding: 9px 17px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #edf1f6;
+
+    vertical-align: middle;
+}
+
+.team-members-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   MEMBER PROFILE
+========================================================= */
+
+.member-profile {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.member-avatar {
+    width: 35px;
+    height: 35px;
+
+    flex: 0 0 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #cfe0ff;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e5efff 0%,
+            #e1e7ff 100%
+        );
+
+    color: #4358bb;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+.member-info {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+.member-info strong {
+    overflow: hidden;
+
+    color: #2c4163;
+
+    font-size: 11.5px;
+    font-weight: 700;
+
+    line-height: 1.35;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+.member-info span {
+    overflow: hidden;
+
+    color: #8a96a9;
+
+    font-size: 9px;
+    font-weight: 450;
+
+    line-height: 1.35;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   DEPARTMENT
+========================================================= */
+
+.member-department {
+    display: inline-block;
+
+    max-width: 100%;
+
+    overflow: hidden;
+
+    color: #536783;
+
+    font-size: 10.5px;
+    font-weight: 550;
+
+    line-height: 1.4;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   DESIGNATION
+========================================================= */
+
+.member-designation {
+    display: inline-block;
+
+    max-width: 100%;
+
+    overflow: hidden;
+
+    color: #667791;
+
+    font-size: 10.5px;
+    font-weight: 500;
+
+    line-height: 1.4;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.member-status {
+    min-width: 66px;
+    height: 25px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    padding: 0 9px;
+
+    box-sizing: border-box;
+
+    border-radius: 999px;
+
+    font-size: 9px;
+    font-weight: 750;
+
+    line-height: 1;
+
+    text-transform: capitalize;
+
+    white-space: nowrap;
+}
+
+.member-status.active {
+    border: 1px solid #bce8d1;
+
+    background: #effcf4;
+
+    color: #168454;
+}
+
+.member-status.inactive {
+    border: 1px solid #e4caca;
+
+    background: #fff5f5;
+
+    color: #a94b4b;
+}
+
+.member-status-dot {
+    width: 6px;
+    height: 6px;
+
+    flex: 0 0 6px;
+
+    border-radius: 50%;
+}
+
+.member-status.active .member-status-dot {
+    background: #21a366;
+
+    box-shadow:
+        0 0 0 3px rgba(33, 163, 102, 0.09);
+}
+
+.member-status.inactive .member-status-dot {
+    background: #c66b6b;
+}
+
+
+/* =========================================================
+   REMOVE BUTTON
+========================================================= */
+
+.member-remove-button {
+    min-width: 65px;
+    height: 29px;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #f0caca;
+
+    border-radius: 7px;
+
+    background: #fff8f8;
+
+    color: #b44c4c;
+
+    font-family: inherit;
+
+    font-size: 9.5px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.17s ease,
+        border-color 0.17s ease,
+        color 0.17s ease,
+        transform 0.17s ease;
+}
+
+.member-remove-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    border-color: #e5abab;
+
+    background: #fff0f0;
+
+    color: #a33d3d;
+}
+
+.member-remove-button:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   NO DATA
+========================================================= */
+
+.team-members-no-data {
+    min-height: 235px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 20px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+}
+
+.team-members-no-data-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 12px;
+
+    border: 1px solid #cfe0ff;
+
+    border-radius: 14px;
+
+    background: #eff5ff;
+
+    color: #527bc2;
+
+    font-size: 23px;
+
+    line-height: 1;
+}
+
+.team-members-no-data h3 {
+    margin: 0;
+
+    color: #2b4165;
+
+    font-size: 14px;
+    font-weight: 750;
+
+    line-height: 1.4;
+}
+
+.team-members-no-data p {
+    max-width: 380px;
+
+    margin: 6px 0 14px;
+
+    color: #8a96a9;
+
+    font-size: 10.5px;
+    font-weight: 450;
+
+    line-height: 1.5;
+}
+
+/* =========================================================
+   EMPTY ADD BUTTON
+========================================================= */
+
+.team-members-empty-add-button {
+    height: 32px;
+
+    padding: 0 13px;
+
+    border: 1px solid #cbdcf5;
+
+    border-radius: 8px;
+
+    background: #f1f6ff;
+
+    color: #326bc1;
+
+    font-family: inherit;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.17s ease,
+        border-color 0.17s ease,
+        transform 0.17s ease;
+}
+
+.team-members-empty-add-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+
+    border-color: #a9c5ed;
+
+    background: #e7f0ff;
+}
+
+.team-members-empty-add-button:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.team-members-footer {
+    min-height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 0 18px;
+
+    box-sizing: border-box;
+
+    border-top: 1px solid #e8eef6;
+
+    background: #fafcff;
+
+    color: #8390a4;
+
+    font-size: 9.5px;
+    font-weight: 550;
+}
+
+
+/* =========================================================
+   FOOTER CLOSE
+========================================================= */
+
+.team-members-footer-close {
+    min-width: 58px;
+    height: 27px;
+
+    padding: 0 10px;
+
+    border: 1px solid #d4deeb;
+
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: #64748b;
+
+    font-family: inherit;
+
+    font-size: 9.5px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.17s ease,
+        border-color 0.17s ease,
+        color 0.17s ease;
+}
+
+.team-members-footer-close:hover:not(:disabled) {
+    border-color: #c1d1e7;
+
+    background: #f2f6fb;
+
+    color: #40536f;
+}
+
+.team-members-footer-close:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   FOCUS STATES
+========================================================= */
+
+.team-members-card button:focus-visible,
+.team-members-card select:focus-visible {
+    outline: 2px solid #60a5fa;
+
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .team-add-member-content {
+        grid-template-columns:
+            1fr
+            1fr;
+    }
+
+    .team-add-member-info {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .team-members-card {
+        border-radius: 12px;
+    }
+
+    .team-members-header {
+        align-items: flex-start;
+
+        padding: 15px;
+
+        gap: 12px;
+    }
+
+    .team-members-heading h2 {
+        font-size: 15px;
+    }
+
+    .team-members-heading p {
+        font-size: 10.5px;
+    }
+
+    .team-members-header-actions {
+        flex-wrap: wrap;
+
+        justify-content: flex-end;
+    }
+
+    .team-members-count {
+        display: none;
+    }
+
+    .team-members-add-button {
+        height: 30px;
+
+        padding: 0 10px;
+
+        font-size: 9.5px;
+    }
+
+    .team-members-close {
+        width: 30px;
+        height: 30px;
+
+        flex-basis: 30px;
+    }
+
+    .team-add-member-form {
+        padding: 15px;
+    }
+
+    .team-add-member-content {
+        grid-template-columns: 1fr;
+
+        gap: 13px;
+    }
+
+    .team-add-member-info {
+        grid-column: auto;
+    }
+
+    .team-add-member-actions {
+        justify-content: flex-end;
+    }
+
+    .team-lead-box {
+        margin: 14px 15px;
+
+        padding: 9px 11px;
+    }
+
+    .team-members-error {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .team-members-table {
+        min-width: 820px;
+    }
+
+    .team-members-footer {
+        min-height: 40px;
+
+        padding: 0 14px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .team-members-header {
+        flex-direction: column;
+    }
+
+    .team-members-header-actions {
+        width: 100%;
+
+        justify-content: flex-start;
+    }
+
+    .team-members-add-button {
+        flex: 1;
+    }
+
+    .team-add-member-actions {
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+    .team-add-member-cancel,
+    .team-add-member-submit {
+        width: 100%;
+    }
+
+    .team-members-footer {
+        align-items: flex-start;
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 4px;
+
+        padding-top: 7px;
+        padding-bottom: 7px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .team-members-card *,
+    .team-members-card *::before,
+    .team-members-card *::after {
+        transition: none !important;
+    }
+
+}

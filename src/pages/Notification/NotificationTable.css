@@ -1,0 +1,1393 @@
+/* =========================================================
+   P1NOVA ERP
+   NOTIFICATION TABLE
+   PROFESSIONAL MULTI-COLOR THEME
+   ========================================================= */
+
+
+/* =========================================================
+   MAIN CARD
+   ========================================================= */
+
+.notification-table-card {
+    width: 100%;
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #e5eaf2;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 10px 28px rgba(15, 23, 42, 0.06),
+        0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+
+/* =========================================================
+   CARD HEADER
+   ========================================================= */
+
+.notification-table-header {
+    position: relative;
+
+    min-height: 108px;
+    box-sizing: border-box;
+
+    padding: 25px 30px 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    background:
+        linear-gradient(135deg,
+            #ffffff 0%,
+            #f8fbff 100%);
+
+    border-bottom: 1px solid #edf1f6;
+}
+
+
+/* MULTI-COLOR TOP LINE */
+
+.notification-table-header::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 3px;
+
+    background:
+        linear-gradient(90deg,
+            #2563eb 0%,
+            #7c3aed 25%,
+            #059669 50%,
+            #ea580c 75%,
+            #db2777 100%);
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.notification-table-header h2 {
+    margin: 0 0 7px;
+
+    color: #172b4d;
+
+    font-size: 21px;
+    line-height: 1.3;
+
+    font-weight: 750;
+
+    letter-spacing: -0.25px;
+}
+
+
+.notification-table-header p {
+    margin: 0;
+
+    color: #718096;
+
+    font-size: 13.5px;
+    line-height: 1.5;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   NOTIFICATION COUNT
+   ========================================================= */
+
+.notification-table-count {
+    flex-shrink: 0;
+
+    min-width: 105px;
+
+    padding: 9px 15px;
+
+    box-sizing: border-box;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    border: 1px solid #bbf7d0;
+    border-radius: 999px;
+
+    background: #f0fdf4;
+
+    color: #15803d;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* GREEN DOT */
+
+.notification-table-count::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #22c55e;
+
+    box-shadow:
+        0 0 0 3px rgba(34, 197, 94, 0.10);
+}
+
+
+/* =========================================================
+   FILTER BAR
+   ========================================================= */
+
+.notification-filter-bar {
+    min-height: 78px;
+
+    box-sizing: border-box;
+
+    padding: 17px 30px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #edf1f6;
+}
+
+
+/* =========================================================
+   SEARCH BOX
+   ========================================================= */
+
+.notification-search-box {
+    position: relative;
+
+    width: 410px;
+    max-width: 100%;
+
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d9e1ec;
+    border-radius: 10px;
+
+    background: #f9fbfe;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.notification-search-box:focus-within {
+    border-color: #60a5fa;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.09);
+}
+
+
+/* SEARCH ICON */
+
+.notification-search-icon {
+    width: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #64748b;
+
+    font-size: 23px;
+    line-height: 1;
+
+    transform: rotate(-15deg);
+}
+
+
+.notification-search-box input {
+    width: 100%;
+    height: 100%;
+
+    padding: 0 13px 0 0;
+
+    box-sizing: border-box;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #344054;
+
+    font-family: inherit;
+
+    font-size: 13.5px;
+    font-weight: 500;
+}
+
+
+.notification-search-box input::placeholder {
+    color: #98a2b3;
+}
+
+
+/* =========================================================
+   STATUS FILTER
+   ========================================================= */
+
+.notification-status-filter {
+    width: 180px;
+    height: 44px;
+
+    padding: 0 38px 0 14px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d9e1ec;
+    border-radius: 10px;
+
+    background-color: #f9fbfe;
+
+    color: #475467;
+
+    font-family: inherit;
+
+    font-size: 13.5px;
+    font-weight: 600;
+
+    outline: none;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.notification-status-filter:hover {
+    border-color: #b9c6d8;
+    background-color: #ffffff;
+}
+
+
+.notification-status-filter:focus {
+    border-color: #60a5fa;
+
+    background-color: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.09);
+}
+
+
+/* =========================================================
+   CLEAR FILTERS
+   ========================================================= */
+
+.notification-clear-button {
+    min-height: 42px;
+
+    padding: 0 15px;
+
+    border: 1px solid #fecdd3;
+    border-radius: 9px;
+
+    background: #fff1f2;
+
+    color: #be123c;
+
+    font-family: inherit;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.notification-clear-button:hover {
+    background: #ffe4e6;
+    border-color: #fda4af;
+    color: #9f1239;
+}
+
+
+/* =========================================================
+   UNREAD INFORMATION
+   ========================================================= */
+
+.notification-unread-info {
+    min-height: 42px;
+
+    padding: 0 30px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    box-sizing: border-box;
+
+    background: #f8fffb;
+
+    border-bottom: 1px solid #e7f5ed;
+
+    color: #047857;
+
+    font-size: 12.5px;
+    font-weight: 650;
+}
+
+
+/* UNREAD DOT */
+
+.notification-unread-dot {
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #10b981;
+
+    box-shadow:
+        0 0 0 4px rgba(16, 185, 129, 0.10);
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.notification-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f8fafc;
+}
+
+
+/* WEBKIT SCROLLBAR */
+
+.notification-table-wrapper::-webkit-scrollbar {
+    height: 9px;
+}
+
+
+.notification-table-wrapper::-webkit-scrollbar-track {
+    background: #f8fafc;
+}
+
+
+.notification-table-wrapper::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+
+    background:
+        linear-gradient(90deg,
+            #93c5fd,
+            #c4b5fd,
+            #86efac);
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.notification-table {
+    width: 1500px;
+    min-width: 1500px;
+
+    table-layout: fixed;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    color: #344054;
+}
+
+
+/* =========================================================
+   EXACT 6 COLUMN WIDTHS
+   ========================================================= */
+
+/*
+   ID             80px
+   Notification  260px
+   Message       400px
+   Created       210px
+   Status        170px
+   Action        380px
+
+   TOTAL        1500px
+*/
+
+.notification-table th:nth-child(1),
+.notification-table td:nth-child(1) {
+    width: 80px;
+}
+
+.notification-table th:nth-child(2),
+.notification-table td:nth-child(2) {
+    width: 260px;
+}
+
+.notification-table th:nth-child(3),
+.notification-table td:nth-child(3) {
+    width: 400px;
+}
+
+.notification-table th:nth-child(4),
+.notification-table td:nth-child(4) {
+    width: 210px;
+}
+
+.notification-table th:nth-child(5),
+.notification-table td:nth-child(5) {
+    width: 170px;
+}
+
+.notification-table th:nth-child(6),
+.notification-table td:nth-child(6) {
+    width: 380px;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.notification-table thead th {
+    height: 62px;
+
+    padding: 0 18px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #dfe6ef;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+
+    text-transform: uppercase;
+
+    text-align: center;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   MULTI-COLOR HEADER TEXT
+   ========================================================= */
+
+.notification-table thead th:nth-child(1) {
+    color: #2563eb;
+}
+
+.notification-table thead th:nth-child(2) {
+    color: #7c3aed;
+}
+
+.notification-table thead th:nth-child(3) {
+    color: #ea580c;
+}
+
+.notification-table thead th:nth-child(4) {
+    color: #0891b2;
+}
+
+.notification-table thead th:nth-child(5) {
+    color: #059669;
+}
+
+.notification-table thead th:nth-child(6) {
+    color: #db2777;
+}
+
+
+/* =========================================================
+   HEADER COLOR UNDERLINE
+   ========================================================= */
+
+.notification-table thead th {
+    position: relative;
+}
+
+
+.notification-table thead th::after {
+    content: "";
+
+    position: absolute;
+
+    left: 18px;
+    right: 18px;
+    bottom: -1px;
+
+    height: 2px;
+
+    border-radius: 999px;
+
+    opacity: 0.35;
+}
+
+
+.notification-table thead th:nth-child(1)::after {
+    background: #2563eb;
+}
+
+.notification-table thead th:nth-child(2)::after {
+    background: #7c3aed;
+}
+
+.notification-table thead th:nth-child(3)::after {
+    background: #ea580c;
+}
+
+.notification-table thead th:nth-child(4)::after {
+    background: #0891b2;
+}
+
+.notification-table thead th:nth-child(5)::after {
+    background: #059669;
+}
+
+.notification-table thead th:nth-child(6)::after {
+    background: #db2777;
+}
+
+
+/* =========================================================
+   TABLE BODY
+   ========================================================= */
+
+.notification-table tbody td {
+    height: 92px;
+
+    padding: 15px 18px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #edf1f5;
+
+    background: #ffffff;
+
+    text-align: center;
+
+    vertical-align: middle;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   ROW HOVER
+   ========================================================= */
+
+.notification-table tbody tr {
+    transition: background 0.18s ease;
+}
+
+
+.notification-table tbody tr:hover td {
+    background: #f8fbff;
+}
+
+
+/* =========================================================
+   UNREAD ROW
+   ========================================================= */
+
+.notification-table tbody tr.notification-unread-row td {
+    background: #fcfffd;
+}
+
+
+.notification-table tbody tr.notification-unread-row:hover td {
+    background: #f3fff8;
+}
+
+
+/* =========================================================
+   ID
+   ========================================================= */
+
+.notification-record-id {
+    min-width: 42px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 7px 10px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-size: 12px;
+    font-weight: 750;
+}
+
+
+/* =========================================================
+   NOTIFICATION INFO
+   ========================================================= */
+
+.notification-info {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 13px;
+
+    max-width: 230px;
+
+    text-align: left;
+}
+
+
+/* =========================================================
+   NOTIFICATION ICON
+   ========================================================= */
+
+.notification-icon {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    border: 1px solid #ddd6fe;
+
+    background:
+        linear-gradient(135deg,
+            #f5f3ff,
+            #ede9fe);
+
+    color: #7c3aed;
+
+    font-size: 17px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 4px 10px rgba(124, 58, 237, 0.08);
+}
+
+
+/* =========================================================
+   NOTIFICATION TITLE
+   ========================================================= */
+
+.notification-info>div {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+
+.notification-info strong {
+    display: block;
+
+    max-width: 165px;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+    color: #344054;
+
+    font-size: 13.5px;
+
+    font-weight: 750;
+}
+
+
+.notification-info small {
+    color: #98a2b3;
+
+    font-size: 11.5px;
+
+    font-weight: 550;
+}
+
+
+/* =========================================================
+   MESSAGE
+   ========================================================= */
+
+.notification-message {
+    display: block;
+
+    max-width: 350px;
+
+    margin: 0 auto;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+    color: #667085;
+
+    font-size: 12.5px;
+
+    font-weight: 500;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   CREATED AT
+   ========================================================= */
+
+.notification-created-at {
+    display: inline-block;
+
+    color: #475467;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   STATUS BADGE
+   ========================================================= */
+
+.notification-status-badge {
+    min-width: 90px;
+
+    padding: 8px 13px;
+
+    box-sizing: border-box;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 750;
+}
+
+
+/* STATUS DOT */
+
+.notification-status-dot {
+    width: 7px;
+    height: 7px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+}
+
+
+/* UNREAD */
+
+.notification-status-badge.unread {
+    border: 1px solid #fed7aa;
+
+    background: #fff7ed;
+
+    color: #c2410c;
+}
+
+
+.notification-status-badge.unread .notification-status-dot {
+    background: #f97316;
+
+    box-shadow:
+        0 0 0 3px rgba(249, 115, 22, 0.10);
+}
+
+
+/* READ */
+
+.notification-status-badge.read {
+    border: 1px solid #bbf7d0;
+
+    background: #f0fdf4;
+
+    color: #15803d;
+}
+
+
+.notification-status-badge.read .notification-status-dot {
+    background: #22c55e;
+
+    box-shadow:
+        0 0 0 3px rgba(34, 197, 94, 0.10);
+}
+
+
+/* =========================================================
+   ACTION AREA
+   ========================================================= */
+
+.notification-row-actions {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+}
+
+
+/* =========================================================
+   VIEW BUTTON
+   ========================================================= */
+
+.notification-view-button {
+    min-width: 78px;
+    height: 36px;
+
+    padding: 0 15px;
+
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-family: inherit;
+
+    font-size: 12px;
+    font-weight: 750;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.notification-view-button:hover {
+    background: #2563eb;
+
+    border-color: #2563eb;
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+}
+
+
+.notification-view-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   MARK READ BUTTON
+   ========================================================= */
+
+.notification-read-button {
+    min-width: 102px;
+    height: 36px;
+
+    padding: 0 15px;
+
+    border: 1px solid #a7f3d0;
+    border-radius: 9px;
+
+    background: #ecfdf5;
+
+    color: #047857;
+
+    font-family: inherit;
+
+    font-size: 12px;
+    font-weight: 750;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.notification-read-button:hover {
+    background: #059669;
+
+    border-color: #059669;
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   DISABLED
+   ========================================================= */
+
+.notification-view-button:disabled,
+.notification-read-button:disabled,
+.notification-clear-button:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.notification-loading {
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+
+    background: #ffffff;
+}
+
+
+.notification-spinner {
+    width: 36px;
+    height: 36px;
+
+    box-sizing: border-box;
+
+    border: 3px solid #dbeafe;
+
+    border-top-color: #2563eb;
+
+    border-right-color: #7c3aed;
+
+    border-radius: 50%;
+
+    animation:
+        notification-spin 0.8s linear infinite;
+}
+
+
+@keyframes notification-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+.notification-loading p {
+    margin: 0;
+
+    color: #718096;
+
+    font-size: 13px;
+
+    font-weight: 550;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.notification-empty {
+    min-height: 330px;
+
+    padding: 45px 25px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(180deg,
+            #ffffff 0%,
+            #fbfdff 100%);
+}
+
+
+.notification-empty-icon {
+    width: 64px;
+    height: 64px;
+
+    margin-bottom: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #fde68a;
+    border-radius: 16px;
+
+    background: #fffbeb;
+
+    font-size: 27px;
+
+    box-shadow:
+        0 7px 18px rgba(245, 158, 11, 0.08);
+}
+
+
+.notification-empty h3 {
+    margin: 0 0 7px;
+
+    color: #344054;
+
+    font-size: 17px;
+
+    font-weight: 750;
+}
+
+
+.notification-empty p {
+    max-width: 430px;
+
+    margin: 0 0 19px;
+
+    color: #98a2b3;
+
+    font-size: 13px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   EMPTY BUTTON
+   ========================================================= */
+
+.notification-empty-button {
+    min-height: 38px;
+
+    padding: 0 17px;
+
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-family: inherit;
+
+    font-size: 12.5px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.notification-empty-button:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 1000px
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .notification-filter-bar {
+        flex-wrap: wrap;
+    }
+
+    .notification-search-box {
+        width: 360px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 700px
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .notification-table-header {
+        padding: 22px 18px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .notification-table-count {
+        align-self: flex-start;
+    }
+
+    .notification-filter-bar {
+        padding: 15px 18px;
+
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+    .notification-search-box,
+    .notification-status-filter {
+        width: 100%;
+    }
+
+    .notification-clear-button {
+        align-self: flex-start;
+    }
+
+    .notification-unread-info {
+        padding: 0 18px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .notification-table-card {
+        border-radius: 13px;
+    }
+
+    .notification-table-header h2 {
+        font-size: 19px;
+    }
+
+    .notification-table-header p {
+        font-size: 12.5px;
+    }
+
+    .notification-table-count {
+        font-size: 12px;
+    }
+
+    .notification-filter-bar {
+        padding: 13px 14px;
+    }
+
+    .notification-unread-info {
+        padding: 0 14px;
+
+        font-size: 12px;
+    }
+
+    .notification-table {
+        width: 1500px;
+        min-width: 1500px;
+    }
+
+}
+
+/* =========================================================
+   SEARCH BOX — FINAL ALIGNMENT FIX
+   ========================================================= */
+
+.notification-search-box {
+  position: relative !important;
+
+  width: 410px !important;
+  height: 46px !important;
+
+  display: flex !important;
+  align-items: center !important;
+
+  box-sizing: border-box !important;
+
+  padding: 0 !important;
+
+  overflow: hidden !important;
+}
+
+
+/* SEARCH ICON — FIXED INSIDE INPUT */
+
+.notification-search-box .notification-search-icon {
+  position: absolute !important;
+
+  left: 15px !important;
+  top: 50% !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  transform: translateY(-50%) !important;
+
+  color: #64748b !important;
+
+  font-size: 21px !important;
+  line-height: 1 !important;
+
+  pointer-events: none !important;
+
+  z-index: 2 !important;
+}
+
+
+/* INPUT */
+
+.notification-search-box input {
+  width: 100% !important;
+  height: 100% !important;
+
+  box-sizing: border-box !important;
+
+  margin: 0 !important;
+
+  padding: 0 15px 0 48px !important;
+
+  border: none !important;
+  outline: none !important;
+
+  background: transparent !important;
+
+  color: #344054 !important;
+
+  font-family: inherit !important;
+
+  font-size: 13.5px !important;
+  font-weight: 500 !important;
+
+  line-height: normal !important;
+}
+
+
+/* PLACEHOLDER */
+
+.notification-search-box input::placeholder {
+  color: #98a2b3 !important;
+
+  opacity: 1 !important;
+}
+
+
+/* FOCUS */
+
+.notification-search-box:focus-within {
+  border-color: #60a5fa !important;
+
+  background: #ffffff !important;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.09) !important;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+  .notification-search-box {
+    width: 100% !important;
+  }
+
+}

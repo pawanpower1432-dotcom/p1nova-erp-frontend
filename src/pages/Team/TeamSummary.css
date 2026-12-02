@@ -1,0 +1,398 @@
+/* =========================================================
+   P1NOVA ERP
+   TEAM SUMMARY
+   BLUE / INDIGO PROFESSIONAL THEME
+========================================================= */
+
+
+/* =========================================================
+   SUMMARY GRID
+========================================================= */
+
+.team-summary-grid {
+    width: 100%;
+    min-width: 0;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+
+    margin: 0 0 22px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SUMMARY CARD
+========================================================= */
+
+.team-summary-card {
+    position: relative;
+
+    min-width: 0;
+    min-height: 118px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 20px 22px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    border: 1px solid #d8e3f7;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #f8fbff 100%
+        );
+
+    box-shadow:
+        0 5px 18px rgba(37, 99, 235, 0.07);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+/* =========================================================
+   DECORATIVE CIRCLE
+========================================================= */
+
+.team-summary-card::after {
+    content: "";
+
+    position: absolute;
+
+    right: -32px;
+    bottom: -38px;
+
+    width: 112px;
+    height: 112px;
+
+    border-radius: 50%;
+
+    background: rgba(37, 99, 235, 0.07);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.team-summary-card:hover {
+    transform: translateY(-2px);
+
+    border-color: #bfd2f4;
+
+    box-shadow:
+        0 9px 25px rgba(37, 99, 235, 0.12);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.team-summary-icon {
+    position: relative;
+
+    z-index: 1;
+
+    flex: 0 0 54px;
+
+    width: 54px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    border: 1px solid #cfe0ff;
+
+    border-radius: 13px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e5efff 0%,
+            #dce9ff 100%
+        );
+
+    color: #1769e0;
+
+    font-size: 25px;
+    font-weight: 700;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   SUMMARY CONTENT
+========================================================= */
+
+.team-summary-content {
+    position: relative;
+
+    z-index: 1;
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.team-summary-content span {
+    display: block;
+
+    color: #60708d;
+
+    font-size: 12px;
+    font-weight: 650;
+
+    line-height: 1.35;
+
+    letter-spacing: 0.05px;
+}
+
+
+/* =========================================================
+   VALUE
+========================================================= */
+
+.team-summary-content strong {
+    display: block;
+
+    color: #14264a;
+
+    font-size: 28px;
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    letter-spacing: -0.5px;
+}
+
+
+/* =========================================================
+   CARD 1 — TOTAL TEAMS
+========================================================= */
+
+.team-summary-card:nth-child(1) {
+    border-left: 4px solid #2563eb;
+}
+
+.team-summary-card:nth-child(1) .team-summary-icon {
+    border-color: #c9ddff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e2efff 0%,
+            #dbeafe 100%
+        );
+
+    color: #2563eb;
+}
+
+.team-summary-card:nth-child(1) strong {
+    color: #1d4ed8;
+}
+
+
+/* =========================================================
+   CARD 2 — TEAM LEADS
+========================================================= */
+
+.team-summary-card:nth-child(2) {
+    border-left: 4px solid #16a36a;
+}
+
+.team-summary-card:nth-child(2)::after {
+    background: rgba(22, 163, 106, 0.08);
+}
+
+.team-summary-card:nth-child(2) .team-summary-icon {
+    border-color: #bcebd7;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e9fff5 0%,
+            #dcfce7 100%
+        );
+
+    color: #12945e;
+}
+
+.team-summary-card:nth-child(2) strong {
+    color: #138a5a;
+}
+
+
+/* =========================================================
+   CARD 3 — TEAM MEMBERS
+========================================================= */
+
+.team-summary-card:nth-child(3) {
+    border-left: 4px solid #7c3aed;
+}
+
+.team-summary-card:nth-child(3)::after {
+    background: rgba(124, 58, 237, 0.08);
+}
+
+.team-summary-card:nth-child(3) .team-summary-icon {
+    border-color: #ddd2ff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f1ebff 0%,
+            #ede9fe 100%
+        );
+
+    color: #7338d8;
+}
+
+.team-summary-card:nth-child(3) strong {
+    color: #6d28d9;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .team-summary-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 13px;
+    }
+
+    .team-summary-card {
+        min-height: 108px;
+
+        gap: 12px;
+
+        padding: 17px;
+    }
+
+    .team-summary-icon {
+        flex-basis: 46px;
+
+        width: 46px;
+        height: 46px;
+
+        border-radius: 11px;
+
+        font-size: 21px;
+    }
+
+    .team-summary-content strong {
+        font-size: 25px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .team-summary-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .team-summary-card:nth-child(3) {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 500px) {
+
+    .team-summary-grid {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+        margin-bottom: 18px;
+    }
+
+    .team-summary-card,
+    .team-summary-card:nth-child(3) {
+        grid-column: auto;
+
+        min-height: 96px;
+
+        padding: 16px;
+    }
+
+    .team-summary-icon {
+        flex-basis: 44px;
+
+        width: 44px;
+        height: 44px;
+
+        font-size: 20px;
+    }
+
+    .team-summary-content span {
+        font-size: 11px;
+    }
+
+    .team-summary-content strong {
+        font-size: 24px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .team-summary-card {
+        transition: none;
+    }
+
+}

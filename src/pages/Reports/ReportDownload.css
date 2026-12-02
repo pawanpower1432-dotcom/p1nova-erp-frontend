@@ -1,0 +1,328 @@
+/* =========================================================
+   REPORT DOWNLOAD
+========================================================= */
+
+.report-download {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   DOWNLOAD BUTTON
+========================================================= */
+
+.report-download-button {
+  min-width: 72px;
+  height: 32px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  padding: 0 10px;
+
+  box-sizing: border-box;
+
+  border-radius: 7px;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    color 0.16s ease,
+    box-shadow 0.16s ease,
+    transform 0.16s ease;
+}
+
+
+.report-download-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+
+.report-download-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+.report-download-button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   PDF BUTTON
+========================================================= */
+
+.report-download-pdf {
+  border: 1px solid #fecaca;
+
+  background: #fff7f7;
+
+  color: #b42318;
+}
+
+
+.report-download-pdf:hover:not(:disabled) {
+  border-color: #fca5a5;
+
+  background: #fef2f2;
+
+  box-shadow:
+    0 3px 9px rgba(180, 35, 24, 0.10);
+}
+
+
+.report-download-pdf:focus-visible {
+  outline: none;
+
+  box-shadow:
+    0 0 0 3px rgba(180, 35, 24, 0.12);
+}
+
+
+/* =========================================================
+   EXCEL BUTTON
+========================================================= */
+
+.report-download-excel {
+  border: 1px solid #bbf7d0;
+
+  background: #f5fdf8;
+
+  color: #15803d;
+}
+
+
+.report-download-excel:hover:not(:disabled) {
+  border-color: #86efac;
+
+  background: #f0fdf4;
+
+  box-shadow:
+    0 3px 9px rgba(21, 128, 61, 0.10);
+}
+
+
+.report-download-excel:focus-visible {
+  outline: none;
+
+  box-shadow:
+    0 0 0 3px rgba(21, 128, 61, 0.12);
+}
+
+
+/* =========================================================
+   FILE ICON
+========================================================= */
+
+.report-download-icon {
+  min-width: 24px;
+  height: 18px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 4px;
+
+  box-sizing: border-box;
+
+  border-radius: 4px;
+
+  font-size: 7px;
+  font-weight: 850;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   PDF ICON
+========================================================= */
+
+.report-download-pdf
+.report-download-icon {
+  background: #fee2e2;
+
+  color: #b42318;
+}
+
+
+/* =========================================================
+   EXCEL ICON
+========================================================= */
+
+.report-download-excel
+.report-download-icon {
+  background: #dcfce7;
+
+  color: #15803d;
+}
+
+
+/* =========================================================
+   BUTTON TEXT
+========================================================= */
+
+.report-download-text {
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   SPINNER
+========================================================= */
+
+.report-download-spinner {
+  width: 12px;
+  height: 12px;
+
+  flex: 0 0 12px;
+
+  box-sizing: border-box;
+
+  border: 2px solid currentColor;
+
+  border-right-color: transparent;
+
+  border-radius: 50%;
+
+  animation:
+    report-download-spin 0.7s linear infinite;
+}
+
+
+@keyframes report-download-spin {
+
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+
+/* =========================================================
+   COMPACT MODE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .report-download {
+    gap: 6px;
+  }
+
+
+  .report-download-button {
+    min-width: 66px;
+
+    height: 31px;
+
+    padding: 0 8px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .report-download {
+    gap: 6px;
+  }
+
+
+  .report-download-button {
+    min-width: 60px;
+
+    height: 30px;
+
+    padding: 0 7px;
+
+    gap: 5px;
+
+    border-radius: 6px;
+
+    font-size: 8px;
+  }
+
+
+  .report-download-icon {
+    min-width: 22px;
+
+    height: 17px;
+
+    font-size: 6.5px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .report-download-button {
+    min-width: 32px;
+
+    width: 32px;
+
+    padding: 0;
+  }
+
+
+  .report-download-text {
+    display: none;
+  }
+
+
+  .report-download-icon {
+    min-width: 24px;
+
+    height: 18px;
+  }
+
+
+  .report-download-spinner {
+    width: 11px;
+    height: 11px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .report-download-button {
+    transition: none;
+  }
+
+
+  .report-download-spinner {
+    animation: none;
+  }
+
+}

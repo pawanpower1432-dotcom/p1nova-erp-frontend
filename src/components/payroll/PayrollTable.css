@@ -1,0 +1,1292 @@
+/* =========================================================
+   P1NOVA ERP
+   PAYROLL MANAGEMENT
+   PAYROLL TABLE
+   Professional Blue / Indigo SaaS Theme
+   ========================================================= */
+
+
+/* =========================================================
+   MAIN PAYROLL CARD
+   ========================================================= */
+
+.payroll-card {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #dfe6f2;
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 8px 28px rgba(30, 41, 59, 0.065);
+}
+
+
+/* =========================================================
+   CARD HEADER
+   ========================================================= */
+
+.payroll-card .card-header {
+  width: 100%;
+  min-height: 116px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  padding: 24px 28px;
+
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #fbfcff 52%,
+      #f8faff 100%
+    );
+
+  border-bottom: 1px solid #e5eaf2;
+}
+
+
+/* =========================================================
+   HEADER CONTENT
+   ========================================================= */
+
+.payroll-card .card-header > div:first-child {
+  min-width: 0;
+
+  flex: 1;
+}
+
+.payroll-card .card-header h2 {
+  margin: 0;
+
+  color: #172554;
+
+  font-size: 21px;
+  font-weight: 800;
+
+  line-height: 1.25;
+
+  letter-spacing: -0.02em;
+}
+
+.payroll-card .card-header p {
+  margin: 7px 0 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   SEARCH + STATUS FILTER
+   ========================================================= */
+
+.payroll-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   INPUT + SELECT
+   ========================================================= */
+
+.payroll-filters input,
+.payroll-filters select {
+  height: 44px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d5deeb;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #334155;
+
+  font-family: inherit;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  outline: none;
+
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.payroll-filters input {
+  width: 275px;
+
+  padding: 0 14px;
+}
+
+.payroll-filters input::placeholder {
+  color: #9aa7b8;
+}
+
+.payroll-filters input:hover,
+.payroll-filters select:hover {
+  border-color: #b9c5d7;
+}
+
+.payroll-filters input:focus,
+.payroll-filters select:focus {
+  border-color: #6366f1;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.10);
+}
+
+
+/* =========================================================
+   STATUS SELECT
+   ========================================================= */
+
+.payroll-filters select {
+  width: 165px;
+
+  padding: 0 34px 0 13px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.payroll-card .table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  box-sizing: border-box;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    #b8c4e5
+    #f8fafc;
+
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.payroll-card .table-wrapper::-webkit-scrollbar {
+  width: 0;
+
+  height: 8px;
+}
+
+.payroll-card .table-wrapper::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+.payroll-card .table-wrapper::-webkit-scrollbar-thumb {
+  background: #b8c4e5;
+
+  border-radius: 999px;
+
+  border: 2px solid #f8fafc;
+}
+
+.payroll-card .table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #929fd0;
+}
+
+
+/* =========================================================
+   LOADING STATE
+   ========================================================= */
+
+.payroll-card .loading-state {
+  width: 100%;
+  min-height: 230px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  color: #64748b;
+
+  background: #ffffff;
+
+  font-size: 13px;
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   PAYROLL TABLE
+   =========================================================
+
+   EXACT 12-COLUMN STRUCTURE
+
+   1  ID
+   2  EMPLOYEE
+   3  MONTH
+   4  MONTHLY SALARY
+   5  WORKING DAYS
+   6  PAID DAYS
+   7  UNPAID DAYS
+   8  PER DAY
+   9  DEDUCTIONS
+   10 NET SALARY
+   11 STATUS
+   12 ACTION
+
+   Fixed minimum width prevents columns from
+   collapsing or overlapping.
+   ========================================================= */
+
+.payroll-table {
+  width: 100%;
+
+  min-width: 1420px;
+
+  table-layout: fixed;
+
+  border-collapse: separate;
+
+  border-spacing: 0;
+
+  box-sizing: border-box;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   EXACT COLUMN WIDTHS
+   ========================================================= */
+
+.payroll-table .col-id {
+  width: 5%;
+}
+
+.payroll-table .col-employee {
+  width: 18%;
+}
+
+.payroll-table .col-month {
+  width: 9%;
+}
+
+.payroll-table .col-salary {
+  width: 11%;
+}
+
+.payroll-table .col-days {
+  width: 7%;
+}
+
+.payroll-table .col-money {
+  width: 8%;
+}
+
+.payroll-table .col-status {
+  width: 9%;
+}
+
+.payroll-table .col-action {
+  width: 11%;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.payroll-table thead {
+  background:
+    linear-gradient(
+      90deg,
+      #eef2ff 0%,
+      #f2f6ff 42%,
+      #f5f3ff 100%
+    );
+}
+
+.payroll-table thead th {
+  height: 55px;
+
+  padding: 0 13px;
+
+  box-sizing: border-box;
+
+  color: #59677a;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 0.055em;
+
+  line-height: 1.2;
+
+  text-align: left;
+
+  vertical-align: middle;
+
+  white-space: nowrap;
+
+  border-bottom: 1px solid #dce4ef;
+}
+
+
+/* =========================================================
+   HEADER ALIGNMENT
+   ========================================================= */
+
+.payroll-table thead th:nth-child(1) {
+  text-align: center;
+}
+
+.payroll-table thead th:nth-child(5),
+.payroll-table thead th:nth-child(6),
+.payroll-table thead th:nth-child(7) {
+  text-align: center;
+}
+
+.payroll-table thead th:nth-child(11),
+.payroll-table thead th:nth-child(12) {
+  text-align: center;
+}
+
+
+/* =========================================================
+   BODY ROW
+   ========================================================= */
+
+.payroll-table tbody tr {
+  background: #ffffff;
+
+  transition:
+    background 0.16s ease;
+}
+
+
+/* Alternating rows */
+
+.payroll-table tbody tr:nth-child(even) {
+  background: #fafbff;
+}
+
+
+/* Hover */
+
+.payroll-table tbody tr:hover {
+  background:
+    linear-gradient(
+      90deg,
+      #f7f8ff 0%,
+      #f6faff 58%,
+      #fbf9ff 100%
+    );
+}
+
+
+/* =========================================================
+   BODY CELLS
+   ========================================================= */
+
+.payroll-table tbody td {
+  height: 78px;
+
+  padding: 10px 13px;
+
+  box-sizing: border-box;
+
+  color: #475569;
+
+  font-size: 12px;
+  font-weight: 550;
+
+  line-height: 1.35;
+
+  vertical-align: middle;
+
+  border-bottom: 1px solid #e8edf4;
+
+  overflow: hidden;
+}
+
+.payroll-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   ID
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(1) {
+  color: #526174;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+.payroll-table tbody td:nth-child(1) strong {
+  color: #475569;
+
+  font-size: 12px;
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   EMPLOYEE COLUMN
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(2) {
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   EMPLOYEE CELL
+   ========================================================= */
+
+.payroll-table .employee-cell {
+  width: 100%;
+
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   EMPLOYEE AVATAR
+   ========================================================= */
+
+.payroll-table .employee-avatar {
+  width: 40px;
+  height: 40px;
+
+  flex: 0 0 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #e0e7ff 0%,
+      #dbeafe 100%
+    );
+
+  border: 1px solid #c7d2fe;
+
+  color: #4f46e5;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  line-height: 1;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   EMPLOYEE TEXT
+   ========================================================= */
+
+.payroll-table .employee-cell > div:last-child {
+  min-width: 0;
+
+  max-width: calc(100% - 50px);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   EMPLOYEE NAME
+   ========================================================= */
+
+.payroll-table .employee-cell strong {
+  display: block;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  color: #24324a;
+
+  font-size: 12.5px;
+  font-weight: 750;
+
+  line-height: 1.3;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   EMPLOYEE ID
+   ========================================================= */
+
+.payroll-table .employee-cell small {
+  display: block;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  color: #8b98aa;
+
+  font-size: 10.5px;
+  font-weight: 500;
+
+  line-height: 1.3;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   MONTH
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(3) {
+  color: #526174;
+
+  font-size: 11.5px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   MONTHLY SALARY
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(4) {
+  color: #334155;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   WORKING / PAID / UNPAID DAYS
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(5),
+.payroll-table tbody td:nth-child(6),
+.payroll-table tbody td:nth-child(7) {
+  color: #475569;
+
+  font-size: 12px;
+  font-weight: 650;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   PAID DAYS
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(6) {
+  color: #15803d;
+}
+
+
+/* =========================================================
+   UNPAID DAYS
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(7) {
+  color: #dc2626;
+}
+
+
+/* =========================================================
+   MONEY COLUMNS
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(8),
+.payroll-table tbody td:nth-child(9),
+.payroll-table tbody td:nth-child(10) {
+  color: #475569;
+
+  font-size: 11.5px;
+  font-weight: 650;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   DEDUCTION
+   ========================================================= */
+
+.payroll-table tbody td.deduction-amount {
+  color: #dc2626;
+
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   NET SALARY
+   ========================================================= */
+
+.payroll-table .net-salary {
+  display: inline-block;
+
+  color: #047857;
+
+  font-size: 12.5px;
+  font-weight: 800;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS COLUMN
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(11) {
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS BADGE
+   ========================================================= */
+
+.payroll-table .status-badge {
+  min-width: 82px;
+  min-height: 31px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  padding: 0 10px;
+
+  box-sizing: border-box;
+
+  border-radius: 999px;
+
+  font-size: 9.5px;
+  font-weight: 800;
+
+  letter-spacing: 0.025em;
+
+  line-height: 1;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS DOT
+   ========================================================= */
+
+.payroll-table .status-dot {
+  width: 7px;
+  height: 7px;
+
+  flex: 0 0 7px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* =========================================================
+   GENERATED
+   ========================================================= */
+
+.payroll-table .status-badge.generated {
+  background: #fff7ed;
+
+  border: 1px solid #fed7aa;
+
+  color: #c2410c;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(194, 65, 12, 0.035);
+}
+
+
+/* =========================================================
+   PAID
+   ========================================================= */
+
+.payroll-table .status-badge.paid {
+  background: #dcfce7;
+
+  border: 1px solid #86efac;
+
+  color: #15803d;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(21, 128, 61, 0.035);
+}
+
+
+/* =========================================================
+   ACTION COLUMN
+   ========================================================= */
+
+.payroll-table tbody td:nth-child(12) {
+  padding-left: 8px;
+  padding-right: 8px;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   PAY BUTTON
+   ========================================================= */
+
+.payroll-table .pay-button {
+  min-width: 96px;
+  height: 32px;
+
+  padding: 0 11px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  border: 1px solid #c7d2fe;
+
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eef2ff 0%,
+      #e0e7ff 100%
+    );
+
+  color: #4338ca;
+
+  font-family: inherit;
+
+  font-size: 10px;
+  font-weight: 750;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.18s ease,
+    background 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+
+/* =========================================================
+   PAY BUTTON HOVER
+   ========================================================= */
+
+.payroll-table .pay-button:hover {
+  transform: translateY(-1px);
+
+  background:
+    linear-gradient(
+      135deg,
+      #e0e7ff 0%,
+      #c7d2fe 100%
+    );
+
+  border-color: #a5b4fc;
+
+  box-shadow:
+    0 5px 12px rgba(79, 70, 229, 0.12);
+}
+
+.payroll-table .pay-button:active {
+  transform: translateY(0);
+
+  box-shadow: none;
+}
+
+.payroll-table .pay-button:focus-visible {
+  outline: none;
+
+  border-color: #6366f1;
+
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+
+/* =========================================================
+   PAID LABEL
+   ========================================================= */
+
+.payroll-table .paid-label {
+  min-width: 58px;
+  min-height: 30px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  border-radius: 8px;
+
+  background: #f0fdf4;
+
+  border: 1px solid #bbf7d0;
+
+  color: #15803d;
+
+  font-size: 10px;
+  font-weight: 750;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.payroll-table .empty-state {
+  height: 180px;
+
+  padding: 30px;
+
+  box-sizing: border-box;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  text-align: center !important;
+
+  vertical-align: middle;
+
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+   ========================================================= */
+
+@media (min-width: 1400px) {
+
+  .payroll-card .card-header {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .payroll-table thead th {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .payroll-table tbody td {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .payroll-card .card-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 16px;
+
+    padding: 21px 22px;
+  }
+
+  .payroll-filters {
+    width: 100%;
+  }
+
+  .payroll-filters input {
+    flex: 1;
+
+    width: auto;
+  }
+
+  .payroll-filters select {
+    width: 175px;
+  }
+
+  /*
+    IMPORTANT:
+    Table remains 12 columns.
+    Horizontal scrolling is intentional.
+  */
+
+  .payroll-card .table-wrapper {
+    overflow-x: auto;
+  }
+
+  .payroll-table {
+    min-width: 1420px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .payroll-card .card-header {
+    padding: 19px;
+  }
+
+  .payroll-card .card-header h2 {
+    font-size: 20px;
+  }
+
+  .payroll-card .card-header p {
+    font-size: 12px;
+  }
+
+  .payroll-filters {
+    gap: 9px;
+  }
+
+  .payroll-table {
+    min-width: 1400px;
+  }
+
+  .payroll-table tbody td {
+    height: 76px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .payroll-card {
+    border-radius: 13px;
+  }
+
+  .payroll-card .card-header {
+    min-height: auto;
+
+    padding: 18px;
+
+    gap: 15px;
+  }
+
+  .payroll-card .card-header h2 {
+    font-size: 18px;
+  }
+
+  .payroll-card .card-header p {
+    margin-top: 6px;
+
+    font-size: 12px;
+  }
+
+  .payroll-filters {
+    width: 100%;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 9px;
+  }
+
+  .payroll-filters input,
+  .payroll-filters select {
+    width: 100%;
+  }
+
+  /*
+    Keep all 12 columns intact.
+  */
+
+  .payroll-card .table-wrapper {
+    overflow-x: auto;
+
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .payroll-table {
+    min-width: 1400px;
+  }
+
+  .payroll-table thead th {
+    height: 52px;
+
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .payroll-table tbody td {
+    height: 74px;
+
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .payroll-table .employee-avatar {
+    width: 38px;
+    height: 38px;
+
+    flex-basis: 38px;
+  }
+
+  .payroll-table .employee-cell {
+    gap: 9px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .payroll-table tbody tr,
+  .payroll-table .pay-button,
+  .payroll-filters input,
+  .payroll-filters select {
+    transition: none;
+  }
+
+}
+
+/* =========================================================
+   PAYROLL TABLE — CLEAN HEADER OVERRIDE
+   Text colors only — NO header background colors
+   ========================================================= */
+
+.payroll-table thead th {
+  background: #ffffff !important;
+
+  height: 58px;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 0.055em;
+
+  border-top: none;
+  border-bottom: 2px solid transparent;
+
+  vertical-align: middle;
+}
+
+
+/* ID — INDIGO */
+.payroll-table thead th:nth-child(1) {
+  background: #ffffff !important;
+  color: #4338ca !important;
+  border-bottom-color: #818cf8 !important;
+  text-align: center;
+}
+
+
+/* EMPLOYEE — BLUE */
+.payroll-table thead th:nth-child(2) {
+  background: #ffffff !important;
+  color: #2563eb !important;
+  border-bottom-color: #60a5fa !important;
+}
+
+
+/* MONTH — VIOLET */
+.payroll-table thead th:nth-child(3) {
+  background: #ffffff !important;
+  color: #7c3aed !important;
+  border-bottom-color: #a78bfa !important;
+}
+
+
+/* MONTHLY SALARY — GREEN */
+.payroll-table thead th:nth-child(4) {
+  background: #ffffff !important;
+  color: #047857 !important;
+  border-bottom-color: #34d399 !important;
+}
+
+
+/* WORKING DAYS — CYAN */
+.payroll-table thead th:nth-child(5) {
+  background: #ffffff !important;
+  color: #0891b2 !important;
+  border-bottom-color: #22d3ee !important;
+  text-align: center;
+}
+
+
+/* PAID DAYS — GREEN */
+.payroll-table thead th:nth-child(6) {
+  background: #ffffff !important;
+  color: #15803d !important;
+  border-bottom-color: #4ade80 !important;
+  text-align: center;
+}
+
+
+/* UNPAID DAYS — RED */
+.payroll-table thead th:nth-child(7) {
+  background: #ffffff !important;
+  color: #be123c !important;
+  border-bottom-color: #fb7185 !important;
+  text-align: center;
+}
+
+
+/* PER DAY — SKY */
+.payroll-table thead th:nth-child(8) {
+  background: #ffffff !important;
+  color: #0369a1 !important;
+  border-bottom-color: #38bdf8 !important;
+}
+
+
+/* DEDUCTIONS — ORANGE */
+.payroll-table thead th:nth-child(9) {
+  background: #ffffff !important;
+  color: #c2410c !important;
+  border-bottom-color: #fb923c !important;
+}
+
+
+/* NET SALARY — TEAL */
+.payroll-table thead th:nth-child(10) {
+  background: #ffffff !important;
+  color: #0f766e !important;
+  border-bottom-color: #2dd4bf !important;
+}
+
+
+/* STATUS — PURPLE */
+.payroll-table thead th:nth-child(11) {
+  background: #ffffff !important;
+  color: #7e22ce !important;
+  border-bottom-color: #c084fc !important;
+  text-align: center;
+}
+
+
+/* ACTION — SLATE */
+.payroll-table thead th:nth-child(12) {
+  background: #ffffff !important;
+  color: #475569 !important;
+  border-bottom-color: #94a3b8 !important;
+  text-align: center;
+}
+
+
+/* Remove any inherited header row background */
+.payroll-table thead,
+.payroll-table thead tr {
+  background: #ffffff !important;
+}
+
+
+/* Keep header clean on hover */
+.payroll-table thead th:hover {
+  background: #ffffff !important;
+  filter: none;
+}

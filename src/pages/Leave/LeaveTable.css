@@ -1,0 +1,2368 @@
+/* =========================================================
+   P1NOVA ERP
+   LEAVE TABLE
+   FINAL PROFESSIONAL VERSION
+   ========================================================= */
+
+
+/* =========================================================
+   ROOT CARD
+   ========================================================= */
+
+.leave-table-card {
+  width: 100%;
+  max-width: 100%;
+
+  margin: 0 0 24px;
+  padding: 26px 28px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #e3e9f1;
+  border-radius: 14px;
+
+  box-shadow:
+    0 2px 6px rgba(31, 45, 61, 0.025),
+    0 8px 24px rgba(31, 45, 61, 0.045);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.leave-table-header {
+  width: 100%;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 22px;
+
+  box-sizing: border-box;
+}
+
+
+.leave-table-heading {
+  min-width: 0;
+}
+
+
+.leave-table-heading h2 {
+  margin: 0 0 6px;
+
+  color: #172b4d;
+
+  font-size: 22px;
+  font-weight: 700;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.2px;
+}
+
+
+.leave-table-heading p {
+  margin: 0;
+
+  color: #718096;
+
+  font-size: 13px;
+  font-weight: 400;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   RECORD COUNT
+   ========================================================= */
+
+.leave-record-count {
+  flex: 0 0 auto;
+
+  min-width: 88px;
+  height: 34px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 14px;
+
+  box-sizing: border-box;
+
+  color: #1769aa;
+  background: #edf5ff;
+
+  border: 1px solid #dceaff;
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   FILTER AREA
+   ========================================================= */
+
+.leave-table-filters {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    160px
+    160px;
+
+  gap: 12px;
+
+  margin-bottom: 20px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.leave-search-field {
+  width: 100%;
+  min-width: 0;
+}
+
+
+.leave-search-field input {
+  width: 100%;
+  height: 44px;
+
+  display: block;
+
+  padding: 0 14px;
+
+  box-sizing: border-box;
+
+  color: #172b4d;
+  background: #ffffff;
+
+  border: 1px solid #d7e0eb;
+  border-radius: 9px;
+
+  outline: none;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.leave-search-field input::placeholder {
+  color: #98a2b3;
+}
+
+
+.leave-search-field input:hover {
+  border-color: #bdc9d7;
+}
+
+
+.leave-search-field input:focus {
+  border-color: #1976d2;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(25, 118, 210, 0.09);
+}
+
+
+/* =========================================================
+   FILTER SELECTS
+   ========================================================= */
+
+.leave-table-filters > select {
+  width: 100%;
+  height: 44px;
+
+  min-width: 0;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  color: #344054;
+  background: #ffffff;
+
+  border: 1px solid #d7e0eb;
+  border-radius: 9px;
+
+  outline: none;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.leave-table-filters > select:hover {
+  border-color: #bdc9d7;
+}
+
+
+.leave-table-filters > select:focus {
+  border-color: #1976d2;
+
+  box-shadow:
+    0 0 0 3px rgba(25, 118, 210, 0.09);
+}
+
+
+/* =========================================================
+   TABLE SCROLL CONTAINER
+   ========================================================= */
+
+.leave-table-scroll {
+  width: 100%;
+  max-width: 100%;
+
+  display: block;
+
+  box-sizing: border-box;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  border: 1px solid #e1e7ef;
+  border-radius: 11px;
+
+  background: #ffffff;
+
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: thin;
+  scrollbar-color:
+    #aebdcd
+    #edf2f7;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.leave-data-table {
+  width: 1450px !important;
+  min-width: 1450px !important;
+  max-width: 1450px !important;
+
+  margin: 0;
+
+  padding: 0;
+
+  table-layout: fixed !important;
+
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   EXACT COLUMN WIDTHS
+   =========================================================
+
+   ID            60px
+   EMPLOYEE      220px
+   LEAVE TYPE    130px
+   START DATE    140px
+   END DATE      140px
+   REASON        210px
+   STATUS        130px
+   APPLIED AT    220px
+   ACTIONS       200px
+
+   TOTAL         1450px
+   ========================================================= */
+
+
+/* ID */
+
+.leave-data-table .col-id {
+  width: 60px;
+}
+
+
+/* EMPLOYEE */
+
+.leave-data-table .col-employee {
+  width: 220px;
+}
+
+
+/* LEAVE TYPE */
+
+.leave-data-table .col-type {
+  width: 130px;
+}
+
+
+/* START DATE */
+
+.leave-data-table .col-start-date {
+  width: 140px;
+}
+
+
+/* END DATE */
+
+.leave-data-table .col-end-date {
+  width: 140px;
+}
+
+
+/* REASON */
+
+.leave-data-table .col-reason {
+  width: 210px;
+}
+
+
+/* STATUS */
+
+.leave-data-table .col-status {
+  width: 130px;
+}
+
+
+/* APPLIED AT */
+
+.leave-data-table .col-applied {
+  width: 220px;
+}
+
+
+/* ACTIONS */
+
+.leave-data-table .col-actions {
+  width: 200px;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.leave-data-table thead th {
+  height: 54px;
+
+  padding: 0 14px;
+
+  box-sizing: border-box;
+
+  background: #f6f8fb;
+
+  border-bottom: 1px solid #dfe6ee;
+
+  font-family: inherit;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  text-align: left;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.45px;
+
+  white-space: nowrap;
+
+  vertical-align: middle;
+}
+
+
+/* =========================================================
+   MULTI-COLOR HEADER TEXT
+   ========================================================= */
+
+.leave-data-table thead th:nth-child(1) {
+  color: #1976d2;
+}
+
+
+.leave-data-table thead th:nth-child(2) {
+  color: #6750a4;
+}
+
+
+.leave-data-table thead th:nth-child(3) {
+  color: #00897b;
+}
+
+
+.leave-data-table thead th:nth-child(4) {
+  color: #1565c0;
+}
+
+
+.leave-data-table thead th:nth-child(5) {
+  color: #5e35b1;
+}
+
+
+.leave-data-table thead th:nth-child(6) {
+  color: #8d6e63;
+}
+
+
+.leave-data-table thead th:nth-child(7) {
+  color: #00897b;
+}
+
+
+.leave-data-table thead th:nth-child(8) {
+  color: #546e7a;
+}
+
+
+.leave-data-table thead th:nth-child(9) {
+  color: #d97706;
+}
+
+
+/* =========================================================
+   TABLE BODY
+   ========================================================= */
+
+.leave-data-table tbody td {
+  height: 76px;
+
+  padding: 10px 14px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #edf1f5;
+
+  color: #526581;
+
+  font-size: 12px;
+  font-weight: 400;
+
+  vertical-align: middle;
+
+  white-space: nowrap;
+}
+
+
+.leave-data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+.leave-data-table tbody tr:hover td {
+  background: #fafcff;
+}
+
+
+/* =========================================================
+   ID
+   ========================================================= */
+
+.leave-id-badge {
+  width: 30px;
+  height: 30px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  color: #1976d2;
+
+  background: #edf5ff;
+
+  border: 1px solid #dbeaff;
+
+  border-radius: 50%;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   EMPLOYEE
+   ========================================================= */
+
+.leave-employee {
+  width: 100%;
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+
+.leave-avatar {
+  flex: 0 0 36px;
+
+  width: 36px;
+  height: 36px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  color: #2769a8;
+
+  background: #edf5ff;
+
+  border: 1px solid #d9e9fb;
+
+  border-radius: 50%;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+.leave-employee-info {
+  min-width: 0;
+
+  overflow: hidden;
+}
+
+
+.leave-employee-info strong {
+  display: block;
+
+  max-width: 155px;
+
+  overflow: hidden;
+
+  color: #243b5a;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  line-height: 1.4;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+.leave-employee-info small {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #8a98aa;
+
+  font-size: 10px;
+
+  line-height: 1.2;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   LEAVE TYPE
+   ========================================================= */
+
+.leave-type {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 70px;
+  height: 30px;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  color: #1769aa;
+
+  background: #eaf3ff;
+
+  border-radius: 999px;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* Sick */
+
+.leave-type.sick {
+  color: #b54708;
+
+  background: #fff0df;
+}
+
+
+/* Earned */
+
+.leave-type.earned {
+  color: #16834f;
+
+  background: #e5f8ed;
+}
+
+
+/* Unpaid */
+
+.leave-type.unpaid {
+  color: #667085;
+
+  background: #f0f2f5;
+}
+
+
+/* =========================================================
+   DATES
+   ========================================================= */
+
+.leave-date {
+  display: inline-block;
+
+  color: #526581;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   REASON
+   ========================================================= */
+
+.leave-reason {
+  display: block;
+
+  width: 100%;
+  max-width: 180px;
+
+  overflow: hidden;
+
+  color: #526581;
+
+  font-size: 11px;
+  font-weight: 400;
+
+  line-height: 1.4;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.leave-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  min-width: 90px;
+  height: 31px;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  border-radius: 999px;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+.leave-status-dot {
+  width: 6px;
+  height: 6px;
+
+  flex: 0 0 6px;
+
+  border-radius: 50%;
+}
+
+
+/* Pending */
+
+.leave-status.pending {
+  color: #9a6700;
+
+  background: #fff3d8;
+}
+
+
+.leave-status.pending .leave-status-dot {
+  background: #f59e0b;
+}
+
+
+/* Approved */
+
+.leave-status.approved {
+  color: #16834f;
+
+  background: #dcf7e8;
+}
+
+
+.leave-status.approved .leave-status-dot {
+  background: #22a06b;
+}
+
+
+/* Rejected */
+
+.leave-status.rejected {
+  color: #d92d20;
+
+  background: #ffe7e5;
+}
+
+
+.leave-status.rejected .leave-status-dot {
+  background: #e5484d;
+}
+
+
+/* =========================================================
+   APPLIED AT
+   ========================================================= */
+
+.leave-applied-at {
+  display: block;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  color: #718096;
+
+  font-size: 10px;
+  font-weight: 500;
+
+  line-height: 1.4;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.leave-action-buttons {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  white-space: nowrap;
+}
+
+
+.leave-approve,
+.leave-reject {
+  flex: 0 0 auto;
+
+  width: 78px;
+  min-width: 78px;
+
+  height: 34px;
+
+  padding: 0 10px;
+
+  box-sizing: border-box;
+
+  border-radius: 7px;
+
+  font-family: inherit;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* Approve */
+
+.leave-approve {
+  color: #16834f;
+
+  background: #f2fbf6;
+
+  border: 1px solid #9fdbb8;
+}
+
+
+.leave-approve:hover:not(:disabled) {
+  background: #e5f8ed;
+
+  border-color: #70c796;
+
+  box-shadow:
+    0 3px 8px rgba(34, 160, 107, 0.10);
+
+  transform: translateY(-1px);
+}
+
+
+/* Reject */
+
+.leave-reject {
+  color: #d92d20;
+
+  background: #fff7f6;
+
+  border: 1px solid #efaaa4;
+}
+
+
+.leave-reject:hover:not(:disabled) {
+  background: #ffedeb;
+
+  border-color: #e58981;
+
+  box-shadow:
+    0 3px 8px rgba(229, 72, 77, 0.10);
+
+  transform: translateY(-1px);
+}
+
+
+/* Disabled */
+
+.leave-approve:disabled,
+.leave-reject:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   COMPLETED ACTION LABEL
+   ========================================================= */
+
+.leave-completed {
+  display: inline-flex;
+  align-items: center;
+
+  color: #8a98aa;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.leave-loading {
+  min-height: 220px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+}
+
+
+.leave-loading p {
+  margin: 0;
+
+  color: #718096;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   SPINNER
+   ========================================================= */
+
+.leave-spinner {
+  width: 30px;
+  height: 30px;
+
+  box-sizing: border-box;
+
+  border: 3px solid #e4edf7;
+
+  border-top-color: #1976d2;
+
+  border-radius: 50%;
+
+  animation:
+    leave-table-spin 0.8s linear infinite;
+}
+
+
+@keyframes leave-table-spin {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.leave-empty {
+  min-height: 220px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+}
+
+
+.leave-empty-icon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 12px;
+
+  background: #edf4fc;
+
+  border-radius: 50%;
+
+  font-size: 22px;
+}
+
+
+.leave-empty h3 {
+  margin: 0 0 6px;
+
+  color: #344054;
+
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+.leave-empty p {
+  margin: 0;
+
+  color: #8a98aa;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.leave-table-scroll::-webkit-scrollbar {
+  height: 10px;
+}
+
+
+.leave-table-scroll::-webkit-scrollbar-track {
+  background: #edf2f7;
+
+  border-radius: 10px;
+}
+
+
+.leave-table-scroll::-webkit-scrollbar-thumb {
+  background: #aebdcd;
+
+  border: 2px solid #edf2f7;
+
+  border-radius: 10px;
+}
+
+
+.leave-table-scroll::-webkit-scrollbar-thumb:hover {
+  background: #8798aa;
+}
+
+
+/* =========================================================
+   TABLE SCROLL EDGE
+   ========================================================= */
+
+.leave-table-scroll {
+  scrollbar-width: thin;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .leave-table-card {
+    padding: 22px;
+  }
+
+
+  .leave-table-filters {
+    grid-template-columns:
+      minmax(0, 1fr)
+      145px
+      145px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+  .leave-table-card {
+    padding: 18px 14px;
+
+    border-radius: 12px;
+  }
+
+
+  .leave-table-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+
+  .leave-table-filters {
+    grid-template-columns: 1fr;
+  }
+
+
+  /*
+     IMPORTANT:
+     The table remains 1450px.
+     Only the table wrapper scrolls horizontally.
+  */
+
+  .leave-data-table {
+    width: 1450px !important;
+    min-width: 1450px !important;
+    max-width: 1450px !important;
+  }
+
+}
+
+/* =========================================================
+   P1NOVA ERP
+   LEAVE TABLE
+   FINAL CENTER ALIGNMENT OVERRIDE
+   ========================================================= */
+
+
+/* =========================================================
+   ALL TABLE HEADERS — EXACT CENTER
+   ========================================================= */
+
+.leave-table-card .leave-data-table thead th {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+
+/* =========================================================
+   ALL TABLE VALUES — EXACT CENTER
+   ========================================================= */
+
+.leave-table-card .leave-data-table tbody td {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+
+/* =========================================================
+   ID
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(1) {
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   EMPLOYEE COLUMN
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(2) {
+  text-align: center !important;
+}
+
+
+/*
+   Employee avatar + name block
+   centered as one unit
+*/
+
+.leave-table-card .leave-employee {
+  width: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  gap: 10px !important;
+}
+
+
+.leave-table-card .leave-employee-info {
+  text-align: left !important;
+
+  min-width: 0;
+
+  max-width: 155px;
+}
+
+
+/* =========================================================
+   LEAVE TYPE
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(3) {
+  text-align: center !important;
+}
+
+
+.leave-table-card .leave-type {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+
+/* =========================================================
+   START DATE
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(4) {
+  text-align: center !important;
+}
+
+
+.leave-table-card .leave-date {
+  display: inline-block !important;
+
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   END DATE
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(5) {
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   REASON
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(6) {
+  text-align: center !important;
+}
+
+
+.leave-table-card .leave-reason {
+  width: 100% !important;
+
+  max-width: 100% !important;
+
+  display: block !important;
+
+  text-align: center !important;
+
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(7) {
+  text-align: center !important;
+}
+
+
+.leave-table-card .leave-status {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+
+/* =========================================================
+   APPLIED AT
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(8) {
+  text-align: center !important;
+}
+
+
+.leave-table-card .leave-applied-at {
+  width: 100% !important;
+
+  display: block !important;
+
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(9) {
+  text-align: center !important;
+}
+
+
+.leave-table-card .leave-action-buttons {
+  width: 100% !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  gap: 8px !important;
+}
+
+
+/* =========================================================
+   COMPLETED ACTION LABEL
+   ========================================================= */
+
+.leave-table-card .leave-completed {
+  display: inline-flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   ID BADGE CENTER
+   ========================================================= */
+
+.leave-table-card .leave-id-badge {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+
+/* =========================================================
+   HEADER COLOURS — KEEP MULTI COLOR
+   ========================================================= */
+
+.leave-table-card .leave-data-table thead th:nth-child(1) {
+  color: #1976d2 !important;
+}
+
+.leave-table-card .leave-data-table thead th:nth-child(2) {
+  color: #6750a4 !important;
+}
+
+.leave-table-card .leave-data-table thead th:nth-child(3) {
+  color: #00897b !important;
+}
+
+.leave-table-card .leave-data-table thead th:nth-child(4) {
+  color: #1565c0 !important;
+}
+
+.leave-table-card .leave-data-table thead th:nth-child(5) {
+  color: #5e35b1 !important;
+}
+
+.leave-table-card .leave-data-table thead th:nth-child(6) {
+  color: #8d6e63 !important;
+}
+
+.leave-table-card .leave-data-table thead th:nth-child(7) {
+  color: #00897b !important;
+}
+
+.leave-table-card .leave-data-table thead th:nth-child(8) {
+  color: #546e7a !important;
+}
+
+.leave-table-card .leave-data-table thead th:nth-child(9) {
+  color: #d97706 !important;
+}
+
+
+/* =========================================================
+   EXACT COLUMN CENTERING
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+thead th,
+.leave-table-card .leave-data-table
+tbody td {
+  box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   PREVENT TEXT FROM DRIFTING
+   ========================================================= */
+
+.leave-table-card .leave-data-table
+tbody td:nth-child(4),
+.leave-table-card .leave-data-table
+tbody td:nth-child(5),
+.leave-table-card .leave-data-table
+tbody td:nth-child(6),
+.leave-table-card .leave-data-table
+tbody td:nth-child(7),
+.leave-table-card .leave-data-table
+tbody td:nth-child(8) {
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   BUTTON TEXT
+   ========================================================= */
+
+.leave-table-card .leave-approve,
+.leave-table-card .leave-reject {
+  text-align: center !important;
+}
+
+/* =========================================================
+   P1NOVA ERP
+   LEAVE TABLE
+   PREMIUM MULTI-COLOR OVERRIDE
+   ========================================================= */
+
+
+/* =========================================================
+   TABLE CARD
+   ========================================================= */
+
+.leave-table-card {
+  background: #ffffff !important;
+
+  border: 1px solid #dce5f0 !important;
+
+  box-shadow:
+    0 4px 12px rgba(37, 99, 235, 0.04),
+    0 12px 30px rgba(15, 23, 42, 0.055) !important;
+}
+
+
+/* =========================================================
+   TABLE HEADER SECTION
+   ========================================================= */
+
+.leave-table-card .leave-table-header {
+  background:
+    linear-gradient(
+      100deg,
+      #f8fbff 0%,
+      #faf9ff 50%,
+      #f5fbff 100%
+    ) !important;
+
+  border-bottom: 1px solid #e1e8f2 !important;
+}
+
+
+/* =========================================================
+   TABLE TITLE
+   ========================================================= */
+
+.leave-table-card .leave-table-heading {
+  color: #172554 !important;
+}
+
+.leave-table-card .leave-record-count {
+  color: #64748b !important;
+}
+
+
+/* =========================================================
+   SEARCH / FILTER AREA
+   ========================================================= */
+
+.leave-table-card .leave-table-filters {
+  background: #ffffff !important;
+}
+
+.leave-table-card .leave-search-field {
+  background: #f8fbff !important;
+
+  border-color: #d5dfeb !important;
+}
+
+.leave-table-card .leave-search-field:hover {
+  border-color: #93c5fd !important;
+}
+
+.leave-table-card .leave-search-field:focus {
+  background: #ffffff !important;
+
+  border-color: #2563eb !important;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.09) !important;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.leave-table-card .leave-data-table thead th {
+  background: #f8fafc !important;
+
+  border-bottom: 2px solid #dbe4ef !important;
+
+  font-weight: 700 !important;
+
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   INDIVIDUAL HEADER COLORS
+   ========================================================= */
+
+
+/* ID - BLUE */
+
+.leave-table-card .leave-data-table thead th:nth-child(1) {
+  color: #2563eb !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #eff6ff,
+      #f8fbff
+    ) !important;
+
+  border-bottom-color: #93c5fd !important;
+}
+
+
+/* EMPLOYEE - VIOLET */
+
+.leave-table-card .leave-data-table thead th:nth-child(2) {
+  color: #7c3aed !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #f5f3ff,
+      #faf9ff
+    ) !important;
+
+  border-bottom-color: #c4b5fd !important;
+}
+
+
+/* LEAVE TYPE - TEAL */
+
+.leave-table-card .leave-data-table thead th:nth-child(3) {
+  color: #0f766e !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #f0fdfa,
+      #f7fffd
+    ) !important;
+
+  border-bottom-color: #99f6e4 !important;
+}
+
+
+/* START DATE - CYAN */
+
+.leave-table-card .leave-data-table thead th:nth-child(4) {
+  color: #0891b2 !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #ecfeff,
+      #f7feff
+    ) !important;
+
+  border-bottom-color: #a5f3fc !important;
+}
+
+
+/* END DATE - INDIGO */
+
+.leave-table-card .leave-data-table thead th:nth-child(5) {
+  color: #4f46e5 !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #eef2ff,
+      #f8f9ff
+    ) !important;
+
+  border-bottom-color: #c7d2fe !important;
+}
+
+
+/* REASON - ORANGE */
+
+.leave-table-card .leave-data-table thead th:nth-child(6) {
+  color: #c2410c !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #fff7ed,
+      #fffbf7
+    ) !important;
+
+  border-bottom-color: #fed7aa !important;
+}
+
+
+/* STATUS - GREEN */
+
+.leave-table-card .leave-data-table thead th:nth-child(7) {
+  color: #059669 !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #ecfdf5,
+      #f6fffb
+    ) !important;
+
+  border-bottom-color: #a7f3d0 !important;
+}
+
+
+/* APPLIED AT - SLATE */
+
+.leave-table-card .leave-data-table thead th:nth-child(8) {
+  color: #475569 !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #f1f5f9,
+      #f8fafc
+    ) !important;
+
+  border-bottom-color: #cbd5e1 !important;
+}
+
+
+/* ACTIONS - ROSE */
+
+.leave-table-card .leave-data-table thead th:nth-child(9) {
+  color: #e11d48 !important;
+
+  background:
+    linear-gradient(
+      180deg,
+      #fff1f2,
+      #fff8f8
+    ) !important;
+
+  border-bottom-color: #fda4af !important;
+}
+
+
+/* =========================================================
+   TABLE BODY
+   ========================================================= */
+
+.leave-table-card .leave-data-table tbody td {
+  color: #334155 !important;
+
+  background: #ffffff !important;
+
+  text-align: center !important;
+
+  border-bottom: 1px solid #edf1f6 !important;
+}
+
+
+/* =========================================================
+   ALTERNATE ROW
+   ========================================================= */
+
+.leave-table-card .leave-data-table tbody tr:nth-child(even) td {
+  background: #fbfdff !important;
+}
+
+
+/* =========================================================
+   ROW HOVER
+   ========================================================= */
+
+.leave-table-card .leave-data-table tbody tr:hover td {
+  background:
+    linear-gradient(
+      90deg,
+      #f8fbff,
+      #f9faff,
+      #f7fcff
+    ) !important;
+}
+
+
+/* =========================================================
+   ID BADGE
+   ========================================================= */
+
+.leave-table-card .leave-id-badge {
+  color: #2563eb !important;
+
+  background: #eff6ff !important;
+
+  border: 1px solid #bfdbfe !important;
+}
+
+
+/* =========================================================
+   EMPLOYEE AREA
+   ========================================================= */
+
+.leave-table-card .leave-employee {
+  justify-content: center !important;
+}
+
+.leave-table-card .leave-avatar {
+  color: #4f46e5 !important;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eef2ff,
+      #f5f3ff
+    ) !important;
+
+  border: 1px solid #c7d2fe !important;
+}
+
+.leave-table-card .leave-employee-info {
+  text-align: left !important;
+}
+
+.leave-table-card .leave-employee-info strong {
+  color: #172b4d !important;
+}
+
+.leave-table-card .leave-employee-info span {
+  color: #64748b !important;
+}
+
+
+/* =========================================================
+   LEAVE TYPE
+   ========================================================= */
+
+.leave-table-card .leave-type {
+  color: #0f766e !important;
+
+  background: #ecfdf5 !important;
+
+  border: 1px solid #a7f3d0 !important;
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.leave-table-card .leave-date {
+  color: #0891b2 !important;
+}
+
+
+/* =========================================================
+   REASON
+   ========================================================= */
+
+.leave-table-card .leave-reason {
+  color: #475569 !important;
+
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.leave-table-card .leave-status {
+  font-weight: 650 !important;
+}
+
+
+/* PENDING */
+
+.leave-table-card .status-pending {
+  color: #b45309 !important;
+
+  background: #fff7ed !important;
+
+  border: 1px solid #fed7aa !important;
+}
+
+
+/* APPROVED */
+
+.leave-table-card .status-approved {
+  color: #047857 !important;
+
+  background: #ecfdf5 !important;
+
+  border: 1px solid #a7f3d0 !important;
+}
+
+
+/* REJECTED */
+
+.leave-table-card .status-rejected {
+  color: #be123c !important;
+
+  background: #fff1f2 !important;
+
+  border: 1px solid #fecdd3 !important;
+}
+
+
+/* =========================================================
+   STATUS DOTS
+   ========================================================= */
+
+.leave-table-card .status-pending .leave-status-dot {
+  background: #f59e0b !important;
+}
+
+.leave-table-card .status-approved .leave-status-dot {
+  background: #10b981 !important;
+}
+
+.leave-table-card .status-rejected .leave-status-dot {
+  background: #f43f5e !important;
+}
+
+
+/* =========================================================
+   APPLIED AT
+   ========================================================= */
+
+.leave-table-card .leave-applied-at {
+  color: #64748b !important;
+
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   ACTION BUTTON AREA
+   ========================================================= */
+
+.leave-table-card .leave-action-buttons {
+  justify-content: center !important;
+}
+
+
+/* =========================================================
+   APPROVE BUTTON
+   ========================================================= */
+
+.leave-table-card .leave-approve {
+  color: #047857 !important;
+
+  background: #ecfdf5 !important;
+
+  border: 1px solid #86efac !important;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+.leave-table-card .leave-approve:hover:not(:disabled) {
+  color: #ffffff !important;
+
+  background: #059669 !important;
+
+  border-color: #059669 !important;
+
+  box-shadow:
+    0 4px 10px rgba(5, 150, 105, 0.18);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   REJECT BUTTON
+   ========================================================= */
+
+.leave-table-card .leave-reject {
+  color: #be123c !important;
+
+  background: #fff1f2 !important;
+
+  border: 1px solid #fda4af !important;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+.leave-table-card .leave-reject:hover:not(:disabled) {
+  color: #ffffff !important;
+
+  background: #e11d48 !important;
+
+  border-color: #e11d48 !important;
+
+  box-shadow:
+    0 4px 10px rgba(225, 29, 72, 0.18);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   COMPLETED
+   ========================================================= */
+
+.leave-table-card .leave-completed {
+  color: #64748b !important;
+
+  background: #f1f5f9 !important;
+
+  border: 1px solid #cbd5e1 !important;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.leave-table-card .leave-loading {
+  color: #2563eb !important;
+
+  background: #f8fbff !important;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.leave-table-card .leave-empty {
+  color: #64748b !important;
+
+  background: #fbfdff !important;
+}
+
+.leave-table-card .leave-empty-icon {
+  color: #7c3aed !important;
+
+  background: #f5f3ff !important;
+
+  border: 1px solid #ddd6fe !important;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.leave-table-card .leave-table-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.leave-table-card .leave-table-scroll::-webkit-scrollbar-track {
+  background: #eef2f7;
+
+  border-radius: 10px;
+}
+
+.leave-table-card .leave-table-scroll::-webkit-scrollbar-thumb {
+  background:
+    linear-gradient(
+      90deg,
+      #93c5fd,
+      #a5b4fc,
+      #67e8f9
+    );
+
+  border-radius: 10px;
+}
+
+.leave-table-card .leave-table-scroll::-webkit-scrollbar-thumb:hover {
+  background:
+    linear-gradient(
+      90deg,
+      #60a5fa,
+      #818cf8,
+      #22d3ee
+    );
+}
+
+/* =========================================================
+   P1NOVA ERP
+   LEAVE TABLE - FINAL HEADER + ACTION OVERRIDE
+   ========================================================= */
+
+
+/* =========================================================
+   TABLE HEADER
+   No colored background
+   Text colors only
+   ========================================================= */
+
+.leave-table-card .leave-data-table thead th {
+  background: #ffffff !important;
+
+  border-bottom: 1px solid #dfe6ef !important;
+
+  font-size: 12px !important;
+  font-weight: 700 !important;
+
+  letter-spacing: 0.45px;
+
+  text-align: center !important;
+}
+
+
+/* =========================================================
+   HEADER TEXT COLORS ONLY
+   ========================================================= */
+
+
+/* ID */
+
+.leave-table-card .leave-data-table thead th:nth-child(1) {
+  color: #2563eb !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* EMPLOYEE */
+
+.leave-table-card .leave-data-table thead th:nth-child(2) {
+  color: #6366f1 !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* LEAVE TYPE */
+
+.leave-table-card .leave-data-table thead th:nth-child(3) {
+  color: #0f766e !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* START DATE */
+
+.leave-table-card .leave-data-table thead th:nth-child(4) {
+  color: #0284c7 !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* END DATE */
+
+.leave-table-card .leave-data-table thead th:nth-child(5) {
+  color: #4f46e5 !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* REASON */
+
+.leave-table-card .leave-data-table thead th:nth-child(6) {
+  color: #c2410c !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* STATUS */
+
+.leave-table-card .leave-data-table thead th:nth-child(7) {
+  color: #059669 !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* APPLIED AT */
+
+.leave-table-card .leave-data-table thead th:nth-child(8) {
+  color: #475569 !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* ACTIONS */
+
+.leave-table-card .leave-data-table thead th:nth-child(9) {
+  color: #e11d48 !important;
+
+  background: #ffffff !important;
+
+  border-bottom-color: #dbe4ef !important;
+}
+
+
+/* =========================================================
+   TABLE BODY - CLEAN WHITE
+   ========================================================= */
+
+.leave-table-card .leave-data-table tbody td {
+  background: #ffffff !important;
+
+  border-bottom: 1px solid #edf1f5 !important;
+
+  text-align: center !important;
+}
+
+
+/* Alternate rows - extremely subtle */
+
+.leave-table-card .leave-data-table tbody tr:nth-child(even) td {
+  background: #fcfdff !important;
+}
+
+
+/* Hover */
+
+.leave-table-card .leave-data-table tbody tr:hover td {
+  background: #f8fbff !important;
+}
+
+
+/* =========================================================
+   ACTION AREA
+   ========================================================= */
+
+.leave-table-card .leave-action-buttons {
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  gap: 8px !important;
+
+  width: 100%;
+}
+
+
+/* =========================================================
+   COMMON ACTION BUTTON
+   ========================================================= */
+
+.leave-table-card .leave-action-buttons button {
+  min-width: 76px !important;
+  height: 34px !important;
+
+  display: inline-flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  padding: 0 13px !important;
+
+  border-radius: 8px !important;
+
+  font-family: inherit !important;
+
+  font-size: 12px !important;
+  font-weight: 650 !important;
+
+  line-height: 1 !important;
+
+  cursor: pointer;
+
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.15s ease !important;
+}
+
+
+/* =========================================================
+   APPROVE
+   ========================================================= */
+
+.leave-table-card .leave-approve {
+  color: #047857 !important;
+
+  background: #f0fdf7 !important;
+
+  border: 1px solid #86efac !important;
+
+  box-shadow: none !important;
+}
+
+.leave-table-card .leave-approve:hover:not(:disabled) {
+  color: #ffffff !important;
+
+  background: #059669 !important;
+
+  border-color: #059669 !important;
+
+  box-shadow:
+    0 4px 10px rgba(5, 150, 105, 0.18) !important;
+
+  transform: translateY(-1px);
+}
+
+.leave-table-card .leave-approve:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   REJECT
+   ========================================================= */
+
+.leave-table-card .leave-reject {
+  color: #be123c !important;
+
+  background: #fff7f8 !important;
+
+  border: 1px solid #fda4af !important;
+
+  box-shadow: none !important;
+}
+
+.leave-table-card .leave-reject:hover:not(:disabled) {
+  color: #ffffff !important;
+
+  background: #e11d48 !important;
+
+  border-color: #e11d48 !important;
+
+  box-shadow:
+    0 4px 10px rgba(225, 29, 72, 0.18) !important;
+
+  transform: translateY(-1px);
+}
+
+.leave-table-card .leave-reject:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   COMPLETED / ALREADY PROCESSED
+   ========================================================= */
+
+.leave-table-card .leave-completed {
+  min-width: 82px !important;
+  height: 32px !important;
+
+  display: inline-flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  padding: 0 12px !important;
+
+  color: #64748b !important;
+
+  background: #f1f5f9 !important;
+
+  border: 1px solid #d7dee8 !important;
+
+  border-radius: 999px !important;
+
+  font-size: 11px !important;
+  font-weight: 650 !important;
+
+  letter-spacing: 0.15px;
+}
+
+
+/* =========================================================
+   ACTION BUTTON DISABLED
+   ========================================================= */
+
+.leave-table-card .leave-action-buttons button:disabled {
+  cursor: not-allowed !important;
+
+  opacity: 0.55 !important;
+
+  transform: none !important;
+
+  box-shadow: none !important;
+}
+
+
+/* =========================================================
+   ACTION COLUMN
+   ========================================================= */
+
+.leave-table-card .leave-data-table th:nth-child(9),
+.leave-table-card .leave-data-table td:nth-child(9) {
+  text-align: center !important;
+
+  vertical-align: middle !important;
+}
+
+
+/* =========================================================
+   FINAL CENTER ALIGNMENT
+   ========================================================= */
+
+.leave-table-card .leave-data-table th,
+.leave-table-card .leave-data-table td {
+  vertical-align: middle !important;
+}

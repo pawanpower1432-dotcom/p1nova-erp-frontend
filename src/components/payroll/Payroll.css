@@ -1,0 +1,455 @@
+/* =========================================================
+   P1NOVA ERP
+   PAYROLL MANAGEMENT
+   MAIN PAGE
+   Professional Blue / Indigo SaaS Theme
+   ========================================================= */
+
+
+/* =========================================================
+   MAIN PAGE
+   ========================================================= */
+
+.payroll-page {
+  width: 100%;
+  min-height: 100%;
+
+  box-sizing: border-box;
+
+  padding: 28px 30px 42px;
+
+  background:
+    radial-gradient(
+      circle at 8% 7%,
+      rgba(99, 102, 241, 0.13) 0,
+      rgba(99, 102, 241, 0.045) 23%,
+      transparent 43%
+    ),
+    radial-gradient(
+      circle at 92% 10%,
+      rgba(59, 130, 246, 0.12) 0,
+      rgba(59, 130, 246, 0.04) 24%,
+      transparent 44%
+    ),
+    radial-gradient(
+      circle at 82% 88%,
+      rgba(139, 92, 246, 0.08) 0,
+      rgba(139, 92, 246, 0.025) 25%,
+      transparent 46%
+    ),
+    linear-gradient(
+      135deg,
+      #f3f6ff 0%,
+      #f8faff 45%,
+      #f3f7ff 72%,
+      #f8f5ff 100%
+    );
+
+  overflow-x: hidden;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.payroll-page > .page-header {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 28px;
+
+  margin-bottom: 24px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADER TEXT
+   ========================================================= */
+
+.payroll-page > .page-header > div:first-child {
+  min-width: 0;
+  flex: 1;
+}
+
+.payroll-page > .page-header h1 {
+  margin: 0;
+
+  color: #172554;
+
+  font-size: 30px;
+  font-weight: 800;
+
+  line-height: 1.2;
+
+  letter-spacing: -0.028em;
+}
+
+.payroll-page > .page-header p {
+  margin: 8px 0 0;
+
+  max-width: 650px;
+
+  color: #64748b;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  line-height: 1.55;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.payroll-page .primary-button {
+  min-width: 148px;
+  height: 46px;
+
+  padding: 0 20px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5 0%,
+      #6366f1 48%,
+      #2563eb 100%
+    );
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 13px;
+  font-weight: 750;
+
+  line-height: 1;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(79, 70, 229, 0.22);
+
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    filter 0.18s ease;
+}
+
+.payroll-page .primary-button:hover {
+  transform: translateY(-1px);
+
+  filter: brightness(1.035);
+
+  box-shadow:
+    0 11px 26px rgba(79, 70, 229, 0.28);
+}
+
+.payroll-page .primary-button:active {
+  transform: translateY(0);
+
+  box-shadow:
+    0 6px 14px rgba(79, 70, 229, 0.18);
+}
+
+.payroll-page .primary-button:focus-visible {
+  outline: none;
+
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.16),
+    0 8px 20px rgba(79, 70, 229, 0.20);
+}
+
+.payroll-page .primary-button:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  filter: none;
+
+  box-shadow:
+    0 4px 10px rgba(79, 70, 229, 0.10);
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.payroll-page > .error-message {
+  width: 100%;
+
+  margin-bottom: 20px;
+
+  padding: 13px 16px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+
+  border: 1px solid #fecdd3;
+  border-left: 4px solid #f43f5e;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #fff1f2 0%,
+      #fff7f8 100%
+    );
+
+  color: #be123c;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  line-height: 1.45;
+
+  box-shadow:
+    0 5px 16px rgba(190, 24, 93, 0.055);
+}
+
+
+/* =========================================================
+   SUMMARY SECTION SPACING
+   ========================================================= */
+
+.payroll-page > .payroll-summary,
+.payroll-page > .summary-grid {
+  width: 100%;
+
+  margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   FORM SPACING
+   ========================================================= */
+
+.payroll-page > .payroll-form-card {
+  width: 100%;
+
+  margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   TABLE SPACING
+   ========================================================= */
+
+.payroll-page > .payroll-card,
+.payroll-page > .payroll-table-card {
+  width: 100%;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   GENERAL BOX SIZING
+   ========================================================= */
+
+.payroll-page *,
+.payroll-page *::before,
+.payroll-page *::after {
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TABLET — 1100px
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .payroll-page {
+    padding: 24px 22px 36px;
+  }
+
+  .payroll-page > .page-header {
+    align-items: flex-start;
+
+    gap: 18px;
+  }
+
+  .payroll-page > .page-header h1 {
+    font-size: 28px;
+  }
+
+  .payroll-page > .page-header p {
+    max-width: 580px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET — 900px
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .payroll-page {
+    padding: 22px 20px 34px;
+  }
+
+  .payroll-page > .page-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 16px;
+
+    margin-bottom: 22px;
+  }
+
+  .payroll-page > .page-header .primary-button {
+    align-self: flex-start;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET — 768px
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  .payroll-page {
+    padding: 20px 17px 32px;
+  }
+
+  .payroll-page > .page-header h1 {
+    font-size: 26px;
+  }
+
+  .payroll-page > .page-header p {
+    margin-top: 7px;
+
+    font-size: 13px;
+  }
+
+  .payroll-page .primary-button {
+    height: 44px;
+
+    min-width: 142px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE — 600px
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .payroll-page {
+    padding: 18px 14px 30px;
+  }
+
+  .payroll-page > .page-header {
+    gap: 14px;
+
+    margin-bottom: 20px;
+  }
+
+  .payroll-page > .page-header h1 {
+    font-size: 23px;
+
+    letter-spacing: -0.02em;
+  }
+
+  .payroll-page > .page-header p {
+    margin-top: 6px;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+  }
+
+  .payroll-page > .page-header .primary-button {
+    width: 100%;
+
+    height: 44px;
+
+    align-self: stretch;
+  }
+
+  .payroll-page > .error-message {
+    margin-bottom: 16px;
+
+    padding: 12px 14px;
+
+    font-size: 12px;
+  }
+
+  .payroll-page > .payroll-summary,
+  .payroll-page > .summary-grid {
+    margin-bottom: 18px;
+  }
+
+  .payroll-page > .payroll-form-card {
+    margin-bottom: 18px;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .payroll-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .payroll-page > .page-header h1 {
+    font-size: 21px;
+  }
+
+  .payroll-page > .page-header p {
+    font-size: 11.5px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .payroll-page .primary-button {
+    transition: none;
+  }
+
+}

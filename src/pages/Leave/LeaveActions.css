@@ -1,0 +1,1116 @@
+/* =========================================================
+   P1NOVA ERP
+   LEAVE ACTIONS
+   PREMIUM MULTI-COLOR THEME
+   ========================================================= */
+
+
+/* =========================================================
+   MAIN CARD
+   ========================================================= */
+
+.leave-card {
+  width: 100%;
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #e3eaf3;
+  border-radius: 16px;
+
+  box-shadow:
+    0 2px 6px rgba(15, 23, 42, 0.025),
+    0 10px 30px rgba(15, 23, 42, 0.055);
+
+  transition:
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.leave-card:hover {
+  border-color: #d8e2ef;
+
+  box-shadow:
+    0 4px 10px rgba(15, 23, 42, 0.035),
+    0 14px 35px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================================================
+   CARD HEADER
+   ========================================================= */
+
+.leave-actions-header {
+  width: 100%;
+  min-height: 96px;
+
+  padding: 20px 24px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #f8fbff 65%,
+      #f5f9ff 100%
+    );
+
+  border-bottom: 1px solid #e8eef6;
+}
+
+
+/* =========================================================
+   TITLE AREA
+   ========================================================= */
+
+.leave-actions-title {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  min-width: 0;
+}
+
+
+/* =========================================================
+   HEADER ICON
+   ========================================================= */
+
+.leave-actions-icon {
+  width: 52px;
+  height: 52px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #4f46e5
+    );
+
+  border-radius: 13px;
+
+  font-size: 30px;
+  font-weight: 400;
+
+  line-height: 1;
+
+  box-shadow:
+    0 5px 14px rgba(37, 99, 235, 0.22);
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.leave-actions-title h2 {
+  margin: 0;
+
+  color: #172b4d;
+
+  font-size: 21px;
+  font-weight: 750;
+
+  line-height: 1.3;
+}
+
+.leave-actions-title p {
+  margin: 5px 0 0;
+
+  color: #718096;
+
+  font-size: 13px;
+  font-weight: 400;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   OPEN / CLOSE BUTTON
+   ========================================================= */
+
+.leave-actions-toggle {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #334155;
+
+  background: #ffffff;
+
+  border: 1px solid #d8e1ec;
+  border-radius: 10px;
+
+  font-size: 24px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.leave-actions-toggle:hover {
+  color: #2563eb;
+
+  background: #eff6ff;
+
+  border-color: #93c5fd;
+
+  box-shadow:
+    0 3px 8px rgba(37, 99, 235, 0.12);
+}
+
+.leave-actions-toggle:active {
+  transform: scale(0.95);
+}
+
+.leave-actions-toggle span {
+  display: block;
+
+  transition:
+    transform 0.25s ease;
+}
+
+.leave-actions-toggle .rotate-up {
+  transform: rotate(180deg);
+}
+
+.leave-actions-toggle .rotate-down {
+  transform: rotate(0deg);
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.leave-form {
+  width: 100%;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  column-gap: 30px;
+  row-gap: 22px;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   FORM ERROR
+   ========================================================= */
+
+.leave-form .form-error {
+  grid-column: 1 / -1;
+
+  min-height: 44px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 11px 14px;
+
+  box-sizing: border-box;
+
+  color: #b91c1c;
+
+  background:
+    linear-gradient(
+      90deg,
+      #fff1f2,
+      #fff8f8
+    );
+
+  border: 1px solid #fecaca;
+  border-left: 4px solid #dc2626;
+
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.form-error-icon {
+  width: 20px;
+  height: 20px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  color: #ffffff;
+
+  background: #dc2626;
+
+  border-radius: 50%;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   FORM FIELD
+   ========================================================= */
+
+.leave-form .form-field {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+/* =========================================================
+   FULL WIDTH FIELD
+   ========================================================= */
+
+.leave-form .form-field-full {
+  grid-column: 1 / -1;
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.leave-form .form-field label {
+  min-height: 20px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  color: #334155;
+
+  font-size: 13px;
+  font-weight: 650;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   LABEL ICONS
+   ========================================================= */
+
+.field-label-icon {
+  width: 22px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* BLUE */
+
+.employee-icon,
+.date-icon {
+  color: #2563eb;
+}
+
+
+/* PURPLE */
+
+.type-icon {
+  color: #7c3aed;
+}
+
+
+/* CYAN */
+
+.reason-icon {
+  color: #0891b2;
+
+  font-size: 11px;
+
+  letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   INPUTS
+   ========================================================= */
+
+.leave-form input,
+.leave-form select,
+.leave-form textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  color: #334155;
+
+  background: #ffffff;
+
+  border: 1px solid #d8e1ec;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+/* =========================================================
+   INPUT / SELECT
+   ========================================================= */
+
+.leave-form input,
+.leave-form select {
+  height: 48px;
+
+  padding: 0 14px;
+}
+
+
+/* =========================================================
+   TEXTAREA
+   ========================================================= */
+
+.leave-form textarea {
+  min-height: 112px;
+
+  padding: 13px 14px;
+
+  resize: vertical;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+   ========================================================= */
+
+.leave-form input::placeholder,
+.leave-form textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+/* =========================================================
+   HOVER
+   ========================================================= */
+
+.leave-form input:hover:not(:disabled),
+.leave-form select:hover:not(:disabled),
+.leave-form textarea:hover:not(:disabled) {
+  border-color: #b8c5d6;
+}
+
+
+/* =========================================================
+   FOCUS
+   ========================================================= */
+
+.leave-form input:focus,
+.leave-form select:focus,
+.leave-form textarea:focus {
+  outline: none;
+
+  border-color: #2563eb;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+/* =========================================================
+   DATE INPUT
+   ========================================================= */
+
+.leave-form input[type="date"] {
+  color-scheme: light;
+}
+
+
+/* =========================================================
+   DISABLED
+   ========================================================= */
+
+.leave-form input:disabled,
+.leave-form select:disabled,
+.leave-form textarea:disabled {
+  color: #94a3b8;
+
+  background: #f8fafc;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   REASON COUNTER
+   ========================================================= */
+
+.reason-counter {
+  align-self: flex-end;
+
+  margin-top: -3px;
+
+  color: #94a3b8;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+   ========================================================= */
+
+.leave-form .form-actions {
+  grid-column: 1 / -1;
+
+  display: flex;
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  padding-top: 4px;
+
+  border-top: 1px solid #edf1f6;
+}
+
+
+/* =========================================================
+   BUTTON BASE
+   ========================================================= */
+
+.leave-form .form-actions button {
+  min-width: 112px;
+  height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 0 18px;
+
+  box-sizing: border-box;
+
+  font-family: inherit;
+
+  font-size: 13px;
+  font-weight: 650;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+.leave-form .leave-reset-button {
+  color: #475569;
+
+  background: #ffffff;
+
+  border: 1px solid #d5deea;
+  border-radius: 9px;
+}
+
+.leave-form .leave-reset-button:hover:not(:disabled) {
+  color: #2563eb;
+
+  background: #eff6ff;
+
+  border-color: #93c5fd;
+
+  box-shadow:
+    0 3px 8px rgba(37, 99, 235, 0.09);
+
+  transform: translateY(-1px);
+}
+
+.leave-form .leave-reset-button span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+
+/* =========================================================
+   SUBMIT
+   ========================================================= */
+
+.leave-form .leave-submit-button {
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #4f46e5
+    );
+
+  border: 1px solid #2563eb;
+  border-radius: 9px;
+
+  box-shadow:
+    0 4px 10px rgba(37, 99, 235, 0.18);
+}
+
+.leave-form .leave-submit-button:hover:not(:disabled) {
+  background:
+    linear-gradient(
+      135deg,
+      #1d4ed8,
+      #4338ca
+    );
+
+  box-shadow:
+    0 6px 15px rgba(37, 99, 235, 0.25);
+
+  transform: translateY(-1px);
+}
+
+.leave-form .leave-submit-button:active:not(:disabled),
+.leave-form .leave-reset-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   DISABLED BUTTONS
+   ========================================================= */
+
+.leave-form .form-actions button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+  transform: none;
+}
+
+
+/* =========================================================
+   FOCUS VISIBLE
+   ========================================================= */
+
+.leave-actions-toggle:focus-visible,
+.leave-form button:focus-visible {
+  outline: 2px solid rgba(37, 99, 235, 0.35);
+
+  outline-offset: 2px;
+}
+
+
+/* =========================================================
+   RESPONSIVE - 900px
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .leave-form {
+    column-gap: 20px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - 768px
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  .leave-actions-header {
+    min-height: 88px;
+
+    padding: 18px 20px;
+  }
+
+  .leave-actions-icon {
+    width: 46px;
+    height: 46px;
+
+    border-radius: 11px;
+
+    font-size: 27px;
+  }
+
+  .leave-actions-title h2 {
+    font-size: 19px;
+  }
+
+  .leave-actions-title p {
+    font-size: 12px;
+  }
+
+  .leave-form {
+    grid-template-columns: 1fr;
+
+    gap: 19px;
+
+    padding: 20px;
+  }
+
+  .leave-form .form-field-full {
+    grid-column: auto;
+  }
+
+  .leave-form .form-actions {
+    grid-column: auto;
+
+    justify-content: flex-end;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE - 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .leave-actions-header {
+    min-height: 78px;
+
+    padding: 15px 14px;
+  }
+
+  .leave-actions-title {
+    gap: 10px;
+  }
+
+  .leave-actions-icon {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 10px;
+
+    font-size: 24px;
+  }
+
+  .leave-actions-title h2 {
+    font-size: 17px;
+  }
+
+  .leave-actions-title p {
+    max-width: 210px;
+
+    font-size: 11px;
+  }
+
+  .leave-actions-toggle {
+    width: 36px;
+    height: 36px;
+
+    border-radius: 9px;
+
+    font-size: 21px;
+  }
+
+  .leave-form {
+    padding: 16px 14px;
+
+    gap: 17px;
+  }
+
+  .leave-form input,
+  .leave-form select {
+    height: 46px;
+
+    font-size: 13px;
+  }
+
+  .leave-form textarea {
+    min-height: 100px;
+
+    font-size: 13px;
+  }
+
+  .leave-form .form-actions {
+    flex-direction: column-reverse;
+
+    align-items: stretch;
+
+    gap: 9px;
+  }
+
+  .leave-form .form-actions button {
+    width: 100%;
+  }
+
+}
+
+/* =========================================================
+   P1NOVA ERP
+   LEAVE MANAGEMENT
+   PREMIUM COLOR OVERRIDE
+   ========================================================= */
+
+
+/* =========================================================
+   APPLY LEAVE CARD
+   ========================================================= */
+
+.leave-card {
+  background: #ffffff;
+
+  border: 1px solid #dbe4f0;
+
+  box-shadow:
+    0 4px 12px rgba(37, 99, 235, 0.05),
+    0 12px 32px rgba(71, 85, 105, 0.06);
+}
+
+
+/* =========================================================
+   HEADER - LIGHT BLUE / VIOLET
+   ========================================================= */
+
+.leave-actions-header {
+  background:
+    linear-gradient(
+      100deg,
+      #f0f7ff 0%,
+      #f7f5ff 55%,
+      #f4fbff 100%
+    );
+
+  border-bottom: 1px solid #dfe8f5;
+}
+
+
+/* =========================================================
+   APPLY ICON
+   ========================================================= */
+
+.leave-actions-icon {
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb 0%,
+      #4f46e5 55%,
+      #7c3aed 100%
+    );
+
+  box-shadow:
+    0 6px 16px rgba(79, 70, 229, 0.22);
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.leave-actions-title h2 {
+  color: #172554;
+}
+
+.leave-actions-title p {
+  color: #64748b;
+}
+
+
+/* =========================================================
+   TOGGLE
+   ========================================================= */
+
+.leave-actions-toggle {
+  color: #475569;
+
+  background: #ffffff;
+
+  border-color: #cbd8e8;
+}
+
+.leave-actions-toggle:hover {
+  color: #4f46e5;
+
+  background: #eef2ff;
+
+  border-color: #a5b4fc;
+
+  box-shadow:
+    0 4px 10px rgba(79, 70, 229, 0.12);
+}
+
+
+/* =========================================================
+   FORM LABEL COLORS
+   ========================================================= */
+
+.leave-form .form-field label {
+  color: #334155;
+}
+
+
+/* Employee */
+
+.employee-icon {
+  color: #2563eb;
+}
+
+
+/* Leave Type */
+
+.type-icon {
+  color: #7c3aed;
+}
+
+
+/* Dates */
+
+.date-icon {
+  color: #0891b2;
+}
+
+
+/* Reason */
+
+.reason-icon {
+  color: #ea580c;
+}
+
+
+/* =========================================================
+   INPUTS - SOFT COLOUR
+   ========================================================= */
+
+.leave-form input,
+.leave-form select,
+.leave-form textarea {
+  color: #334155;
+
+  background: #fbfdff;
+
+  border-color: #d5dfeb;
+}
+
+
+/* Different subtle backgrounds */
+
+.leave-form input[type="number"] {
+  background: #f8fbff;
+}
+
+.leave-form select {
+  background: #faf8ff;
+}
+
+.leave-form input[type="date"] {
+  background: #f7fcfc;
+}
+
+.leave-form textarea {
+  background: #fffaf7;
+}
+
+
+/* =========================================================
+   INPUT HOVER
+   ========================================================= */
+
+.leave-form input[type="number"]:hover:not(:disabled) {
+  border-color: #93c5fd;
+}
+
+.leave-form select:hover:not(:disabled) {
+  border-color: #c4b5fd;
+}
+
+.leave-form input[type="date"]:hover:not(:disabled) {
+  border-color: #67e8f9;
+}
+
+.leave-form textarea:hover:not(:disabled) {
+  border-color: #fdba74;
+}
+
+
+/* =========================================================
+   INPUT FOCUS - BLUE
+   ========================================================= */
+
+.leave-form input:focus,
+.leave-form select:focus,
+.leave-form textarea:focus {
+  background: #ffffff;
+
+  border-color: #2563eb !important;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.09) !important;
+}
+
+
+/* =========================================================
+   REASON COUNTER
+   ========================================================= */
+
+.reason-counter {
+  color: #94a3b8;
+}
+
+
+/* =========================================================
+   FORM DIVIDER
+   ========================================================= */
+
+.leave-form .form-actions {
+  border-top-color: #e5eaf2;
+}
+
+
+/* =========================================================
+   RESET BUTTON
+   ========================================================= */
+
+.leave-form .leave-reset-button {
+  color: #475569;
+
+  background: #ffffff;
+
+  border-color: #cbd5e1;
+}
+
+.leave-form .leave-reset-button:hover:not(:disabled) {
+  color: #475569;
+
+  background: #f1f5f9;
+
+  border-color: #94a3b8;
+
+  box-shadow:
+    0 4px 10px rgba(71, 85, 105, 0.08);
+}
+
+
+/* =========================================================
+   APPLY BUTTON - BLUE + VIOLET
+   ========================================================= */
+
+.leave-form .leave-submit-button {
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb 0%,
+      #4f46e5 60%,
+      #6366f1 100%
+    );
+
+  border-color: #4f46e5;
+
+  box-shadow:
+    0 5px 14px rgba(79, 70, 229, 0.20);
+}
+
+.leave-form .leave-submit-button:hover:not(:disabled) {
+  background:
+    linear-gradient(
+      135deg,
+      #1d4ed8 0%,
+      #4338ca 60%,
+      #4f46e5 100%
+    );
+
+  box-shadow:
+    0 7px 18px rgba(79, 70, 229, 0.28);
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.leave-form .form-error {
+  color: #be123c;
+
+  background:
+    linear-gradient(
+      100deg,
+      #fff1f2,
+      #fff7f8
+    );
+
+  border-color: #fecdd3;
+  border-left-color: #e11d48;
+}
+
+.form-error-icon {
+  background: #e11d48;
+}
+
+
+/* =========================================================
+   DISABLED
+   ========================================================= */
+
+.leave-form input:disabled,
+.leave-form select:disabled,
+.leave-form textarea:disabled {
+  background: #f8fafc;
+
+  color: #94a3b8;
+}

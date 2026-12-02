@@ -1,0 +1,625 @@
+/* =========================================================
+   ATTENDANCE REPORT
+========================================================= */
+
+.report-attendance {
+  width: 100%;
+
+  margin-top: 22px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #dfe5ee;
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 3px 12px rgba(15, 23, 42, 0.035);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.report-attendance-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 21px 22px;
+
+  border-bottom: 1px solid #e8edf3;
+}
+
+
+.report-attendance-label {
+  display: inline-block;
+
+  margin-bottom: 5px;
+
+  color: #2457a6;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.9px;
+}
+
+
+.report-attendance-header h3 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 17px;
+  font-weight: 750;
+
+  line-height: 1.35;
+}
+
+
+.report-attendance-header p {
+  margin: 5px 0 0;
+
+  color: #64748b;
+
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   RECORD COUNT
+========================================================= */
+
+.report-attendance-count {
+  min-width: 72px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+
+  flex-shrink: 0;
+}
+
+
+.report-attendance-count strong {
+  color: #172033;
+
+  font-size: 21px;
+  font-weight: 800;
+
+  line-height: 1;
+}
+
+
+.report-attendance-count span {
+  margin-top: 4px;
+
+  color: #94a3b8;
+
+  font-size: 9px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.report-attendance-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.report-attendance-table {
+  width: 100%;
+
+  min-width: 820px;
+
+  border-collapse: collapse;
+
+  table-layout: auto;
+}
+
+
+.report-attendance-table thead {
+  background: #f8fafc;
+}
+
+
+.report-attendance-table th {
+  height: 42px;
+
+  padding: 0 16px;
+
+  border-bottom: 1px solid #e2e8f0;
+
+  color: #64748b;
+
+  font-size: 9.5px;
+  font-weight: 800;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  letter-spacing: 0.55px;
+
+  white-space: nowrap;
+}
+
+
+.report-attendance-table td {
+  padding: 14px 16px;
+
+  border-bottom: 1px solid #edf1f5;
+
+  color: #334155;
+
+  font-size: 11.5px;
+
+  vertical-align: middle;
+
+  white-space: nowrap;
+}
+
+
+.report-attendance-table tbody tr {
+  transition:
+    background-color 0.15s ease;
+}
+
+
+.report-attendance-table tbody tr:hover {
+  background: #fafcff;
+}
+
+
+.report-attendance-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   EMPLOYEE
+========================================================= */
+
+.attendance-employee {
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+
+  min-width: 145px;
+}
+
+
+.attendance-employee strong {
+  overflow: hidden;
+
+  color: #172033;
+
+  font-size: 11.5px;
+  font-weight: 700;
+
+  text-overflow: ellipsis;
+}
+
+
+.attendance-employee small {
+  color: #94a3b8;
+
+  font-size: 9.5px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.attendance-date {
+  color: #475569;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   TIME
+========================================================= */
+
+.attendance-time {
+  color: #475569;
+
+  font-size: 10.5px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   WORKING HOURS
+========================================================= */
+
+.attendance-hours {
+  color: #172033;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.attendance-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 68px;
+  min-height: 24px;
+
+  padding: 0 9px;
+
+  box-sizing: border-box;
+
+  border-radius: 20px;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.25px;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   PRESENT
+========================================================= */
+
+.attendance-status-present {
+  border: 1px solid #bbf7d0;
+
+  background: #f0fdf4;
+
+  color: #15803d;
+}
+
+
+/* =========================================================
+   ABSENT
+========================================================= */
+
+.attendance-status-absent {
+  border: 1px solid #fecaca;
+
+  background: #fef2f2;
+
+  color: #b91c1c;
+}
+
+
+/* =========================================================
+   LATE
+========================================================= */
+
+.attendance-status-late {
+  border: 1px solid #fed7aa;
+
+  background: #fff7ed;
+
+  color: #c2410c;
+}
+
+
+/* =========================================================
+   HALF DAY
+========================================================= */
+
+.attendance-status-half_day,
+.attendance-status-half-day {
+  border: 1px solid #fde68a;
+
+  background: #fffbeb;
+
+  color: #a16207;
+}
+
+
+/* =========================================================
+   ON LEAVE
+========================================================= */
+
+.attendance-status-on_leave,
+.attendance-status-on-leave {
+  border: 1px solid #ddd6fe;
+
+  background: #f5f3ff;
+
+  color: #6d28d9;
+}
+
+
+/* =========================================================
+   DEFAULT
+========================================================= */
+
+.attendance-status-default {
+  border: 1px solid #dbe3ec;
+
+  background: #f8fafc;
+
+  color: #64748b;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.report-attendance-footer {
+  padding: 12px 18px;
+
+  border-top: 1px solid #edf1f5;
+
+  background: #fafbfd;
+
+  color: #94a3b8;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  text-align: right;
+}
+
+
+.report-attendance-footer strong {
+  color: #475569;
+
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.report-attendance-empty {
+  min-height: 250px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px 20px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+}
+
+
+.report-attendance-empty-icon {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 13px;
+
+  border-radius: 50%;
+
+  background: #eef2f7;
+
+  color: #64748b;
+
+  font-size: 17px;
+  font-weight: 800;
+}
+
+
+.report-attendance-empty h4 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 15px;
+  font-weight: 750;
+}
+
+
+.report-attendance-empty p {
+  max-width: 360px;
+
+  margin: 6px 0 0;
+
+  color: #94a3b8;
+
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+.report-attendance-table-wrapper::-webkit-scrollbar {
+  height: 7px;
+}
+
+
+.report-attendance-table-wrapper::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+
+.report-attendance-table-wrapper::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+
+  background: #cbd5e1;
+}
+
+
+.report-attendance-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .report-attendance-header {
+    padding: 18px;
+  }
+
+
+  .report-attendance-table th,
+  .report-attendance-table td {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .report-attendance {
+    margin-top: 18px;
+
+    border-radius: 11px;
+  }
+
+
+  .report-attendance-header {
+    align-items: flex-start;
+
+    padding: 17px;
+
+    gap: 12px;
+  }
+
+
+  .report-attendance-header h3 {
+    font-size: 15px;
+  }
+
+
+  .report-attendance-header p {
+    max-width: 250px;
+
+    font-size: 10.5px;
+  }
+
+
+  .report-attendance-count {
+    min-width: 55px;
+  }
+
+
+  .report-attendance-count strong {
+    font-size: 18px;
+  }
+
+
+  .report-attendance-table {
+    min-width: 760px;
+  }
+
+
+  .report-attendance-table th {
+    height: 39px;
+
+    padding: 0 12px;
+
+    font-size: 8.5px;
+  }
+
+
+  .report-attendance-table td {
+    padding: 12px;
+
+    font-size: 10.5px;
+  }
+
+
+  .report-attendance-footer {
+    padding: 11px 14px;
+
+    font-size: 9.5px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .report-attendance-header {
+    padding: 15px;
+  }
+
+
+  .report-attendance-label {
+    font-size: 8px;
+  }
+
+
+  .report-attendance-header h3 {
+    font-size: 14px;
+  }
+
+
+  .report-attendance-count strong {
+    font-size: 17px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .report-attendance-table tbody tr {
+    transition: none;
+  }
+
+}

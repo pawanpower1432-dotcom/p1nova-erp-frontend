@@ -1,0 +1,619 @@
+/* =========================================================
+   P1NOVA ERP
+   RECENT EMPLOYEES
+========================================================= */
+
+.recent-employees {
+  width: 100%;
+  min-width: 0;
+
+  margin-top: 18px;
+
+  border: 1px solid #e1e8f2;
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 4px 18px rgba(15, 23, 42, 0.045);
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.recent-employees-header {
+  width: 100%;
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 16px;
+
+  padding: 18px 20px;
+
+  border-bottom: 1px solid #edf1f6;
+
+  box-sizing: border-box;
+}
+
+
+.recent-employees-header > div {
+  min-width: 0;
+}
+
+
+.recent-employees-label {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #2164a5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  line-height: 1.2;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+
+.recent-employees-header h2 {
+  margin: 0;
+
+  color: #173765;
+
+  font-size: 19px;
+  font-weight: 800;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.2px;
+}
+
+
+/* =========================================================
+   VIEW ALL
+========================================================= */
+
+.recent-employees-view-button {
+  flex: 0 0 auto;
+
+  padding: 6px 2px;
+
+  border: 0;
+
+  background: transparent;
+
+  color: #2563eb;
+
+  font-family: inherit;
+
+  font-size: 10px;
+  font-weight: 750;
+
+  line-height: 1.2;
+
+  cursor: pointer;
+
+  transition:
+    color 0.18s ease,
+    transform 0.18s ease;
+}
+
+
+.recent-employees-view-button:hover {
+  color: #1d4ed8;
+
+  transform: translateX(2px);
+}
+
+
+.recent-employees-view-button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+
+  border-radius: 4px;
+}
+
+
+/* =========================================================
+   LIST
+========================================================= */
+
+.recent-employees-list {
+  width: 100%;
+  min-width: 0;
+
+  padding: 4px 14px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   EMPLOYEE ROW
+========================================================= */
+
+.recent-employee-row {
+  width: 100%;
+  min-width: 0;
+  min-height: 62px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 16px;
+
+  padding: 9px 8px;
+
+  border-bottom: 1px solid #f0f3f7;
+
+  box-sizing: border-box;
+}
+
+
+.recent-employee-row:last-child {
+  border-bottom: 0;
+}
+
+
+/* =========================================================
+   USER
+========================================================= */
+
+.recent-employee-user {
+  min-width: 0;
+
+  flex: 1 1 auto;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   AVATAR
+========================================================= */
+
+.recent-employee-avatar {
+  width: 38px;
+  height: 38px;
+
+  flex: 0 0 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #dce8f8;
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #edf4ff,
+      #e2edff
+    );
+
+  color: #2563eb;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   EMPLOYEE INFO
+========================================================= */
+
+.recent-employee-info {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+
+  overflow: hidden;
+}
+
+
+.recent-employee-info strong {
+  display: block;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  color: #263b5b;
+
+  font-size: 11px;
+  font-weight: 750;
+
+  line-height: 1.3;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.recent-employee-info small {
+  display: block;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  color: #8b98aa;
+
+  font-size: 8.5px;
+  font-weight: 600;
+
+  line-height: 1.3;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS BADGE
+========================================================= */
+
+.recent-employee-status {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 6px;
+
+  flex: 0 0 auto;
+
+  padding: 5px 9px;
+
+  border-radius: 20px;
+
+  background: #eaf8f0;
+
+  color: #16844e;
+
+  font-size: 8.5px;
+  font-weight: 750;
+
+  line-height: 1.2;
+
+  white-space: nowrap;
+}
+
+
+.recent-employee-status > span {
+  width: 5px;
+  height: 5px;
+
+  flex: 0 0 5px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* =========================================================
+   STATUS VARIANTS
+========================================================= */
+
+.recent-employee-status.active {
+  background: #eaf8f0;
+  color: #16844e;
+}
+
+
+.recent-employee-status.on-leave {
+  background: #fff5df;
+  color: #b46a00;
+}
+
+
+.recent-employee-status.inactive {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+
+.recent-employee-status.terminated {
+  background: #fff0f0;
+  color: #b42318;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.recent-employees-empty {
+  min-height: 135px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  padding: 22px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+}
+
+
+.recent-employees-empty-icon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e3eaf3;
+  border-radius: 10px;
+
+  background: #f3f6fa;
+
+  color: #91a0b3;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+
+.recent-employees-empty p {
+  margin: 0;
+
+  color: #8b98aa;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .recent-employees {
+    margin-top: 15px;
+
+    border-radius: 12px;
+  }
+
+
+  .recent-employees-header {
+    padding: 17px 18px;
+  }
+
+
+  .recent-employees-list {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+
+  .recent-employee-row {
+    min-height: 60px;
+
+    padding-left: 7px;
+    padding-right: 7px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .recent-employees {
+    margin-top: 13px;
+
+    border-radius: 11px;
+  }
+
+
+  .recent-employees-header {
+    padding: 15px 16px;
+  }
+
+
+  .recent-employees-label {
+    font-size: 8px;
+
+    letter-spacing: 1.2px;
+  }
+
+
+  .recent-employees-header h2 {
+    font-size: 16px;
+  }
+
+
+  .recent-employees-view-button {
+    font-size: 9px;
+  }
+
+
+  .recent-employees-list {
+    padding: 3px 8px;
+  }
+
+
+  .recent-employee-row {
+    min-height: 57px;
+
+    gap: 10px;
+
+    padding: 7px 6px;
+  }
+
+
+  .recent-employee-user {
+    gap: 9px;
+  }
+
+
+  .recent-employee-avatar {
+    width: 34px;
+    height: 34px;
+
+    flex-basis: 34px;
+
+    font-size: 11px;
+  }
+
+
+  .recent-employee-info strong {
+    font-size: 10px;
+  }
+
+
+  .recent-employee-info small {
+    font-size: 8px;
+  }
+
+
+  .recent-employee-status {
+    gap: 5px;
+
+    padding: 5px 8px;
+
+    font-size: 8px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .recent-employees {
+    margin-top: 11px;
+  }
+
+
+  .recent-employees-header {
+    padding: 14px;
+  }
+
+
+  .recent-employees-header h2 {
+    font-size: 14px;
+  }
+
+
+  .recent-employees-view-button {
+    font-size: 8.5px;
+  }
+
+
+  .recent-employees-list {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
+
+  .recent-employee-row {
+    min-height: 53px;
+
+    padding: 6px;
+  }
+
+
+  .recent-employee-avatar {
+    width: 31px;
+    height: 31px;
+
+    flex-basis: 31px;
+
+    font-size: 10px;
+  }
+
+
+  .recent-employee-info strong {
+    font-size: 9.5px;
+  }
+
+
+  .recent-employee-info small {
+    font-size: 7.5px;
+  }
+
+
+  .recent-employee-status {
+    padding: 4px 6px;
+
+    font-size: 7.5px;
+  }
+
+
+  .recent-employees-empty {
+    min-height: 120px;
+  }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL
+========================================================= */
+
+@media (max-width: 350px) {
+
+  .recent-employee-status {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+
+  .recent-employee-status > span {
+    display: none;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .recent-employees-view-button,
+  .recent-employee-row {
+    transition: none !important;
+  }
+
+}

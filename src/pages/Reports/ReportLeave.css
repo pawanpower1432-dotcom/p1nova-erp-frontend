@@ -1,0 +1,844 @@
+/* =========================================================
+   P1NOVA ERP
+   REPORT LEAVE — PROFESSIONAL MULTI-COLOR THEME
+========================================================= */
+
+.report-leave {
+  width: 100%;
+
+  margin-top: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #dfe7f1;
+  border-radius: 16px;
+
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.06);
+
+  overflow: hidden;
+
+  position: relative;
+}
+
+
+/* =========================================================
+   MULTI-COLOR TOP ACCENT
+========================================================= */
+
+.report-leave::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 4px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb 0%,
+      #7c3aed 25%,
+      #06b6d4 50%,
+      #059669 75%,
+      #ea580c 100%
+    );
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.report-leave-header {
+  min-height: 105px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  padding: 25px 28px 22px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fbff 0%,
+      #ffffff 58%,
+      #faf8ff 100%
+    );
+
+  border-bottom: 1px solid #e8edf4;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.report-leave-label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #7c3aed;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 1.15px;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.report-leave-header h3 {
+  margin: 0;
+
+  color: #172b4d;
+
+  font-size: 23px;
+  font-weight: 800;
+
+  line-height: 1.25;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.report-leave-header p {
+  margin: 7px 0 0;
+
+  color: #667085;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   RECORD COUNT
+========================================================= */
+
+.report-leave-count {
+  min-width: 105px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 16px;
+
+  border: 1px solid #ddd6fe;
+  border-radius: 12px;
+
+  background: #f5f3ff;
+
+  box-shadow:
+    0 5px 14px rgba(124, 58, 237, 0.07);
+}
+
+.report-leave-count strong {
+  color: #6d28d9;
+
+  font-size: 21px;
+  font-weight: 850;
+
+  line-height: 1.2;
+}
+
+.report-leave-count span {
+  margin-top: 3px;
+
+  color: #64748b;
+
+  font-size: 10px;
+  font-weight: 750;
+
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.report-leave-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+.report-leave-table-wrapper::-webkit-scrollbar {
+  height: 9px;
+}
+
+.report-leave-table-wrapper::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.report-leave-table-wrapper::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #93c5fd,
+      #a78bfa,
+      #6ee7b7
+    );
+}
+
+.report-leave-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background:
+    linear-gradient(
+      90deg,
+      #60a5fa,
+      #8b5cf6,
+      #34d399
+    );
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.report-leave-table {
+  width: 100%;
+  min-width: 1180px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+
+  table-layout: fixed;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   COLUMN WIDTHS
+========================================================= */
+
+.report-leave-table th:nth-child(1) {
+  width: 205px;
+}
+
+.report-leave-table th:nth-child(2) {
+  width: 145px;
+}
+
+.report-leave-table th:nth-child(3) {
+  width: 145px;
+}
+
+.report-leave-table th:nth-child(4) {
+  width: 145px;
+}
+
+.report-leave-table th:nth-child(5) {
+  width: 280px;
+}
+
+.report-leave-table th:nth-child(6) {
+  width: 135px;
+}
+
+.report-leave-table th:nth-child(7) {
+  width: 190px;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.report-leave-table thead th {
+  height: 54px;
+
+  padding: 0 14px;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #dce4ee;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   MULTI-COLOR HEADER TEXT
+========================================================= */
+
+.report-leave-table th:nth-child(1) {
+  color: #2563eb;
+}
+
+.report-leave-table th:nth-child(2) {
+  color: #7c3aed;
+}
+
+.report-leave-table th:nth-child(3) {
+  color: #0891b2;
+}
+
+.report-leave-table th:nth-child(4) {
+  color: #06b6d4;
+}
+
+.report-leave-table th:nth-child(5) {
+  color: #ea580c;
+}
+
+.report-leave-table th:nth-child(6) {
+  color: #059669;
+}
+
+.report-leave-table th:nth-child(7) {
+  color: #64748b;
+}
+
+
+/* =========================================================
+   BODY ROWS
+========================================================= */
+
+.report-leave-table tbody tr {
+  background: #ffffff;
+
+  transition:
+    background 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+.report-leave-table tbody tr:nth-child(even) {
+  background: #fbfcfe;
+}
+
+.report-leave-table tbody tr:hover {
+  background: #f6f9ff;
+
+  box-shadow:
+    inset 4px 0 0 #7c3aed;
+}
+
+
+/* =========================================================
+   BODY CELLS
+========================================================= */
+
+.report-leave-table tbody td {
+  height: 70px;
+
+  padding: 12px 14px;
+
+  border-bottom: 1px solid #edf1f6;
+
+  color: #475467;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  text-align: center;
+
+  vertical-align: middle;
+}
+
+
+/* =========================================================
+   EMPLOYEE
+========================================================= */
+
+.leave-employee {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 4px;
+}
+
+.leave-employee strong {
+  max-width: 180px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  color: #172b4d;
+
+  font-size: 13px;
+  font-weight: 750;
+
+  white-space: nowrap;
+}
+
+.leave-employee small {
+  color: #98a2b3;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   LEAVE TYPE
+========================================================= */
+
+.leave-type {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 92px;
+
+  padding: 6px 12px;
+
+  border: 1px solid;
+
+  border-radius: 999px;
+
+  font-size: 11px;
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   CASUAL
+========================================================= */
+
+.leave-type-casual {
+  color: #2563eb;
+
+  background: #eff6ff;
+
+  border-color: #bfdbfe;
+}
+
+
+/* =========================================================
+   SICK
+========================================================= */
+
+.leave-type-sick {
+  color: #dc2626;
+
+  background: #fff1f2;
+
+  border-color: #fecdd3;
+}
+
+
+/* =========================================================
+   EARNED
+========================================================= */
+
+.leave-type-earned {
+  color: #059669;
+
+  background: #ecfdf5;
+
+  border-color: #a7f3d0;
+}
+
+
+/* =========================================================
+   UNPAID
+========================================================= */
+
+.leave-type-unpaid {
+  color: #c2410c;
+
+  background: #fff7ed;
+
+  border-color: #fed7aa;
+}
+
+
+/* =========================================================
+   DEFAULT LEAVE TYPE
+========================================================= */
+
+.leave-type-default {
+  color: #64748b;
+
+  background: #f1f5f9;
+
+  border-color: #cbd5e1;
+}
+
+
+/* =========================================================
+   DATES
+========================================================= */
+
+.leave-date {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 10px;
+
+  border-radius: 8px;
+
+  background: #f5f3ff;
+
+  border: 1px solid #ddd6fe;
+
+  color: #6d28d9;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   REASON
+========================================================= */
+
+.leave-reason {
+  display: block;
+
+  max-width: 255px;
+
+  margin: 0 auto;
+
+  overflow: hidden;
+
+  color: #667085;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS BASE
+========================================================= */
+
+.leave-status {
+  min-width: 88px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 12px;
+
+  border: 1px solid;
+
+  border-radius: 999px;
+
+  font-size: 11px;
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   STATUS DOT
+========================================================= */
+
+.leave-status::before {
+  content: "";
+
+  width: 6px;
+  height: 6px;
+
+  margin-right: 7px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* =========================================================
+   PENDING
+========================================================= */
+
+.leave-status-pending {
+  color: #b45309;
+
+  background: #fffbeb;
+
+  border-color: #fde68a;
+}
+
+
+/* =========================================================
+   APPROVED
+========================================================= */
+
+.leave-status-approved {
+  color: #047857;
+
+  background: #ecfdf5;
+
+  border-color: #a7f3d0;
+}
+
+
+/* =========================================================
+   REJECTED
+========================================================= */
+
+.leave-status-rejected {
+  color: #be123c;
+
+  background: #fff1f2;
+
+  border-color: #fecdd3;
+}
+
+
+/* =========================================================
+   DEFAULT STATUS
+========================================================= */
+
+.leave-status-default {
+  color: #64748b;
+
+  background: #f1f5f9;
+
+  border-color: #cbd5e1;
+}
+
+
+/* =========================================================
+   APPLIED AT
+========================================================= */
+
+.leave-applied-at {
+  display: inline-block;
+
+  color: #64748b;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  line-height: 1.4;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.report-leave-footer {
+  min-height: 56px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 12px 28px;
+
+  background: #fbfcfe;
+
+  border-top: 1px solid #e8edf4;
+
+  color: #8a95a5;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.report-leave-footer strong {
+  margin: 0 4px;
+
+  color: #344054;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.report-leave-empty {
+  min-height: 320px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 45px 25px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff,
+      #f8fbff
+    );
+}
+
+
+/* =========================================================
+   EMPTY ICON
+========================================================= */
+
+.report-leave-empty-icon {
+  width: 72px;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 17px;
+
+  border: 1px solid #ddd6fe;
+  border-radius: 17px;
+
+  background: #f5f3ff;
+
+  color: #7c3aed;
+
+  font-size: 27px;
+
+  box-shadow:
+    0 8px 20px rgba(124, 58, 237, 0.08);
+}
+
+
+/* =========================================================
+   EMPTY TITLE
+========================================================= */
+
+.report-leave-empty h4 {
+  margin: 0;
+
+  color: #344054;
+
+  font-size: 18px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   EMPTY DESCRIPTION
+========================================================= */
+
+.report-leave-empty p {
+  margin: 8px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .report-leave-header {
+    padding: 22px 20px;
+  }
+
+  .report-leave-footer {
+    padding: 11px 20px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 600px
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .report-leave {
+    margin-top: 20px;
+
+    border-radius: 13px;
+  }
+
+  .report-leave-header {
+    min-height: auto;
+
+    align-items: flex-start;
+
+    padding: 20px 16px;
+
+    gap: 14px;
+  }
+
+  .report-leave-header h3 {
+    font-size: 20px;
+  }
+
+  .report-leave-header p {
+    font-size: 12px;
+  }
+
+  .report-leave-count {
+    min-width: 75px;
+
+    padding: 8px 10px;
+  }
+
+  .report-leave-count strong {
+    font-size: 18px;
+  }
+
+  .report-leave-footer {
+    padding: 10px 16px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 450px
+========================================================= */
+
+@media (max-width: 450px) {
+
+  .report-leave-header {
+    flex-direction: column;
+  }
+
+  .report-leave-count {
+    align-self: flex-start;
+  }
+
+}

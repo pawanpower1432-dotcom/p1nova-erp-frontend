@@ -1,0 +1,1195 @@
+/* =========================================================
+   P1NOVA ERP
+   FACE LIVENESS MODAL
+   Professional Biometric Verification UI
+   Desktop + Tablet + Mobile
+   ========================================================= */
+
+
+/* =========================================================
+   OVERLAY
+   ========================================================= */
+
+.face-liveness-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      rgba(37, 99, 235, 0.10),
+      transparent 38%
+    ),
+    rgba(15, 23, 42, 0.68);
+
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+
+  overflow-y: auto;
+}
+
+
+/* =========================================================
+   MAIN MODAL
+   ========================================================= */
+
+.face-liveness-modal {
+  position: relative;
+
+  width: min(960px, 100%);
+
+  max-height: calc(100vh - 48px);
+
+  display: flex;
+  flex-direction: column;
+
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff 0%,
+      #fbfdff 55%,
+      #f8faff 100%
+    );
+
+  border: 1px solid rgba(226, 232, 240, 0.95);
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 30px 80px rgba(15, 23, 42, 0.28),
+    0 10px 30px rgba(15, 23, 42, 0.14);
+
+  overflow: hidden;
+
+  animation:
+    face-modal-enter 0.22s ease-out;
+}
+
+
+/* =========================================================
+   TOP ACCENT
+   ========================================================= */
+
+.face-liveness-modal::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 3px;
+
+  z-index: 5;
+
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb 0%,
+      #4f46e5 32%,
+      #7c3aed 66%,
+      #06b6d4 100%
+    );
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.face-liveness-header {
+  position: relative;
+  z-index: 10;
+
+  flex: 0 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 20px 24px 18px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.98),
+      rgba(248, 250, 252, 0.94)
+    );
+
+  border-bottom: 1px solid #e8edf4;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TITLE SECTION
+   ========================================================= */
+
+.face-liveness-title-section {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+}
+
+
+/* =========================================================
+   HEADER ICON
+   ========================================================= */
+
+.face-liveness-icon {
+  width: 48px;
+  height: 48px;
+
+  flex: 0 0 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #dbeafe 0%,
+      #e0e7ff 100%
+    );
+
+  border: 1px solid #c7d2fe;
+
+  color: #2563eb;
+
+  box-shadow:
+    0 7px 18px rgba(37, 99, 235, 0.13);
+}
+
+
+.face-liveness-icon span {
+  font-size: 21px;
+  line-height: 1;
+}
+
+
+/* =========================================================
+   TITLE CONTENT
+   ========================================================= */
+
+.face-liveness-title-content {
+  min-width: 0;
+}
+
+
+.face-liveness-title-row {
+  display: flex;
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+}
+
+
+.face-liveness-title-row h2 {
+  margin: 0;
+
+  color: #0f172a;
+
+  font-size: 20px;
+  font-weight: 750;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.3px;
+}
+
+
+.face-liveness-title-content p {
+  margin: 4px 0 0;
+
+  color: #64748b;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   SECURITY BADGE
+   ========================================================= */
+
+.face-liveness-security-badge {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 5px;
+
+  min-height: 23px;
+
+  padding: 3px 8px;
+
+  box-sizing: border-box;
+
+  border-radius: 999px;
+
+  background: #ecfdf5;
+
+  border: 1px solid #bbf7d0;
+
+  color: #15803d;
+
+  font-size: 9px;
+  font-weight: 750;
+
+  letter-spacing: 0.25px;
+
+  text-transform: uppercase;
+}
+
+
+.face-liveness-security-badge span {
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+   ========================================================= */
+
+.face-liveness-close {
+  width: 38px;
+  height: 38px;
+
+  flex: 0 0 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+
+  background: #f8fafc;
+
+  color: #64748b;
+
+  font-family: inherit;
+  font-size: 23px;
+  font-weight: 400;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+.face-liveness-close:hover:not(:disabled) {
+  background: #fff1f2;
+
+  border-color: #fecdd3;
+
+  color: #e11d48;
+
+  transform: rotate(90deg);
+}
+
+
+.face-liveness-close:disabled {
+  opacity: 0.45;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   BODY
+   ========================================================= */
+
+.face-liveness-body {
+  position: relative;
+
+  flex: 1 1 auto;
+
+  min-height: 0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding: 20px;
+
+  box-sizing: border-box;
+
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+
+.face-liveness-body::-webkit-scrollbar {
+  width: 7px;
+}
+
+
+.face-liveness-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+.face-liveness-body::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+
+  border-radius: 999px;
+}
+
+
+.face-liveness-body::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+/* =========================================================
+   DETECTOR WRAPPER
+   ========================================================= */
+
+.face-liveness-detector-wrapper {
+  width: 100%;
+
+  min-width: 0;
+
+  box-sizing: border-box;
+}
+
+
+.face-liveness-detector {
+  width: 100%;
+
+  min-width: 0;
+
+  padding: 16px;
+
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      145deg,
+      #f8fbff,
+      #f5f7ff
+    );
+
+  border: 1px solid #dbe5f1;
+
+  border-radius: 18px;
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 6px 18px rgba(15, 23, 42, 0.04);
+}
+
+
+/* =========================================================
+   DETECTOR HEADING
+   ========================================================= */
+
+.face-liveness-detector-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  margin-bottom: 14px;
+}
+
+
+.face-liveness-detector-heading > div {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+
+.face-liveness-detector-heading strong {
+  color: #1e293b;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+.face-liveness-detector-heading span {
+  color: #64748b;
+
+  font-size: 10px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   LIVE INDICATOR
+   ========================================================= */
+
+.face-liveness-live-indicator {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+
+  gap: 6px !important;
+
+  min-height: 25px;
+
+  padding: 4px 9px;
+
+  border-radius: 999px;
+
+  background: #ecfdf5;
+
+  border: 1px solid #bbf7d0;
+
+  color: #15803d !important;
+
+  font-size: 9px !important;
+  font-weight: 700 !important;
+
+  white-space: nowrap;
+}
+
+
+.face-liveness-live-indicator i {
+  width: 6px;
+  height: 6px;
+
+  display: block;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+
+  box-shadow:
+    0 0 0 3px rgba(34, 197, 94, 0.12);
+
+  animation:
+    face-live-pulse 1.8s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   CAMERA AREA
+   ========================================================= */
+
+.face-liveness-camera-area {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 500px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  background: #0f172a;
+
+  border: 1px solid #cbd5e1;
+
+  border-radius: 15px;
+
+  overflow: hidden;
+}
+
+
+/*
+ * Give the AWS detector the largest possible
+ * usable viewport without forcing its internals.
+ */
+
+.face-liveness-camera-area
+> div {
+  width: 100%;
+
+  max-width: 100%;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   AWS DETECTOR RESPONSIVE CONSTRAINTS
+   ========================================================= */
+
+.face-liveness-camera-area
+[class*="liveness"] {
+  max-width: 100%;
+}
+
+
+.face-liveness-camera-area
+video {
+  max-width: 100%;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.face-liveness-loading {
+  min-height: 390px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px;
+
+  box-sizing: border-box;
+}
+
+
+.face-liveness-loading-card {
+  width: min(390px, 100%);
+
+  padding: 30px 24px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 12px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+.face-liveness-spinner {
+  width: 42px;
+  height: 42px;
+
+  margin: 0 auto 18px;
+
+  border: 4px solid #dbeafe;
+
+  border-top-color: #2563eb;
+
+  border-radius: 50%;
+
+  animation:
+    face-loading-spin 0.8s linear infinite;
+}
+
+
+.face-liveness-loading-card h3 {
+  margin: 0;
+
+  color: #0f172a;
+
+  font-size: 16px;
+  font-weight: 700;
+}
+
+
+.face-liveness-loading-card p {
+  margin: 7px 0 0;
+
+  color: #64748b;
+
+  font-size: 12px;
+
+  line-height: 1.55;
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.face-liveness-error {
+  width: min(460px, 100%);
+
+  margin: 35px auto;
+
+  padding: 30px 25px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff,
+      #fffafa
+    );
+
+  border: 1px solid #fecaca;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 12px 30px rgba(127, 29, 29, 0.07);
+}
+
+
+.face-liveness-error-icon {
+  width: 48px;
+  height: 48px;
+
+  margin: 0 auto 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #fee2e2;
+
+  border: 1px solid #fecaca;
+
+  color: #dc2626;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+
+.face-liveness-error h3 {
+  margin: 0;
+
+  color: #7f1d1d;
+
+  font-size: 17px;
+  font-weight: 700;
+}
+
+
+.face-liveness-error p {
+  margin: 8px 0 20px;
+
+  color: #64748b;
+
+  font-size: 12px;
+
+  line-height: 1.55;
+}
+
+
+.face-liveness-error-button {
+  min-width: 100px;
+  min-height: 40px;
+
+  padding: 9px 18px;
+
+  border: 1px solid #dc2626;
+  border-radius: 10px;
+
+  background: #dc2626;
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 12px;
+  font-weight: 650;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 6px 16px rgba(220, 38, 38, 0.18);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.face-liveness-error-button:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 9px 20px rgba(220, 38, 38, 0.24);
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.face-liveness-footer {
+  flex: 0 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 43px;
+
+  padding: 8px 20px;
+
+  box-sizing: border-box;
+
+  background: #f8fafc;
+
+  border-top: 1px solid #e8edf4;
+
+  color: #64748b;
+
+  font-size: 10px;
+
+  letter-spacing: 0.2px;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .face-liveness-overlay {
+    padding: 18px;
+  }
+
+
+  .face-liveness-modal {
+    width: min(850px, 100%);
+
+    max-height: calc(100vh - 36px);
+
+    border-radius: 21px;
+  }
+
+
+  .face-liveness-camera-area {
+    min-height: 460px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .face-liveness-overlay {
+    align-items: flex-start;
+
+    padding: 8px;
+
+    overflow-y: auto;
+  }
+
+
+  .face-liveness-modal {
+    width: 100%;
+
+    min-height: calc(100vh - 16px);
+
+    max-height: calc(100vh - 16px);
+
+    margin: 0;
+
+    border-radius: 18px;
+  }
+
+
+  .face-liveness-header {
+    padding: 15px 15px 14px;
+
+    gap: 12px;
+  }
+
+
+  .face-liveness-title-section {
+    gap: 10px;
+  }
+
+
+  .face-liveness-icon {
+    width: 40px;
+    height: 40px;
+
+    flex-basis: 40px;
+
+    border-radius: 12px;
+  }
+
+
+  .face-liveness-icon span {
+    font-size: 18px;
+  }
+
+
+  .face-liveness-title-row {
+    gap: 6px;
+  }
+
+
+  .face-liveness-title-row h2 {
+    font-size: 17px;
+  }
+
+
+  .face-liveness-title-content p {
+    max-width: 245px;
+
+    margin-top: 3px;
+
+    font-size: 10px;
+  }
+
+
+  .face-liveness-security-badge {
+    min-height: 20px;
+
+    padding: 2px 6px;
+
+    font-size: 8px;
+  }
+
+
+  .face-liveness-close {
+    width: 34px;
+    height: 34px;
+
+    flex-basis: 34px;
+
+    border-radius: 10px;
+
+    font-size: 20px;
+  }
+
+
+  .face-liveness-body {
+    padding: 10px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+
+  .face-liveness-detector {
+    padding: 10px;
+
+    border-radius: 15px;
+  }
+
+
+  .face-liveness-detector-heading {
+    margin-bottom: 10px;
+  }
+
+
+  .face-liveness-detector-heading strong {
+    font-size: 11px;
+  }
+
+
+  .face-liveness-detector-heading span {
+    font-size: 9px;
+  }
+
+
+  .face-liveness-live-indicator {
+    min-height: 22px;
+
+    padding: 3px 7px;
+
+    font-size: 8px !important;
+  }
+
+
+  .face-liveness-camera-area {
+    min-height: 480px;
+
+    border-radius: 13px;
+  }
+
+
+  .face-liveness-loading {
+    min-height: 330px;
+
+    padding: 20px;
+  }
+
+
+  .face-liveness-loading-card {
+    padding: 25px 18px;
+
+    border-radius: 15px;
+  }
+
+
+  .face-liveness-loading-card h3 {
+    font-size: 15px;
+  }
+
+
+  .face-liveness-loading-card p {
+    font-size: 11px;
+  }
+
+
+  .face-liveness-error {
+    margin: 20px auto;
+
+    padding: 25px 18px;
+
+    border-radius: 15px;
+  }
+
+
+  .face-liveness-footer {
+    min-height: 38px;
+
+    padding: 7px 15px;
+
+    font-size: 9px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 390px) {
+
+  .face-liveness-overlay {
+    padding: 5px;
+  }
+
+
+  .face-liveness-modal {
+    min-height: calc(100vh - 10px);
+
+    max-height: calc(100vh - 10px);
+
+    border-radius: 16px;
+  }
+
+
+  .face-liveness-header {
+    padding: 13px 12px;
+  }
+
+
+  .face-liveness-icon {
+    width: 37px;
+    height: 37px;
+
+    flex-basis: 37px;
+  }
+
+
+  .face-liveness-title-row h2 {
+    font-size: 16px;
+  }
+
+
+  .face-liveness-title-content p {
+    font-size: 9px;
+
+    max-width: 220px;
+  }
+
+
+  .face-liveness-body {
+    padding: 8px;
+  }
+
+
+  .face-liveness-detector {
+    padding: 8px;
+  }
+
+
+  .face-liveness-camera-area {
+    min-height: 455px;
+  }
+
+
+  .face-liveness-detector-heading {
+    gap: 8px;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL DEVICES
+   ========================================================= */
+
+@media (max-width: 350px) {
+
+  .face-liveness-camera-area {
+    min-height: 420px;
+  }
+
+
+  .face-liveness-security-badge {
+    display: none;
+  }
+
+
+  .face-liveness-title-content p {
+    display: none;
+  }
+}
+
+
+/* =========================================================
+   LANDSCAPE MOBILE
+   ========================================================= */
+
+@media (
+  max-width: 900px
+) and (
+  orientation: landscape
+) {
+
+  .face-liveness-overlay {
+    align-items: flex-start;
+
+    padding: 6px;
+  }
+
+
+  .face-liveness-modal {
+    max-height: calc(100vh - 12px);
+  }
+
+
+  .face-liveness-header {
+    padding: 10px 14px;
+  }
+
+
+  .face-liveness-body {
+    padding: 8px;
+  }
+
+
+  .face-liveness-camera-area {
+    min-height: 330px;
+  }
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+.face-liveness-close:focus-visible,
+.face-liveness-error-button:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.22);
+
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .face-liveness-modal,
+  .face-liveness-close,
+  .face-liveness-error-button {
+    animation: none;
+    transition: none;
+  }
+
+
+  .face-liveness-live-indicator i,
+  .face-liveness-spinner {
+    animation: none;
+  }
+}
+
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+@keyframes face-modal-enter {
+
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(12px)
+      scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+  }
+}
+
+
+@keyframes face-loading-spin {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+@keyframes face-live-pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.55;
+
+    transform: scale(0.78);
+  }
+}

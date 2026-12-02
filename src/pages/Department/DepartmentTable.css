@@ -1,0 +1,796 @@
+/* =========================================================
+   P1NOVA ERP
+   DEPARTMENT TABLE
+   PURPLE / INDIGO PROFESSIONAL THEME
+========================================================= */
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.department-table-card {
+    width: 100%;
+    min-width: 0;
+
+    margin: 0;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    border: 1px solid #e3def7;
+
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 5px 20px rgba(79, 70, 229, 0.07);
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.department-table-header {
+    width: 100%;
+
+    min-height: 78px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 18px 22px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #ebe8f5;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #faf9ff 100%
+        );
+}
+
+
+/* =========================================================
+   HEADER TITLE
+========================================================= */
+
+.department-table-header h2 {
+    margin: 0;
+
+    color: #29245c;
+
+    font-size: 16px;
+    font-weight: 750;
+
+    line-height: 1.35;
+
+    letter-spacing: -0.15px;
+}
+
+.department-table-header p {
+    margin: 5px 0 0;
+
+    color: #7b8497;
+
+    font-size: 12px;
+    font-weight: 450;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   RECORD COUNT
+========================================================= */
+
+.department-record-count {
+    flex: 0 0 auto;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 30px;
+
+    padding: 0 11px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #ddd6fe;
+
+    border-radius: 8px;
+
+    background: #f7f5ff;
+
+    color: #6654c7;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.department-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    box-sizing: border-box;
+
+    scrollbar-width: thin;
+    scrollbar-color: #c4b5fd transparent;
+}
+
+.department-table-wrapper::-webkit-scrollbar {
+    height: 7px;
+}
+
+.department-table-wrapper::-webkit-scrollbar-track {
+    background: #f8f7fc;
+}
+
+.department-table-wrapper::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+
+    background: #c4b5fd;
+}
+
+.department-table-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #a78bfa;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.department-table {
+    width: 100%;
+
+    min-width: 760px;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    table-layout: fixed;
+
+    color: #30374a;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   EXACT COLUMN WIDTHS
+========================================================= */
+
+.department-table th:nth-child(1),
+.department-table td:nth-child(1) {
+    width: 80px;
+}
+
+.department-table th:nth-child(2),
+.department-table td:nth-child(2) {
+    width: auto;
+}
+
+.department-table th:nth-child(3),
+.department-table td:nth-child(3) {
+    width: 150px;
+}
+
+.department-table th:nth-child(4),
+.department-table td:nth-child(4) {
+    width: 190px;
+}
+
+
+/* =========================================================
+   TABLE HEADER ROW
+========================================================= */
+
+.department-table thead tr {
+    background: #f7f6fb;
+}
+
+
+/* =========================================================
+   TABLE HEAD CELLS
+========================================================= */
+
+.department-table th {
+    height: 46px;
+
+    padding: 0 18px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #e8e4f2;
+
+    color: #716b89;
+
+    font-size: 11px;
+    font-weight: 750;
+
+    line-height: 1;
+
+    letter-spacing: 0.45px;
+
+    text-align: left;
+
+    text-transform: uppercase;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   HEADER ALIGNMENT
+========================================================= */
+
+.department-table th:nth-child(1),
+.department-table td:nth-child(1) {
+    text-align: center;
+}
+
+.department-table th:nth-child(3),
+.department-table td:nth-child(3) {
+    text-align: left;
+}
+
+.department-table th:nth-child(4),
+.department-table td:nth-child(4) {
+    text-align: center;
+}
+
+
+/* =========================================================
+   BODY ROW
+========================================================= */
+
+.department-table tbody tr {
+    background: #ffffff;
+
+    transition:
+        background 0.16s ease;
+}
+
+.department-table tbody tr:hover {
+    background: #faf9ff;
+}
+
+
+/* =========================================================
+   BODY CELLS
+========================================================= */
+
+.department-table td {
+    height: 68px;
+
+    padding: 10px 18px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #efedf5;
+
+    vertical-align: middle;
+
+    color: #343b4f;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    line-height: 1.4;
+}
+
+
+/* Remove last row border */
+
+.department-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   ID
+========================================================= */
+
+.department-id {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 30px;
+    height: 27px;
+
+    padding: 0 7px;
+
+    box-sizing: border-box;
+
+    border-radius: 7px;
+
+    background: #f1efff;
+
+    color: #6251c7;
+
+    font-size: 11px;
+    font-weight: 750;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   DEPARTMENT NAME CELL
+========================================================= */
+
+.department-name-cell {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+}
+
+
+/* =========================================================
+   AVATAR
+========================================================= */
+
+.department-avatar {
+    flex: 0 0 36px;
+
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #ddd6fe;
+
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ede9fe 0%,
+            #e0e7ff 100%
+        );
+
+    color: #5b4ac4;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    line-height: 1;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   DEPARTMENT NAME
+========================================================= */
+
+.department-name {
+    min-width: 0;
+
+    display: block;
+
+    overflow: hidden;
+
+    color: #252b3b;
+
+    font-size: 13px;
+    font-weight: 650;
+
+    line-height: 1.4;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   DEPARTMENT CODE
+========================================================= */
+
+.department-code {
+    display: inline-flex;
+
+    align-items: center;
+
+    min-height: 28px;
+
+    padding: 0 9px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #e0daf8;
+
+    border-radius: 7px;
+
+    background: #faf9ff;
+
+    color: #6556b8;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 0.3px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   ACTIONS COLUMN
+========================================================= */
+
+.department-actions-column {
+    text-align: center !important;
+}
+
+
+/* =========================================================
+   ROW ACTIONS
+========================================================= */
+
+.department-row-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   EDIT BUTTON
+========================================================= */
+
+.department-edit-button {
+    min-width: 58px;
+    height: 31px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #c7d2fe;
+
+    border-radius: 7px;
+
+    background: #eef2ff;
+
+    color: #4f46b8;
+
+    font-family: inherit;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.17s ease,
+        border-color 0.17s ease,
+        color 0.17s ease,
+        transform 0.17s ease;
+}
+
+.department-edit-button:hover {
+    border-color: #a5b4fc;
+
+    background: #e0e7ff;
+
+    color: #4338ca;
+
+    transform: translateY(-1px);
+}
+
+.department-edit-button:focus-visible {
+    outline: 2px solid #8b5cf6;
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   DELETE BUTTON
+========================================================= */
+
+.department-delete-button {
+    min-width: 62px;
+    height: 31px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #fecdd3;
+
+    border-radius: 7px;
+
+    background: #fff5f6;
+
+    color: #c2415a;
+
+    font-family: inherit;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.17s ease,
+        border-color 0.17s ease,
+        color 0.17s ease,
+        transform 0.17s ease;
+}
+
+.department-delete-button:hover {
+    border-color: #fda4af;
+
+    background: #ffe4e8;
+
+    color: #b4233c;
+
+    transform: translateY(-1px);
+}
+
+.department-delete-button:focus-visible {
+    outline: 2px solid #fb7185;
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   LOADING STATE
+========================================================= */
+
+.department-loading {
+    min-height: 280px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 13px;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+}
+
+.department-loading p {
+    margin: 0;
+
+    color: #7b8497;
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   LOADING SPINNER
+========================================================= */
+
+.department-spinner {
+    width: 34px;
+    height: 34px;
+
+    box-sizing: border-box;
+
+    border: 3px solid #e9e5fb;
+
+    border-top-color: #7c3aed;
+
+    border-right-color: #635bce;
+
+    border-radius: 50%;
+
+    animation: departmentTableSpin 0.8s linear infinite;
+}
+
+@keyframes departmentTableSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.department-empty {
+    min-height: 280px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 38px 25px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   EMPTY ICON
+========================================================= */
+
+.department-empty-icon {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 14px;
+
+    border: 1px solid #ddd6fe;
+
+    border-radius: 14px;
+
+    background: #f5f3ff;
+
+    font-size: 25px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   EMPTY TITLE
+========================================================= */
+
+.department-empty h3 {
+    margin: 0;
+
+    color: #373263;
+
+    font-size: 15px;
+    font-weight: 750;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   EMPTY DESCRIPTION
+========================================================= */
+
+.department-empty p {
+    max-width: 360px;
+
+    margin: 7px 0 0;
+
+    color: #8a91a1;
+
+    font-size: 12px;
+    font-weight: 450;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .department-table-header {
+        padding: 17px 18px;
+    }
+
+    .department-table th {
+        padding: 0 15px;
+    }
+
+    .department-table td {
+        padding: 10px 15px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .department-table-card {
+        border-radius: 12px;
+    }
+
+    .department-table-header {
+        min-height: auto;
+
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 10px;
+
+        padding: 16px;
+    }
+
+    .department-table-header h2 {
+        font-size: 15px;
+    }
+
+    .department-table-header p {
+        font-size: 11px;
+    }
+
+    .department-record-count {
+        min-height: 28px;
+
+        font-size: 10px;
+    }
+
+    .department-table {
+        min-width: 700px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .department-table *,
+    .department-table *::before,
+    .department-table *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}

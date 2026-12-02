@@ -1,0 +1,1301 @@
+/* =========================================================
+   P1NOVA ERP
+   WEEKLY OFF MODULE
+   Main Page Theme
+   Multi-Color Professional SaaS UI
+   ========================================================= */
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.weekly-off-page {
+  width: 100%;
+  min-height: 100%;
+
+  padding: 28px 30px 40px;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      circle at 8% 5%,
+      rgba(59, 130, 246, 0.10),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 92% 8%,
+      rgba(20, 184, 166, 0.10),
+      transparent 27%
+    ),
+    radial-gradient(
+      circle at 82% 92%,
+      rgba(168, 85, 247, 0.09),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 15% 88%,
+      rgba(236, 72, 153, 0.07),
+      transparent 26%
+    ),
+    linear-gradient(
+      135deg,
+      #f8fbff 0%,
+      #f7fbfb 42%,
+      #fbf9ff 100%
+    );
+
+  color: #1f2937;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.weekly-off-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 28px;
+
+  margin-bottom: 24px;
+}
+
+.weekly-off-title-section {
+  min-width: 0;
+}
+
+.weekly-off-title-section h1 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 30px;
+  font-weight: 750;
+  line-height: 1.2;
+
+  letter-spacing: -0.025em;
+}
+
+.weekly-off-title-section p {
+  margin: 8px 0 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   WEEK CONTROLS
+   ========================================================= */
+
+.week-controls {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  flex-shrink: 0;
+}
+
+.week-control-button,
+.weekly-off-generate-btn {
+  height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 17px;
+
+  border-radius: 10px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease,
+    border-color 0.18s ease;
+}
+
+
+/* Previous / Next */
+
+.week-control-button {
+  background: rgba(255, 255, 255, 0.88);
+
+  border: 1px solid #dbe3ec;
+
+  color: #475569;
+
+  box-shadow:
+    0 2px 7px rgba(15, 23, 42, 0.04);
+}
+
+.week-control-button:hover:not(:disabled) {
+  background: #ffffff;
+
+  border-color: #cbd5e1;
+
+  color: #334155;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 14px rgba(15, 23, 42, 0.07);
+}
+
+
+/* Current Week */
+
+.current-week-button {
+  background: #e0f2fe;
+
+  border-color: #7dd3fc;
+
+  color: #0369a1;
+
+  box-shadow:
+    0 4px 12px rgba(14, 165, 233, 0.10);
+}
+
+.current-week-button:hover:not(:disabled) {
+  background: #bae6fd;
+
+  border-color: #38bdf8;
+
+  color: #075985;
+}
+
+
+/* Generate */
+
+.weekly-off-generate-btn {
+  min-width: 172px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6366f1 0%,
+      #8b5cf6 100%
+    );
+
+  border: 1px solid #6366f1;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 7px 17px rgba(99, 102, 241, 0.18);
+}
+
+.weekly-off-generate-btn:hover:not(:disabled) {
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5 0%,
+      #7c3aed 100%
+    );
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 10px 22px rgba(99, 102, 241, 0.22);
+}
+
+
+/* Disabled */
+
+.week-control-button:disabled,
+.weekly-off-generate-btn:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   SUCCESS
+   ========================================================= */
+
+.weekly-off-success {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 22px;
+  padding: 17px 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f0fdf4,
+      #f7fff9
+    );
+
+  border: 1px solid #bbf7d0;
+
+  border-radius: 14px;
+
+  box-shadow:
+    0 5px 16px rgba(34, 197, 94, 0.06);
+}
+
+.weekly-off-success-icon {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #dcfce7;
+
+  color: #15803d;
+
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.weekly-off-success strong {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: #166534;
+
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.weekly-off-success p {
+  margin: 0;
+
+  color: #4d7c5b;
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.weekly-off-error {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 22px;
+  padding: 17px 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #fff7f7,
+      #fffafa
+    );
+
+  border: 1px solid #fecaca;
+
+  border-radius: 14px;
+
+  box-shadow:
+    0 5px 16px rgba(239, 68, 68, 0.05);
+}
+
+.weekly-off-error-icon {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #fee2e2;
+
+  color: #dc2626;
+
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.weekly-off-error strong {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: #b91c1c;
+
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.weekly-off-error p {
+  margin: 0;
+
+  color: #7f4a4a;
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+   ========================================================= */
+
+.week-info-card {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 16px;
+
+  margin-bottom: 24px;
+}
+
+.week-info-item {
+  position: relative;
+
+  min-height: 120px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.94);
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 6px 18px rgba(15, 23, 42, 0.055);
+
+  box-sizing: border-box;
+}
+
+.week-info-item::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 4px;
+}
+
+
+/* Week Starting */
+
+.week-info-item:nth-child(1)::before {
+  background:
+    linear-gradient(
+      90deg,
+      #38bdf8,
+      #60a5fa
+    );
+}
+
+.week-info-item:nth-child(1) strong {
+  color: #0369a1;
+}
+
+
+/* Total Employees */
+
+.week-info-item:nth-child(2)::before {
+  background:
+    linear-gradient(
+      90deg,
+      #2dd4bf,
+      #14b8a6
+    );
+}
+
+.week-info-item:nth-child(2) strong {
+  color: #0f766e;
+}
+
+
+/* Saturday */
+
+.week-info-item:nth-child(3)::before {
+  background:
+    linear-gradient(
+      90deg,
+      #a78bfa,
+      #8b5cf6
+    );
+}
+
+.week-info-item:nth-child(3) strong {
+  color: #6d28d9;
+}
+
+
+/* Sunday */
+
+.week-info-item:nth-child(4)::before {
+  background:
+    linear-gradient(
+      90deg,
+      #f472b6,
+      #ec4899
+    );
+}
+
+.week-info-item:nth-child(4) strong {
+  color: #be185d;
+}
+
+
+.week-info-item span {
+  color: #64748b;
+
+  font-size: 12px;
+  font-weight: 650;
+
+  text-align: center;
+}
+
+.week-info-item strong {
+  margin-top: 10px;
+
+  font-size: 25px;
+  font-weight: 800;
+
+  line-height: 1.1;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   TABLE CARD
+   ========================================================= */
+
+.weekly-off-table-card {
+  width: 100%;
+
+  background: rgba(255, 255, 255, 0.96);
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.06);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.weekly-off-table-header {
+  min-height: 92px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 20px 26px;
+
+  border-bottom: 1px solid #eef2f7;
+
+  background: #ffffff;
+
+  box-sizing: border-box;
+}
+
+.weekly-off-table-header h2 {
+  margin: 0;
+
+  color: #1e293b;
+
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.weekly-off-table-header p {
+  margin: 6px 0 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   HEADER ACTIONS
+   ========================================================= */
+
+.schedule-header-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  flex-shrink: 0;
+}
+
+.schedule-count {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+.schedule-count > span {
+  min-width: 92px;
+  height: 38px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 12px;
+
+  background: #f0fdfa;
+
+  border: 1px solid #99f6e4;
+
+  border-radius: 9px;
+
+  color: #0f766e;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   REFRESH BUTTON
+   ========================================================= */
+
+.weekly-off-refresh-btn {
+  width: 40px;
+  height: 40px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      #3b82f6,
+      #6366f1
+    );
+
+  border: 1px solid #3b82f6;
+
+  border-radius: 9px;
+
+  color: #ffffff;
+
+  font-size: 21px;
+  font-weight: 600;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 5px 12px rgba(59, 130, 246, 0.16);
+
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.weekly-off-refresh-btn:hover:not(:disabled) {
+  transform: translateY(-1px) rotate(-8deg);
+
+  box-shadow:
+    0 8px 16px rgba(59, 130, 246, 0.21);
+}
+
+.weekly-off-refresh-btn:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.weekly-off-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: thin;
+  scrollbar-color: #93c5fd #eff6ff;
+}
+
+.weekly-off-table-wrapper::-webkit-scrollbar {
+  height: 7px;
+}
+
+.weekly-off-table-wrapper::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+.weekly-off-table-wrapper::-webkit-scrollbar-thumb {
+  background: #93c5fd;
+
+  border-radius: 10px;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.weekly-off-table {
+  width: 100%;
+  min-width: 850px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+
+  table-layout: fixed;
+
+  background: #ffffff;
+}
+
+
+/* Exact columns */
+
+.weekly-off-table th:nth-child(1),
+.weekly-off-table td:nth-child(1) {
+  width: 9%;
+}
+
+.weekly-off-table th:nth-child(2),
+.weekly-off-table td:nth-child(2) {
+  width: 35%;
+}
+
+.weekly-off-table th:nth-child(3),
+.weekly-off-table td:nth-child(3) {
+  width: 17%;
+}
+
+.weekly-off-table th:nth-child(4),
+.weekly-off-table td:nth-child(4) {
+  width: 19%;
+}
+
+.weekly-off-table th:nth-child(5),
+.weekly-off-table td:nth-child(5) {
+  width: 20%;
+}
+
+
+/* =========================================================
+   TABLE HEAD
+   ========================================================= */
+
+.weekly-off-table thead th {
+  height: 48px;
+
+  padding: 0 16px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #f8fafc,
+      #f5f9ff
+    );
+
+  border-bottom: 1px solid #e2e8f0;
+
+  color: #64748b;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 0.06em;
+
+  text-align: center;
+
+  white-space: nowrap;
+
+  box-sizing: border-box;
+}
+
+.weekly-off-table thead th:nth-child(2) {
+  text-align: left;
+}
+
+
+/* =========================================================
+   TABLE BODY
+   ========================================================= */
+
+.weekly-off-table tbody tr {
+  background: #ffffff;
+
+  transition:
+    background 0.18s ease;
+}
+
+.weekly-off-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.weekly-off-table tbody td {
+  height: 70px;
+
+  padding: 10px 16px;
+
+  border-bottom: 1px solid #f1f5f9;
+
+  color: #475569;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  text-align: center;
+
+  vertical-align: middle;
+
+  box-sizing: border-box;
+
+  white-space: nowrap;
+}
+
+.weekly-off-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* Employee column */
+
+.weekly-off-table tbody td:nth-child(2) {
+  text-align: left;
+}
+
+
+/* =========================================================
+   RECORD ID
+   ========================================================= */
+
+.record-id {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 42px;
+  height: 30px;
+
+  padding: 0 8px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 8px;
+
+  color: #475569;
+
+  font-size: 12px;
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   EMPLOYEE
+   ========================================================= */
+
+.employee-name {
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  min-width: 0;
+}
+
+.employee-avatar {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #dbeafe,
+      #e0e7ff
+    );
+
+  border: 1px solid #bfdbfe;
+
+  color: #4338ca;
+
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.employee-name-text {
+  overflow: hidden;
+
+  color: #1e293b;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   EMPLOYEE ID
+   ========================================================= */
+
+.employee-id {
+  color: #475569;
+
+  font-size: 12px;
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   WEEK START DATE
+   ========================================================= */
+
+.week-start-date {
+  color: #475569;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   WEEKLY OFF BADGE
+   ========================================================= */
+
+.weekly-off-badge {
+  min-width: 108px;
+  height: 32px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  padding: 0 12px;
+
+  border-radius: 999px;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 0.02em;
+
+  box-sizing: border-box;
+}
+
+
+/* Saturday */
+
+.weekly-off-badge.saturday {
+  background: #eff6ff;
+
+  border: 1px solid #bfdbfe;
+
+  color: #2563eb;
+}
+
+.weekly-off-badge.saturday .weekly-off-dot {
+  background: #3b82f6;
+}
+
+
+/* Sunday */
+
+.weekly-off-badge.sunday {
+  background: #fdf2f8;
+
+  border: 1px solid #f9a8d4;
+
+  color: #be185d;
+}
+
+.weekly-off-badge.sunday .weekly-off-dot {
+  background: #ec4899;
+}
+
+
+/* Dot */
+
+.weekly-off-dot {
+  width: 6px;
+  height: 6px;
+  min-width: 6px;
+
+  border-radius: 50%;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.weekly-off-loading {
+  min-height: 260px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 13px;
+
+  background: #ffffff;
+}
+
+.weekly-off-loading p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.weekly-off-spinner {
+  width: 32px;
+  height: 32px;
+
+  border: 3px solid #dbeafe;
+
+  border-top-color: #6366f1;
+
+  border-right-color: #14b8a6;
+
+  border-radius: 50%;
+
+  animation:
+    weeklyOffSpin 0.8s linear infinite;
+}
+
+@keyframes weeklyOffSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.weekly-off-empty {
+  min-height: 300px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 24px;
+
+  text-align: center;
+
+  background: #ffffff;
+}
+
+.weekly-off-empty-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ecfeff,
+      #eef2ff
+    );
+
+  border: 1px solid #c7d2fe;
+
+  border-radius: 16px;
+
+  font-size: 25px;
+}
+
+.weekly-off-empty h3 {
+  margin: 0;
+
+  color: #334155;
+
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.weekly-off-empty p {
+  max-width: 420px;
+
+  margin: 7px 0 18px;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.5;
+}
+
+.empty-state-button {
+  height: 40px;
+
+  padding: 0 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6366f1,
+      #8b5cf6
+    );
+
+  border: none;
+  border-radius: 9px;
+
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 6px 14px rgba(99, 102, 241, 0.16);
+
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.empty-state-button:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 9px 18px rgba(99, 102, 241, 0.21);
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .weekly-off-page {
+    padding: 24px 22px 34px;
+  }
+
+  .weekly-off-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .week-controls {
+    width: 100%;
+
+    justify-content: flex-end;
+
+    flex-wrap: wrap;
+  }
+
+  .week-info-card {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  .weekly-off-page {
+    padding: 20px 16px 30px;
+  }
+
+  .weekly-off-title-section h1 {
+    font-size: 25px;
+  }
+
+  .week-controls {
+    justify-content: flex-start;
+  }
+
+  .weekly-off-generate-btn {
+    flex: 1;
+  }
+
+  .weekly-off-table-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    padding: 20px;
+  }
+
+  .schedule-header-actions {
+    width: 100%;
+
+    justify-content: flex-end;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 520px) {
+
+  .weekly-off-page {
+    padding: 16px 12px 24px;
+  }
+
+  .weekly-off-title-section h1 {
+    font-size: 22px;
+  }
+
+  .weekly-off-title-section p {
+    font-size: 12px;
+  }
+
+  .week-controls {
+    display: grid;
+
+    grid-template-columns:
+      1fr 1fr;
+
+    width: 100%;
+  }
+
+  .week-control-button,
+  .weekly-off-generate-btn {
+    width: 100%;
+
+    min-width: 0;
+  }
+
+  .weekly-off-generate-btn {
+    grid-column: 1 / -1;
+  }
+
+  .week-info-card {
+    grid-template-columns: 1fr;
+
+    gap: 12px;
+  }
+
+  .week-info-item {
+    min-height: 105px;
+  }
+
+  .weekly-off-table-header {
+    padding: 18px;
+  }
+
+  .schedule-header-actions {
+    justify-content: space-between;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .week-control-button,
+  .weekly-off-generate-btn,
+  .weekly-off-refresh-btn,
+  .weekly-off-table tbody tr,
+  .empty-state-button {
+    transition: none;
+  }
+
+  .weekly-off-spinner {
+    animation: none;
+  }
+
+}

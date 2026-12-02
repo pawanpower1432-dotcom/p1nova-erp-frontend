@@ -1,0 +1,1267 @@
+/* =========================================================
+   P1NOVA ERP
+   AUTHENTICATION & ACCESS
+   USER TABLE
+   FINAL PROFESSIONAL SAAS THEME
+   ========================================================= */
+
+
+/* =========================================================
+   LOADING STATE
+   ========================================================= */
+
+.table-loading {
+  width: 100%;
+  min-height: 220px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #dfe6f1;
+  border-radius: 16px;
+
+  color: #64748b;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  box-shadow:
+    0 8px 28px rgba(30, 41, 59, 0.06);
+}
+
+
+/* =========================================================
+   MAIN USER CARD
+   ========================================================= */
+
+.auth-card {
+  width: 100%;
+
+  margin: 0;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #dce4f0;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 10px 32px rgba(30, 41, 59, 0.065);
+}
+
+
+/* =========================================================
+   CARD HEADER
+   ========================================================= */
+
+.auth-card .card-header {
+  width: 100%;
+  min-height: 116px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  padding: 25px 30px;
+
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #fbfcff 55%,
+      #f8f9ff 100%
+    );
+
+  border-bottom: 1px solid #e3e8f2;
+}
+
+
+/* =========================================================
+   HEADER CONTENT
+   ========================================================= */
+
+.auth-card .card-header > div:first-child {
+  min-width: 0;
+
+  flex: 1;
+}
+
+
+.auth-card .card-header h2 {
+  margin: 0;
+
+  color: #172554;
+
+  font-size: 22px;
+  font-weight: 800;
+
+  line-height: 1.25;
+
+  letter-spacing: -0.02em;
+}
+
+
+.auth-card .card-header p {
+  margin: 7px 0 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   FILTER AREA
+   ========================================================= */
+
+.auth-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   SEARCH + SELECT BASE
+   ========================================================= */
+
+.auth-filters input,
+.auth-filters select {
+  height: 44px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d7dfeb;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #334155;
+
+  font-family: inherit;
+
+  font-size: 13px;
+  font-weight: 550;
+
+  outline: none;
+
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.auth-filters input {
+  width: 300px;
+
+  padding: 0 15px;
+}
+
+
+.auth-filters input::placeholder {
+  color: #9aa6b6;
+}
+
+
+.auth-filters input:hover,
+.auth-filters select:hover {
+  border-color: #b8c5d8;
+
+  background: #fcfdff;
+}
+
+
+.auth-filters input:focus,
+.auth-filters select:focus {
+  border-color: #6366f1;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.10);
+}
+
+
+/* =========================================================
+   ROLE FILTER
+   ========================================================= */
+
+.auth-filters select {
+  width: 170px;
+
+  padding: 0 34px 0 14px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLE SCROLL AREA
+   ========================================================= */
+
+.auth-card .table-wrapper {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    #aebce0
+    #f5f7fb;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.auth-card .table-wrapper::-webkit-scrollbar {
+  width: 0;
+
+  height: 8px;
+}
+
+
+.auth-card .table-wrapper::-webkit-scrollbar-track {
+  background: #f5f7fb;
+}
+
+
+.auth-card .table-wrapper::-webkit-scrollbar-thumb {
+  background:
+    linear-gradient(
+      90deg,
+      #a8b7df,
+      #8fa3d4
+    );
+
+  border-radius: 999px;
+
+  border: 2px solid #f5f7fb;
+}
+
+
+.auth-card .table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #8195ca;
+}
+
+
+/* =========================================================
+   TABLE
+   =========================================================
+
+   EXACT 7 COLUMNS
+
+   ID          6%
+   USER        27%
+   ROLE        13%
+   DEPARTMENT  20%
+   LAST LOGIN  18%
+   STATUS      11%
+   ACTION       5%
+
+   TOTAL      100%
+
+   Desktop:
+   Table fills available width.
+
+   Smaller screens:
+   Table receives a controlled minimum width
+   and wrapper provides horizontal scrolling.
+
+   ========================================================= */
+
+.auth-table {
+  width: 100%;
+
+  min-width: 1180px;
+
+  table-layout: fixed;
+
+  border-collapse: separate;
+
+  border-spacing: 0;
+
+  box-sizing: border-box;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   EXACT COLUMN WIDTHS
+   ========================================================= */
+
+/* 1 — ID */
+
+.auth-table th:nth-child(1),
+.auth-table td:nth-child(1) {
+  width: 6%;
+}
+
+
+/* 2 — USER */
+
+.auth-table th:nth-child(2),
+.auth-table td:nth-child(2) {
+  width: 27%;
+}
+
+
+/* 3 — ROLE */
+
+.auth-table th:nth-child(3),
+.auth-table td:nth-child(3) {
+  width: 13%;
+}
+
+
+/* 4 — DEPARTMENT */
+
+.auth-table th:nth-child(4),
+.auth-table td:nth-child(4) {
+  width: 20%;
+}
+
+
+/* 5 — LAST LOGIN */
+
+.auth-table th:nth-child(5),
+.auth-table td:nth-child(5) {
+  width: 18%;
+}
+
+
+/* 6 — STATUS */
+
+.auth-table th:nth-child(6),
+.auth-table td:nth-child(6) {
+  width: 11%;
+}
+
+
+/* 7 — ACTION */
+
+.auth-table th:nth-child(7),
+.auth-table td:nth-child(7) {
+  width: 5%;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.auth-table thead {
+  background:
+    linear-gradient(
+      90deg,
+      #eef2ff 0%,
+      #f1f5ff 35%,
+      #f5f3ff 70%,
+      #faf7ff 100%
+    );
+}
+
+
+.auth-table thead th {
+  height: 58px;
+
+  padding: 0 17px;
+
+  box-sizing: border-box;
+
+  color: #52627a;
+
+  font-size: 11px;
+  font-weight: 850;
+
+  letter-spacing: 0.065em;
+
+  line-height: 1;
+
+  text-align: left;
+
+  vertical-align: middle;
+
+  white-space: nowrap;
+
+  border-bottom: 1px solid #dce3ef;
+}
+
+
+/* =========================================================
+   COLORED HEADER LABELS
+   ========================================================= */
+
+.auth-table thead th:nth-child(1) {
+  color: #64748b;
+
+  text-align: center;
+}
+
+
+.auth-table thead th:nth-child(2) {
+  color: #2563eb;
+}
+
+
+.auth-table thead th:nth-child(3) {
+  color: #4f46e5;
+}
+
+
+.auth-table thead th:nth-child(4) {
+  color: #0284c7;
+}
+
+
+.auth-table thead th:nth-child(5) {
+  color: #db2777;
+}
+
+
+.auth-table thead th:nth-child(6) {
+  color: #15803d;
+
+  text-align: center;
+}
+
+
+.auth-table thead th:nth-child(7) {
+  color: #ea580c;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   TABLE BODY
+   ========================================================= */
+
+.auth-table tbody tr {
+  background: #ffffff;
+
+  transition:
+    background 0.16s ease;
+}
+
+
+/* Alternate soft blue row */
+
+.auth-table tbody tr:nth-child(even) {
+  background:
+    linear-gradient(
+      90deg,
+      #f8faff 0%,
+      #f6f9ff 52%,
+      #faf8ff 100%
+    );
+}
+
+
+/* Hover */
+
+.auth-table tbody tr:hover {
+  background:
+    linear-gradient(
+      90deg,
+      #eef4ff 0%,
+      #f2f6ff 55%,
+      #fbf4ff 100%
+    );
+}
+
+
+/* =========================================================
+   BODY CELLS
+   ========================================================= */
+
+.auth-table tbody td {
+  height: 80px;
+
+  padding: 10px 17px;
+
+  box-sizing: border-box;
+
+  color: #334155;
+
+  font-size: 13px;
+  font-weight: 550;
+
+  line-height: 1.4;
+
+  vertical-align: middle;
+
+  border-bottom: 1px solid #e7ecf3;
+}
+
+
+.auth-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   ID
+   ========================================================= */
+
+.auth-table tbody td:nth-child(1) {
+  color: #475569;
+
+  font-size: 13px;
+
+  font-weight: 800;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   USER COLUMN
+   ========================================================= */
+
+.auth-table tbody td:nth-child(2) {
+  overflow: hidden;
+}
+
+
+.user-cell {
+  width: 100%;
+
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   USER AVATAR
+   ========================================================= */
+
+.user-avatar {
+  width: 44px;
+  height: 44px;
+
+  flex: 0 0 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #e5e9ff 0%,
+      #dce9ff 100%
+    );
+
+  border: 1px solid #cbd5f5;
+
+  color: #3656d4;
+
+  font-size: 16px;
+  font-weight: 850;
+
+  line-height: 1;
+
+  text-transform: uppercase;
+
+  box-shadow:
+    0 3px 9px rgba(79, 70, 229, 0.08);
+}
+
+
+/* =========================================================
+   USER TEXT WRAPPER
+   ========================================================= */
+
+.user-cell > div:last-child {
+  min-width: 0;
+
+  max-width: calc(100% - 56px);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   USER NAME
+   ========================================================= */
+
+.user-cell strong {
+  display: block;
+
+  width: 100%;
+
+  color: #172554;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  line-height: 1.3;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+
+/* =========================================================
+   USERNAME
+   ========================================================= */
+
+.user-cell small {
+  display: block;
+
+  width: 100%;
+
+  color: #718096;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  line-height: 1.3;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+
+/* =========================================================
+   ROLE COLUMN
+   ========================================================= */
+
+.auth-table tbody td:nth-child(3) {
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   ROLE BADGE
+   ========================================================= */
+
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 84px;
+  min-height: 32px;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eef2ff,
+      #e7eaff
+    );
+
+  border: 1px solid #c7d2fe;
+
+  color: #4338ca;
+
+  font-size: 10px;
+  font-weight: 850;
+
+  letter-spacing: 0.035em;
+
+  line-height: 1;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   DEPARTMENT
+   ========================================================= */
+
+.auth-table tbody td:nth-child(4) {
+  color: #334155;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  text-align: left;
+
+  /*
+    Do NOT clip department names.
+    Column has enough width.
+  */
+
+  white-space: nowrap;
+
+  overflow: visible;
+}
+
+
+/* =========================================================
+   LAST LOGIN
+   ========================================================= */
+
+.auth-table tbody td:nth-child(5) {
+  color: #64748b;
+
+  font-size: 11.5px;
+  font-weight: 550;
+
+  text-align: left;
+
+  white-space: nowrap;
+
+  overflow: visible;
+}
+
+
+/* =========================================================
+   STATUS COLUMN
+   ========================================================= */
+
+.auth-table tbody td:nth-child(6) {
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS BADGE
+   ========================================================= */
+
+.auth-table .status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  min-width: 86px;
+  min-height: 32px;
+
+  padding: 0 11px;
+
+  box-sizing: border-box;
+
+  border-radius: 999px;
+
+  font-size: 10px;
+  font-weight: 850;
+
+  letter-spacing: 0.025em;
+
+  line-height: 1;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS DOT
+   ========================================================= */
+
+.auth-table .status-dot {
+  width: 7px;
+  height: 7px;
+
+  flex: 0 0 7px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* =========================================================
+   ACTIVE
+   ========================================================= */
+
+.auth-table .status-badge.active {
+  background:
+    linear-gradient(
+      135deg,
+      #dcfce7,
+      #ecfdf5
+    );
+
+  border: 1px solid #a7e9bf;
+
+  color: #15803d;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(21, 128, 61, 0.03);
+}
+
+
+/* =========================================================
+   INACTIVE
+   ========================================================= */
+
+.auth-table .status-badge.inactive {
+  background:
+    linear-gradient(
+      135deg,
+      #ffe4e6,
+      #fff1f2
+    );
+
+  border: 1px solid #f9b5c0;
+
+  color: #be185d;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(190, 24, 93, 0.03);
+}
+
+/* =========================================================
+   ACTION COLUMN
+   ========================================================= */
+
+.auth-table tbody td:nth-child(7) {
+  padding-left: 8px;
+  padding-right: 8px;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   ACTION BUTTON
+   ========================================================= */
+
+.status-action-button {
+  width: 36px;
+  height: 36px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d8e1ed;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff,
+      #f8fafc
+    );
+
+  color: #334155;
+
+  font-family: inherit;
+
+  font-size: 21px;
+  font-weight: 800;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 3px 9px rgba(15, 23, 42, 0.05);
+
+  transition:
+    transform 0.18s ease,
+    background 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+
+.status-action-button:hover {
+  background:
+    linear-gradient(
+      145deg,
+      #eef2ff,
+      #f5f3ff
+    );
+
+  border-color: #a5b4fc;
+
+  color: #4338ca;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 6px 14px rgba(79, 70, 229, 0.12);
+}
+
+
+.status-action-button:active {
+  transform: translateY(0);
+
+  box-shadow:
+    0 2px 5px rgba(79, 70, 229, 0.07);
+}
+
+
+.status-action-button:focus-visible {
+  outline: none;
+
+  border-color: #6366f1;
+
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.auth-table .empty-state {
+  height: 180px;
+
+  padding: 30px;
+
+  box-sizing: border-box;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  text-align: center !important;
+
+  vertical-align: middle;
+
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .auth-card .card-header {
+    min-height: auto;
+
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 17px;
+
+    padding: 22px 24px;
+  }
+
+
+  .auth-filters {
+    width: 100%;
+  }
+
+
+  .auth-filters input {
+    flex: 1;
+
+    width: auto;
+  }
+
+
+  .auth-filters select {
+    width: 175px;
+  }
+
+
+  /*
+    Keep the complete 7-column structure.
+    Horizontal scrolling is intentional.
+  */
+
+  .auth-card .table-wrapper {
+    overflow-x: auto;
+
+    overflow-y: hidden;
+  }
+
+
+  .auth-table {
+    width: 1180px;
+
+    min-width: 1180px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .auth-card {
+    border-radius: 15px;
+  }
+
+
+  .auth-card .card-header {
+    padding: 20px;
+  }
+
+
+  .auth-card .card-header h2 {
+    font-size: 20px;
+  }
+
+
+  .auth-card .card-header p {
+    font-size: 12px;
+  }
+
+
+  .auth-filters {
+    gap: 9px;
+  }
+
+
+  .auth-filters input {
+    min-width: 0;
+  }
+
+
+  .auth-filters select {
+    width: 165px;
+  }
+
+
+  .auth-table {
+    width: 1180px;
+
+    min-width: 1180px;
+  }
+
+
+  .auth-table thead th {
+    height: 56px;
+
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+
+  .auth-table tbody td {
+    height: 76px;
+
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .auth-card {
+    border-radius: 14px;
+  }
+
+
+  .auth-card .card-header {
+    padding: 18px;
+
+    gap: 15px;
+  }
+
+
+  .auth-card .card-header h2 {
+    font-size: 18px;
+  }
+
+
+  .auth-card .card-header p {
+    margin-top: 6px;
+
+    font-size: 12px;
+  }
+
+
+  .auth-filters {
+    width: 100%;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 9px;
+  }
+
+
+  .auth-filters input,
+  .auth-filters select {
+    width: 100%;
+  }
+
+
+  /*
+    Mobile keeps all 7 columns.
+    User scrolls horizontally at bottom.
+  */
+
+  .auth-card .table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    -webkit-overflow-scrolling: touch;
+  }
+
+
+  .auth-table {
+    width: 1180px;
+
+    min-width: 1180px;
+  }
+
+
+  .auth-table thead th {
+    height: 54px;
+
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+
+  .auth-table tbody td {
+    height: 74px;
+
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+
+  .user-cell {
+    gap: 10px;
+  }
+
+
+  .user-avatar {
+    width: 40px;
+    height: 40px;
+
+    flex-basis: 40px;
+  }
+
+
+  .user-cell > div:last-child {
+    max-width: calc(100% - 50px);
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .auth-card .card-header {
+    padding: 16px;
+  }
+
+
+  .auth-card .card-header h2 {
+    font-size: 17px;
+  }
+
+
+  .auth-table {
+    width: 1180px;
+
+    min-width: 1180px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .auth-table tbody tr,
+  .status-action-button,
+  .auth-filters input,
+  .auth-filters select {
+    transition: none;
+  }
+
+}

@@ -1,0 +1,865 @@
+/* =========================================================
+   REPORT PAYROLL
+========================================================= */
+
+.report-payroll {
+  width: 100%;
+
+  margin-top: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #dfe7f1;
+  border-radius: 16px;
+
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.06);
+
+  overflow: hidden;
+
+  position: relative;
+}
+
+
+/* =========================================================
+   TOP MULTI-COLOR ACCENT
+========================================================= */
+
+.report-payroll::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 4px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb 0%,
+      #06b6d4 25%,
+      #059669 50%,
+      #ea580c 75%,
+      #7c3aed 100%
+    );
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.report-payroll-header {
+  min-height: 105px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  padding: 25px 28px 22px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fbff 0%,
+      #ffffff 58%,
+      #faf8ff 100%
+    );
+
+  border-bottom: 1px solid #e8edf4;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.report-payroll-label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #2563eb;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 1.15px;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.report-payroll-header h3 {
+  margin: 0;
+
+  color: #172b4d;
+
+  font-size: 23px;
+  font-weight: 800;
+
+  line-height: 1.25;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.report-payroll-header p {
+  margin: 7px 0 0;
+
+  color: #667085;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   COUNT
+========================================================= */
+
+.report-payroll-count {
+  min-width: 105px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 16px;
+
+  border: 1px solid #c7d9f8;
+  border-radius: 12px;
+
+  background: #eff6ff;
+
+  box-shadow:
+    0 5px 14px rgba(37, 99, 235, 0.06);
+}
+
+.report-payroll-count strong {
+  color: #1d4ed8;
+
+  font-size: 21px;
+  font-weight: 850;
+
+  line-height: 1.2;
+}
+
+.report-payroll-count span {
+  margin-top: 3px;
+
+  color: #64748b;
+
+  font-size: 10px;
+  font-weight: 750;
+
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.report-payroll-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+.report-payroll-table-wrapper::-webkit-scrollbar {
+  height: 9px;
+}
+
+.report-payroll-table-wrapper::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.report-payroll-table-wrapper::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #93c5fd,
+      #a78bfa
+    );
+}
+
+.report-payroll-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background:
+    linear-gradient(
+      90deg,
+      #60a5fa,
+      #8b5cf6
+    );
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.report-payroll-table {
+  width: 100%;
+  min-width: 1450px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+
+  table-layout: fixed;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   COLUMN WIDTHS
+========================================================= */
+
+.report-payroll-table th:nth-child(1) {
+  width: 205px;
+}
+
+.report-payroll-table th:nth-child(2) {
+  width: 150px;
+}
+
+.report-payroll-table th:nth-child(3) {
+  width: 165px;
+}
+
+.report-payroll-table th:nth-child(4) {
+  width: 135px;
+}
+
+.report-payroll-table th:nth-child(5) {
+  width: 115px;
+}
+
+.report-payroll-table th:nth-child(6) {
+  width: 125px;
+}
+
+.report-payroll-table th:nth-child(7) {
+  width: 165px;
+}
+
+.report-payroll-table th:nth-child(8) {
+  width: 145px;
+}
+
+.report-payroll-table th:nth-child(9) {
+  width: 165px;
+}
+
+.report-payroll-table th:nth-child(10) {
+  width: 125px;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.report-payroll-table thead th {
+  height: 54px;
+
+  padding: 0 14px;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #dce4ee;
+
+  color: #526174;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   MULTI-COLOR HEADER TEXT
+========================================================= */
+
+.report-payroll-table th:nth-child(1) {
+  color: #2563eb;
+}
+
+.report-payroll-table th:nth-child(2) {
+  color: #7c3aed;
+}
+
+.report-payroll-table th:nth-child(3) {
+  color: #0891b2;
+}
+
+.report-payroll-table th:nth-child(4) {
+  color: #059669;
+}
+
+.report-payroll-table th:nth-child(5) {
+  color: #16a34a;
+}
+
+.report-payroll-table th:nth-child(6) {
+  color: #dc2626;
+}
+
+.report-payroll-table th:nth-child(7) {
+  color: #4f46e5;
+}
+
+.report-payroll-table th:nth-child(8) {
+  color: #e11d48;
+}
+
+.report-payroll-table th:nth-child(9) {
+  color: #9333ea;
+}
+
+.report-payroll-table th:nth-child(10) {
+  color: #ea580c;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.report-payroll-table tbody tr {
+  background: #ffffff;
+
+  transition:
+    background 0.16s ease;
+}
+
+.report-payroll-table tbody tr:nth-child(even) {
+  background: #fbfcfe;
+}
+
+.report-payroll-table tbody tr:hover {
+  background: #f5f9ff;
+}
+
+
+/* =========================================================
+   TABLE CELLS
+========================================================= */
+
+.report-payroll-table tbody td {
+  height: 70px;
+
+  padding: 12px 14px;
+
+  border-bottom: 1px solid #edf1f6;
+
+  color: #475467;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  text-align: center;
+
+  vertical-align: middle;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   EMPLOYEE
+========================================================= */
+
+.payroll-employee {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 4px;
+}
+
+.payroll-employee strong {
+  max-width: 180px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  color: #172b4d;
+
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.payroll-employee small {
+  color: #98a2b3;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   PAYROLL MONTH
+========================================================= */
+
+.payroll-month {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 10px;
+
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+
+  background: #f5f3ff;
+
+  color: #6d28d9;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   MONEY
+========================================================= */
+
+.payroll-money {
+  color: #334155;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   DAYS
+========================================================= */
+
+.payroll-days {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 42px;
+
+  padding: 5px 9px;
+
+  border-radius: 8px;
+
+  background: #f1f5f9;
+
+  color: #475569;
+
+  font-size: 12px;
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   PAID DAYS
+========================================================= */
+
+.payroll-paid-days {
+  background: #ecfdf5;
+
+  border: 1px solid #a7f3d0;
+
+  color: #047857;
+}
+
+
+/* =========================================================
+   UNPAID DAYS
+========================================================= */
+
+.payroll-unpaid-days {
+  background: #fff1f2;
+
+  border: 1px solid #fecdd3;
+
+  color: #be123c;
+}
+
+
+/* =========================================================
+   DEDUCTION
+========================================================= */
+
+.payroll-deduction {
+  display: inline-block;
+
+  padding: 6px 9px;
+
+  border-radius: 8px;
+
+  background: #fff1f2;
+
+  border: 1px solid #fecdd3;
+
+  color: #e11d48;
+
+  font-size: 12px;
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   NET SALARY
+========================================================= */
+
+.payroll-net-salary {
+  display: inline-block;
+
+  padding: 7px 11px;
+
+  border-radius: 8px;
+
+  background: #f5f3ff;
+
+  border: 1px solid #ddd6fe;
+
+  color: #7c3aed;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.payroll-status {
+  min-width: 82px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 11px;
+
+  border: 1px solid;
+
+  border-radius: 999px;
+
+  font-size: 11px;
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   STATUS DOT
+========================================================= */
+
+.payroll-status::before {
+  content: "";
+
+  width: 6px;
+  height: 6px;
+
+  margin-right: 7px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* =========================================================
+   DEFAULT
+========================================================= */
+
+.payroll-status-default {
+  color: #64748b;
+
+  background: #f1f5f9;
+
+  border-color: #cbd5e1;
+}
+
+
+/* =========================================================
+   PAID
+========================================================= */
+
+.payroll-status-paid {
+  color: #047857;
+
+  background: #ecfdf5;
+
+  border-color: #a7f3d0;
+}
+
+
+/* =========================================================
+   GENERATED
+========================================================= */
+
+.payroll-status-generated {
+  color: #b45309;
+
+  background: #fffbeb;
+
+  border-color: #fde68a;
+}
+
+
+/* =========================================================
+   PENDING
+========================================================= */
+
+.payroll-status-pending {
+  color: #b45309;
+
+  background: #fffbeb;
+
+  border-color: #fde68a;
+}
+
+
+/* =========================================================
+   FAILED / REJECTED
+========================================================= */
+
+.payroll-status-failed,
+.payroll-status-rejected {
+  color: #be123c;
+
+  background: #fff1f2;
+
+  border-color: #fecdd3;
+}
+
+
+/* =========================================================
+   COMPLETED
+========================================================= */
+
+.payroll-status-completed {
+  color: #1d4ed8;
+
+  background: #eff6ff;
+
+  border-color: #bfdbfe;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.report-payroll-footer {
+  min-height: 56px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 12px 28px;
+
+  background: #fbfcfe;
+
+  border-top: 1px solid #e8edf4;
+
+  color: #8a95a5;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.report-payroll-footer strong {
+  margin: 0 4px;
+
+  color: #344054;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.report-payroll-empty {
+  min-height: 320px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 45px 25px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff,
+      #f8fbff
+    );
+}
+
+
+/* =========================================================
+   EMPTY ICON
+========================================================= */
+
+.report-payroll-empty-icon {
+  width: 72px;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 17px;
+
+  border: 1px solid #ddd6fe;
+  border-radius: 17px;
+
+  background: #f5f3ff;
+
+  color: #7c3aed;
+
+  font-size: 27px;
+  font-weight: 800;
+
+  box-shadow:
+    0 8px 20px rgba(124, 58, 237, 0.08);
+}
+
+
+/* =========================================================
+   EMPTY TITLE
+========================================================= */
+
+.report-payroll-empty h4 {
+  margin: 0;
+
+  color: #344054;
+
+  font-size: 18px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   EMPTY DESCRIPTION
+========================================================= */
+
+.report-payroll-empty p {
+  margin: 8px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .report-payroll-header {
+    padding: 22px 20px;
+  }
+
+  .report-payroll-footer {
+    padding: 11px 20px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 600px
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .report-payroll {
+    margin-top: 20px;
+
+    border-radius: 13px;
+  }
+
+  .report-payroll-header {
+    min-height: auto;
+
+    align-items: flex-start;
+
+    padding: 20px 16px;
+
+    gap: 14px;
+  }
+
+  .report-payroll-header h3 {
+    font-size: 20px;
+  }
+
+  .report-payroll-header p {
+    font-size: 12px;
+  }
+
+  .report-payroll-count {
+    min-width: 75px;
+
+    padding: 8px 10px;
+  }
+
+  .report-payroll-count strong {
+    font-size: 18px;
+  }
+
+  .report-payroll-footer {
+    padding: 10px 16px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 450px
+========================================================= */
+
+@media (max-width: 450px) {
+
+  .report-payroll-header {
+    flex-direction: column;
+  }
+
+  .report-payroll-count {
+    align-self: flex-start;
+  }
+
+}

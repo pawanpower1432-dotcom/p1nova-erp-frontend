@@ -1,0 +1,633 @@
+/* =========================================================
+   TODAY'S ATTENDANCE
+   P1NOVA ERP
+   Professional Table Layout
+   ========================================================= */
+
+.attendance-actions-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e7e5e4;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(120, 53, 15, 0.06);
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.attendance-actions-card .card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 24px 28px;
+
+  background: #ffffff;
+  border-bottom: 1px solid #f1f0ee;
+}
+
+.attendance-actions-card .card-header h2 {
+  margin: 0;
+
+  color: #292524;
+
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.attendance-actions-card .card-header p {
+  margin: 6px 0 0;
+
+  color: #78716c;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.attendance-actions-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: thin;
+  scrollbar-color: #fdba74 #fff7ed;
+}
+
+.attendance-actions-table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.attendance-actions-table-wrapper::-webkit-scrollbar-track {
+  background: #fff7ed;
+}
+
+.attendance-actions-table-wrapper::-webkit-scrollbar-thumb {
+  background: #fdba74;
+  border-radius: 10px;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.attendance-actions-table {
+  width: 100%;
+  min-width: 900px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+
+  table-layout: fixed;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   EXACT COLUMN WIDTHS
+   ========================================================= */
+
+/*
+   EMPLOYEE       30%
+   EMPLOYEE ID    14%
+   STATUS         18%
+   CHECK IN      19%
+   CHECK OUT     19%
+   --------------------------------
+   TOTAL         100%
+*/
+
+.attendance-actions-table th:nth-child(1),
+.attendance-actions-table td:nth-child(1) {
+  width: 30%;
+}
+
+.attendance-actions-table th:nth-child(2),
+.attendance-actions-table td:nth-child(2) {
+  width: 14%;
+}
+
+.attendance-actions-table th:nth-child(3),
+.attendance-actions-table td:nth-child(3) {
+  width: 18%;
+}
+
+.attendance-actions-table th:nth-child(4),
+.attendance-actions-table td:nth-child(4) {
+  width: 19%;
+}
+
+.attendance-actions-table th:nth-child(5),
+.attendance-actions-table td:nth-child(5) {
+  width: 19%;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.attendance-actions-table thead th {
+  height: 48px;
+
+  padding: 0 16px;
+
+  background: #fff7ed;
+
+  border-bottom: 1px solid #fed7aa;
+
+  color: #9a3412;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 0.06em;
+
+  text-align: center;
+
+  white-space: nowrap;
+
+  box-sizing: border-box;
+}
+
+
+/* Employee header left */
+
+.attendance-actions-table thead th:first-child {
+  text-align: left;
+  padding-left: 28px;
+}
+
+
+/* =========================================================
+   TABLE BODY ROW
+   ========================================================= */
+
+.attendance-actions-row {
+  height: 76px;
+
+  background: #ffffff;
+
+  transition:
+    background 0.18s ease;
+}
+
+.attendance-actions-row:hover {
+  background: #fffaf5;
+}
+
+
+/* =========================================================
+   TABLE CELLS
+   ========================================================= */
+
+.attendance-actions-table tbody td {
+  height: 76px;
+
+  padding: 10px 16px;
+
+  border-bottom: 1px solid #f1f0ee;
+
+  color: #44403c;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  vertical-align: middle;
+
+  text-align: center;
+
+  box-sizing: border-box;
+
+  white-space: nowrap;
+}
+
+.attendance-actions-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* Employee cell */
+
+.attendance-actions-table tbody td:first-child {
+  text-align: left;
+  padding-left: 28px;
+}
+
+
+/* =========================================================
+   EMPLOYEE
+   ========================================================= */
+
+.attendance-actions-employee {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  min-width: 0;
+}
+
+.attendance-actions-avatar {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #fff7ed;
+
+  border: 1px solid #fed7aa;
+
+  color: #c2410c;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.attendance-actions-employee-info {
+  min-width: 0;
+
+  overflow: hidden;
+}
+
+.attendance-actions-employee-info strong {
+  display: block;
+
+  overflow: hidden;
+
+  color: #292524;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   EMPLOYEE ID
+   ========================================================= */
+
+.attendance-actions-employee-id {
+  color: #78716c;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.attendance-actions-table .not-marked-label {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 96px;
+  height: 32px;
+
+  padding: 0 12px;
+
+  background: #fafaf9;
+
+  border: 1px solid #e7e5e4;
+
+  border-radius: 999px;
+
+  color: #78716c;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+   ========================================================= */
+
+.attendance-actions-table .status-badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  min-width: 92px;
+  height: 32px;
+
+  padding: 0 12px;
+
+  border-radius: 999px;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  white-space: nowrap;
+
+  box-sizing: border-box;
+}
+
+.attendance-actions-table .status-dot {
+  width: 6px;
+  height: 6px;
+  min-width: 6px;
+
+  border-radius: 50%;
+}
+
+
+/* Present */
+
+.attendance-actions-table .status-badge.present {
+  background: #ecfdf3;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+}
+
+.attendance-actions-table .status-badge.present .status-dot {
+  background: #22c55e;
+}
+
+
+/* Half Day */
+
+.attendance-actions-table .status-badge.half_day {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #a16207;
+}
+
+.attendance-actions-table .status-badge.half_day .status-dot {
+  background: #f59e0b;
+}
+
+
+/* Absent */
+
+.attendance-actions-table .status-badge.absent {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.attendance-actions-table .status-badge.absent .status-dot {
+  background: #ef4444;
+}
+
+
+/* Week Off */
+
+.attendance-actions-table .status-badge.week_off {
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  color: #6d28d9;
+}
+
+.attendance-actions-table .status-badge.week_off .status-dot {
+  background: #8b5cf6;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+   ========================================================= */
+
+.attendance-actions-table
+.attendance-action-button {
+  width: 125px;
+  height: 40px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 16px;
+
+  border-radius: 10px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+
+/* =========================================================
+   CHECK IN — SOFT GREEN
+   ========================================================= */
+
+.attendance-actions-table
+.attendance-action-button.check-in {
+  background: #ecfdf3 !important;
+
+  color: #15803d !important;
+
+  border: 1px solid #86efac !important;
+
+  box-shadow: none !important;
+}
+
+.attendance-actions-table
+.attendance-action-button.check-in:hover:not(:disabled) {
+  background: #dcfce7 !important;
+
+  color: #166534 !important;
+
+  border-color: #4ade80 !important;
+
+  box-shadow:
+    0 4px 12px rgba(34, 197, 94, 0.12) !important;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   CHECK OUT — SOFT RED
+   ========================================================= */
+
+.attendance-actions-table
+.attendance-action-button.checkout {
+  background: #fff1f2 !important;
+
+  color: #dc2626 !important;
+
+  border: 1px solid #fda4af !important;
+
+  box-shadow: none !important;
+}
+
+.attendance-actions-table
+.attendance-action-button.checkout:hover:not(:disabled) {
+  background: #ffe4e6 !important;
+
+  color: #b91c1c !important;
+
+  border-color: #fb7185 !important;
+
+  box-shadow:
+    0 4px 12px rgba(244, 63, 94, 0.12) !important;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   DISABLED BUTTONS
+   ========================================================= */
+
+.attendance-actions-table
+.attendance-action-button.check-in:disabled {
+  background: #ecfdf3 !important;
+
+  color: #15803d !important;
+
+  border-color: #bbf7d0 !important;
+
+  opacity: 0.65 !important;
+
+  cursor: not-allowed;
+
+  box-shadow: none !important;
+
+  transform: none !important;
+}
+
+
+.attendance-actions-table
+.attendance-action-button.checkout:disabled {
+  background: #fff1f2 !important;
+
+  color: #f87171 !important;
+
+  border-color: #fecdd3 !important;
+
+  opacity: 1 !important;
+
+  cursor: not-allowed;
+
+  box-shadow: none !important;
+
+  transform: none !important;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.attendance-actions-empty {
+  height: 150px;
+
+  padding: 30px !important;
+
+  text-align: center !important;
+
+  color: #a8a29e !important;
+
+  font-size: 13px !important;
+  font-weight: 600 !important;
+
+  background: #fffdfb;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1050px) {
+
+  .attendance-actions-table {
+    min-width: 850px;
+  }
+
+  .attendance-actions-card .card-header {
+    padding: 22px;
+  }
+
+  .attendance-actions-table tbody td:first-child,
+  .attendance-actions-table thead th:first-child {
+    padding-left: 22px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .attendance-actions-card {
+    border-radius: 14px;
+  }
+
+  .attendance-actions-card .card-header {
+    padding: 18px;
+  }
+
+  .attendance-actions-card .card-header h2 {
+    font-size: 18px;
+  }
+
+  .attendance-actions-card .card-header p {
+    font-size: 12px;
+  }
+
+  .attendance-actions-table {
+    min-width: 850px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .attendance-actions-row,
+  .attendance-action-button {
+    transition: none;
+  }
+
+}

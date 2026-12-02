@@ -1,0 +1,2026 @@
+/* =========================================================
+   P1NOVA ERP
+   DASHBOARD - REFERENCE THEME
+   PART 1
+   Page + Hero + Stats + Main Grid
+========================================================= */
+
+
+/* =========================================================
+   DASHBOARD PAGE
+========================================================= */
+
+.dashboard-page {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(circle at 92% 10%,
+      rgba(77, 145, 235, 0.10),
+      transparent 190px),
+    radial-gradient(circle at 5% 22%,
+      rgba(82, 148, 235, 0.08),
+      transparent 180px),
+    linear-gradient(180deg,
+      #eef7ff 0%,
+      #f5faff 48%,
+      #edf6ff 100%);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   DASHBOARD CONTAINER
+========================================================= */
+
+.dashboard-container {
+  position: relative;
+
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+
+  margin: 0 !important;
+  padding: 0 0 28px !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HERO / DASHBOARD HEADER
+========================================================= */
+
+.dashboard-container>.dashboard-header {
+  position: relative;
+
+  width: 100%;
+  height: 150px;
+  min-height: 150px;
+
+  margin: 0 0 14px !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+
+/* Left decorative circle */
+
+.dashboard-container>.dashboard-header::before {
+  content: "";
+
+  position: absolute;
+
+  left: -95px;
+  top: -45px;
+
+  width: 260px;
+  height: 260px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(76, 145, 235, 0.075);
+
+  pointer-events: none;
+}
+
+
+/* Right decorative chart */
+
+.dashboard-container>.dashboard-header::after {
+  content: "▂▅▇";
+
+  position: absolute;
+
+  right: 34px;
+  top: 42px;
+
+  color: rgba(37, 99, 235, 0.14);
+
+  font-size: 46px;
+  font-weight: 900;
+
+  letter-spacing: 3px;
+
+  line-height: 1;
+
+  pointer-events: none;
+}
+
+
+/* Hero content */
+
+.dashboard-container .dashboard-header-text {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+
+  padding: 4px 100px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HERO EYEBROW
+========================================================= */
+
+.dashboard-container .dashboard-header-eyebrow {
+  display: block;
+
+  margin: 0 0 7px;
+
+  color: #1976d2 !important;
+
+  font-size: 10px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.2;
+
+  letter-spacing: 2px !important;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   HERO TITLE
+========================================================= */
+
+.dashboard-container .dashboard-header-text h1 {
+  margin: 0;
+
+  color: #10356f !important;
+
+  font-size: 38px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.15;
+
+  letter-spacing: -1px !important;
+}
+
+
+/* =========================================================
+   HERO DESCRIPTION
+========================================================= */
+
+.dashboard-container .dashboard-header-text p {
+  margin: 9px 0 0;
+
+  color: #68809e !important;
+
+  font-size: 14px !important;
+  font-weight: 500 !important;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   COMMON DASHBOARD PANEL
+========================================================= */
+
+.dashboard-panel {
+  position: relative;
+
+  min-width: 0;
+
+  border: 1px solid #dce9f7 !important;
+  border-radius: 15px !important;
+
+  background: #ffffff !important;
+
+  box-shadow:
+    0 5px 18px rgba(37, 99, 235, 0.055),
+    0 1px 3px rgba(15, 23, 42, 0.025) !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   STATISTICS GRID
+========================================================= */
+
+.dashboard-container>.dashboard-stats {
+  width: 100% !important;
+  min-width: 0;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 14px;
+
+  margin: 0 0 18px;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   STAT CARD
+========================================================= */
+
+.dashboard-container .dashboard-stats .dashboard-stat-card {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 142px;
+
+  padding: 23px 22px;
+
+  border: 1px solid #dce8f7 !important;
+  border-radius: 14px !important;
+
+  background: #ffffff !important;
+
+  box-shadow:
+    0 5px 16px rgba(37, 99, 235, 0.055) !important;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* Decorative bottom wave */
+
+.dashboard-container .dashboard-stats .dashboard-stat-card::after {
+  content: "";
+
+  position: absolute;
+
+  left: -8%;
+  right: -8%;
+  bottom: -48px;
+
+  height: 90px;
+
+  border-radius: 50% 50% 0 0;
+
+  background:
+    rgba(37, 99, 235, 0.045);
+
+  pointer-events: none;
+}
+
+
+/* Stat hover */
+
+.dashboard-container .dashboard-stats .dashboard-stat-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 9px 24px rgba(37, 99, 235, 0.10) !important;
+}
+
+
+/* =========================================================
+   STAT TOP
+========================================================= */
+
+.dashboard-container .dashboard-stat-top {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+
+  display: flex;
+
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 14px;
+
+  box-sizing: border-box;
+}
+
+
+/* Stat content */
+
+.dashboard-container .dashboard-stat-content {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* =========================================================
+   STAT TITLE
+========================================================= */
+
+.dashboard-container .dashboard-stat-title {
+  display: block;
+
+  overflow: hidden;
+
+  color: #506887 !important;
+
+  font-size: 11px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.35;
+
+  letter-spacing: 0.1px;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STAT VALUE
+========================================================= */
+
+.dashboard-container .dashboard-stat-value {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #10356f !important;
+
+  font-size: 31px !important;
+  font-weight: 800 !important;
+
+  line-height: 1;
+
+  letter-spacing: -0.8px;
+}
+
+
+/* =========================================================
+   STAT ICON
+========================================================= */
+
+.dashboard-container .dashboard-stat-icon {
+  width: 48px !important;
+  height: 48px !important;
+
+  flex: 0 0 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px !important;
+
+  font-size: 20px !important;
+  font-weight: 800;
+
+  box-sizing: border-box;
+}
+
+
+/* Employee */
+
+.dashboard-container .dashboard-stat-employee .dashboard-stat-icon {
+  background: #e5f0ff !important;
+  color: #2878df !important;
+}
+
+
+/* Present */
+
+.dashboard-container .dashboard-stat-attendance .dashboard-stat-icon {
+  background: #ddf8ee !important;
+  color: #20ad72 !important;
+}
+
+
+/* Absent */
+
+.dashboard-container .dashboard-stat-absent .dashboard-stat-icon {
+  background: #ffe8ea !important;
+  color: #e34c4c !important;
+}
+
+
+/* Leave */
+
+.dashboard-container .dashboard-stat-leave .dashboard-stat-icon {
+  background: #fff0dc !important;
+  color: #ed972c !important;
+}
+
+
+/* =========================================================
+   MAIN DASHBOARD GRID
+   ATTENDANCE = 40%
+   QUICK ACTIONS = 60%
+========================================================= */
+
+.dashboard-container>.dashboard-grid {
+  width: 100% !important;
+  min-width: 0;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 40fr) minmax(0, 60fr);
+
+  gap: 18px;
+
+  margin: 0 0 18px;
+  padding: 0;
+
+  align-items: stretch;
+
+  box-sizing: border-box;
+}
+
+
+/* Both columns */
+
+.dashboard-container>.dashboard-grid>* {
+  width: 100%;
+  min-width: 0;
+
+  margin: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   RECENT EMPLOYEES POSITION
+========================================================= */
+
+.dashboard-container>.recent-employees {
+  width: 100% !important;
+  min-width: 0;
+
+  margin: 0 !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LARGE SCREEN
+========================================================= */
+
+@media (min-width: 1400px) {
+
+  .dashboard-container>.dashboard-header {
+    height: 150px;
+    min-height: 150px;
+
+  }
+
+  .dashboard-container .dashboard-header-text h1 {
+    font-size: 40px !important;
+  }
+}
+
+
+/* =========================================================
+   TABLET / SMALL DESKTOP
+========================================================= */
+@media (max-width: 1100px) {
+
+  .dashboard-container>.dashboard-header {
+    height: 135px;
+    min-height: 135px;
+  }
+
+  .dashboard-container .dashboard-header-text {
+    padding-left: 70px;
+    padding-right: 70px;
+  }
+
+  .dashboard-container .dashboard-header-text h1 {
+    font-size: 34px !important;
+  }
+
+  .dashboard-container .dashboard-header-text p {
+    font-size: 13px !important;
+  }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .dashboard-container>.dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-container>.dashboard-header {
+    min-height: 130px;
+  }
+
+  .dashboard-container .dashboard-header-text {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .dashboard-container {
+   padding: 0 0 24px !important;
+  }
+
+  .dashboard-container>.dashboard-header {
+    height: 120px;
+    min-height: 120px;
+  }
+
+  .dashboard-container .dashboard-header::after {
+    display: none;
+  }
+
+  .dashboard-container .dashboard-header-text {
+    padding: 0 10px;
+  }
+
+  .dashboard-container .dashboard-header-text h1 {
+    font-size: 30px !important;
+  }
+
+  .dashboard-container .dashboard-header-text p {
+    font-size: 11px !important;
+  }
+
+  .dashboard-container>.dashboard-stats {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+  }
+
+  .dashboard-container .dashboard-stats .dashboard-stat-card {
+    min-height: 125px;
+
+    padding: 18px;
+  }
+
+  .dashboard-container .dashboard-stat-value {
+    font-size: 27px !important;
+  }
+
+  .dashboard-container .dashboard-stat-icon {
+    width: 42px !important;
+    height: 42px !important;
+
+    flex-basis: 42px;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+
+
+  .dashboard-container>.dashboard-stats {
+    gap: 9px;
+  }
+
+  .dashboard-container .dashboard-stats .dashboard-stat-card {
+    padding: 15px;
+  }
+
+  .dashboard-container .dashboard-stat-title {
+    font-size: 9px !important;
+  }
+
+  .dashboard-container .dashboard-stat-value {
+    font-size: 24px !important;
+  }
+
+  .dashboard-container .dashboard-stat-icon {
+    width: 38px !important;
+    height: 38px !important;
+
+    flex-basis: 38px;
+
+    font-size: 16px !important;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dashboard-page *,
+  .dashboard-page *::before,
+  .dashboard-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* =========================================================
+   P1NOVA ERP
+   DASHBOARD - REFERENCE THEME
+   PART 2
+   Attendance + Quick Actions + Recent Employees
+========================================================= */
+
+
+/* =========================================================
+   ATTENDANCE OVERVIEW
+========================================================= */
+
+.dashboard-container .attendance-overview {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 300px;
+
+  border: 1px solid #dce9f7 !important;
+  border-radius: 15px !important;
+
+  background: #ffffff !important;
+
+  box-shadow:
+    0 5px 18px rgba(37, 99, 235, 0.055),
+    0 1px 3px rgba(15, 23, 42, 0.025) !important;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ATTENDANCE HEADER
+========================================================= */
+
+.dashboard-container .attendance-overview-header {
+  position: relative;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  padding: 20px 24px !important;
+
+  border-bottom: 1px solid #edf3fa !important;
+
+  box-sizing: border-box;
+}
+
+
+.dashboard-container .attendance-overview-label {
+  display: block;
+
+  margin: 0 0 5px;
+
+  color: #1976d2 !important;
+
+  font-size: 10px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.2;
+
+  letter-spacing: 1.7px !important;
+
+  text-transform: uppercase;
+}
+
+
+.dashboard-container .attendance-overview-header h2 {
+  margin: 0 !important;
+
+  color: #10356f !important;
+
+  font-size: 22px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.25;
+
+  letter-spacing: -0.4px;
+}
+
+
+/* =========================================================
+   ATTENDANCE CONTENT
+========================================================= */
+
+.dashboard-container .attendance-overview-content {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 245px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 28px;
+
+  padding: 22px 24px !important;
+
+  background:
+    radial-gradient(circle at 92% 10%,
+      rgba(52, 128, 228, 0.055),
+      transparent 90px);
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ATTENDANCE CIRCLE
+========================================================= */
+
+.dashboard-container .attendance-circle {
+  position: relative;
+
+  width: 170px !important;
+  height: 170px !important;
+
+  flex: 0 0 170px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    conic-gradient(#20b77a var(--attendance-percent),
+      #e6eef8 var(--attendance-percent)) !important;
+
+  box-sizing: border-box;
+}
+
+
+.dashboard-container .attendance-circle::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 11px !important;
+
+  border-radius: 50%;
+
+  background: #ffffff !important;
+}
+
+
+.dashboard-container .attendance-circle-inner {
+  position: relative;
+
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+
+.dashboard-container .attendance-circle-inner strong {
+  color: #10366f !important;
+
+  font-size: 29px !important;
+  font-weight: 800 !important;
+
+  line-height: 1;
+}
+
+
+.dashboard-container .attendance-circle-inner span {
+  margin-top: 5px;
+
+  color: #66809f !important;
+
+  font-size: 10px !important;
+  font-weight: 700 !important;
+
+  line-height: 1.2;
+
+  letter-spacing: 0.7px;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   ATTENDANCE NUMBERS
+========================================================= */
+
+.dashboard-container .attendance-numbers {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+
+.dashboard-container .attendance-number-item {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  min-width: 0;
+}
+
+
+.dashboard-container .attendance-dot {
+  width: 11px !important;
+  height: 11px !important;
+
+  flex: 0 0 11px;
+
+  border-radius: 50%;
+}
+
+
+.dashboard-container .attendance-dot-present {
+  background: #20b77a !important;
+}
+
+
+.dashboard-container .attendance-dot-absent {
+  background: #e45151 !important;
+}
+
+
+.dashboard-container .attendance-dot-total {
+  background: #7b95b4 !important;
+}
+
+
+.dashboard-container .attendance-number-item>div {
+  min-width: 0;
+}
+
+
+.dashboard-container .attendance-number-item strong {
+  display: block;
+
+  color: #12386f !important;
+
+  font-size: 20px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.1;
+}
+
+
+.dashboard-container .attendance-number-item small {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #7890aa !important;
+
+  font-size: 10px !important;
+  font-weight: 600 !important;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================================
+   QUICK ACTIONS PANEL
+========================================================= */
+
+.dashboard-container .quick-actions-panel {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 300px;
+
+  border: 1px solid #dce9f7 !important;
+  border-radius: 15px !important;
+
+  background: #ffffff !important;
+
+  box-shadow:
+    0 5px 18px rgba(37, 99, 235, 0.055),
+    0 1px 3px rgba(15, 23, 42, 0.025) !important;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   QUICK ACTION HEADER
+========================================================= */
+
+.dashboard-container .quick-actions-header {
+  width: 100%;
+
+  padding: 20px 24px 13px !important;
+
+  box-sizing: border-box;
+}
+
+
+.dashboard-container .quick-actions-label {
+  display: block;
+
+  color: #1976d2 !important;
+
+  font-size: 10px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.2;
+
+  letter-spacing: 1.7px !important;
+
+  text-transform: uppercase;
+}
+
+
+.dashboard-container .quick-actions-header h2 {
+  margin: 5px 0 0 !important;
+
+  color: #10356f !important;
+
+  font-size: 22px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.25;
+
+  letter-spacing: -0.4px;
+}
+
+
+.dashboard-container .quick-actions-header p {
+  margin: 6px 0 0 !important;
+
+  color: #7890aa !important;
+
+  font-size: 11px !important;
+  font-weight: 500 !important;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   QUICK ACTION LIST
+========================================================= */
+
+.dashboard-container .quick-actions-list {
+  width: 100%;
+
+  display: grid !important;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr)) !important;
+
+  gap: 13px !important;
+
+  padding: 8px 18px 20px !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   QUICK ACTION ITEM
+========================================================= */
+
+.dashboard-container .quick-action-item {
+  position: relative;
+
+  width: 100% !important;
+  min-width: 0;
+
+  min-height: 94px !important;
+
+  display: flex !important;
+  align-items: center !important;
+
+  gap: 11px !important;
+
+  padding: 13px !important;
+
+  border: 1px solid transparent !important;
+  border-radius: 12px !important;
+
+  text-align: left;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+
+.dashboard-container .quick-action-item:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 7px 18px rgba(37, 99, 235, 0.08);
+}
+
+
+/* =========================================================
+   QUICK ACTION ICON
+========================================================= */
+
+.dashboard-container .quick-action-icon {
+  width: 42px !important;
+  height: 42px !important;
+
+  flex: 0 0 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px !important;
+
+  font-size: 18px !important;
+  font-weight: 800;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   QUICK ACTION CONTENT
+========================================================= */
+
+.dashboard-container .quick-action-content {
+  flex: 1 1 auto;
+
+  min-width: 0;
+
+  overflow: hidden;
+}
+
+
+.dashboard-container .quick-action-content strong {
+  display: block;
+
+  color: #173b73 !important;
+
+  font-size: 12px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.3;
+
+  white-space: normal;
+}
+
+
+.dashboard-container .quick-action-content small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #7188a4 !important;
+
+  font-size: 9.5px !important;
+  font-weight: 500 !important;
+
+  line-height: 1.35;
+
+  white-space: normal;
+}
+
+
+.dashboard-container .quick-action-arrow {
+  flex: 0 0 auto;
+
+  color: #7390b3 !important;
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   QUICK ACTION COLORS
+========================================================= */
+
+.dashboard-container .quick-action-employee {
+  background: #eaf3ff !important;
+
+  border-color: #dceaff !important;
+}
+
+
+.dashboard-container .quick-action-employee .quick-action-icon {
+  background: #d8e9ff !important;
+
+  color: #2678df !important;
+}
+
+
+.dashboard-container .quick-action-attendance {
+  background: #e8faf3 !important;
+
+  border-color: #d9f3e9 !important;
+}
+
+
+.dashboard-container .quick-action-attendance .quick-action-icon {
+  background: #d4f4e7 !important;
+
+  color: #20ad72 !important;
+}
+
+
+.dashboard-container .quick-action-leave {
+  background: #fff4e6 !important;
+
+  border-color: #ffead0 !important;
+}
+
+
+.dashboard-container .quick-action-leave .quick-action-icon {
+  background: #ffe7c6 !important;
+
+  color: #ec982f !important;
+}
+
+
+.dashboard-container .quick-action-payroll {
+  background: #f2eaff !important;
+
+  border-color: #e9dcff !important;
+}
+
+
+.dashboard-container .quick-action-payroll .quick-action-icon {
+  background: #e5d4ff !important;
+
+  color: #7041d5 !important;
+}
+
+
+/* =========================================================
+   RECENT EMPLOYEES
+========================================================= */
+
+.dashboard-container>.recent-employees {
+  position: relative;
+
+  width: 100% !important;
+  min-width: 0;
+
+  margin: 0 !important;
+
+  border: 1px solid #dce9f7 !important;
+  border-radius: 15px !important;
+
+  background: #ffffff !important;
+
+  box-shadow:
+    0 5px 18px rgba(37, 99, 235, 0.055),
+    0 1px 3px rgba(15, 23, 42, 0.025) !important;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+}
+
+
+/* Recent header */
+
+.dashboard-container .recent-employees-header {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 16px;
+
+  padding: 20px 24px !important;
+
+  border-bottom: 1px solid #edf3fa !important;
+
+  box-sizing: border-box;
+}
+
+
+.dashboard-container .recent-employees-label {
+  display: block;
+
+  margin: 0 0 5px;
+
+  color: #1976d2 !important;
+
+  font-size: 10px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.2;
+
+  letter-spacing: 1.7px !important;
+
+  text-transform: uppercase;
+}
+
+
+.dashboard-container .recent-employees-header h2 {
+  margin: 0 !important;
+
+  color: #10356f !important;
+
+  font-size: 21px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.25;
+}
+
+
+.dashboard-container .recent-employees-view-button {
+  flex: 0 0 auto;
+
+  padding: 6px 0;
+
+  background: transparent !important;
+
+  color: #2175d5 !important;
+
+  font-size: 11px !important;
+  font-weight: 800 !important;
+}
+
+
+/* =========================================================
+   TABLET ATTENDANCE
+========================================================= */
+
+@media (max-width: 1050px) {
+
+  .dashboard-container .attendance-overview-content {
+    gap: 18px !important;
+
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .dashboard-container .attendance-circle {
+    width: 145px !important;
+    height: 145px !important;
+
+    flex-basis: 145px;
+  }
+
+  .dashboard-container .attendance-circle-inner strong {
+    font-size: 26px !important;
+  }
+}
+
+
+/* =========================================================
+   MOBILE MAIN GRID
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .dashboard-container>.dashboard-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .dashboard-container .attendance-overview,
+  .dashboard-container .quick-actions-panel {
+    min-height: auto;
+  }
+
+  .dashboard-container .attendance-overview-content {
+    min-height: 245px;
+  }
+
+  .dashboard-container .attendance-circle {
+    width: 160px !important;
+    height: 160px !important;
+
+    flex-basis: 160px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .dashboard-container .attendance-overview-content {
+    min-height: 230px;
+
+    gap: 22px !important;
+
+    padding: 20px !important;
+  }
+
+  .dashboard-container .attendance-circle {
+    width: 145px !important;
+    height: 145px !important;
+
+    flex-basis: 145px;
+  }
+
+  .dashboard-container .attendance-circle-inner strong {
+    font-size: 25px !important;
+  }
+
+  .dashboard-container .quick-actions-list {
+    gap: 10px !important;
+
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+    padding-bottom: 16px !important;
+  }
+
+  .dashboard-container .quick-action-item {
+    min-height: 88px !important;
+
+    padding: 11px !important;
+  }
+
+  .dashboard-container .quick-action-icon {
+    width: 38px !important;
+    height: 38px !important;
+
+    flex-basis: 38px;
+
+    font-size: 16px !important;
+  }
+
+  .dashboard-container .quick-action-content strong {
+    font-size: 11px !important;
+  }
+
+  .dashboard-container .quick-action-content small {
+    font-size: 9px !important;
+  }
+
+  .dashboard-container .recent-employees-header {
+    padding: 17px 18px !important;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+  .dashboard-container .attendance-overview-content {
+    flex-direction: column;
+
+    justify-content: center;
+
+    min-height: 360px;
+  }
+
+  .dashboard-container .attendance-circle {
+    width: 140px !important;
+    height: 140px !important;
+
+    flex-basis: 140px;
+  }
+
+  .dashboard-container .attendance-numbers {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+  }
+
+  .dashboard-container .attendance-number-item {
+    justify-content: center;
+
+    gap: 6px;
+  }
+
+  .dashboard-container .attendance-number-item strong {
+    font-size: 16px !important;
+  }
+
+  .dashboard-container .attendance-number-item small {
+    font-size: 8px !important;
+  }
+
+  .dashboard-container .quick-actions-list {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dashboard-page *,
+  .dashboard-page *::before,
+  .dashboard-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* =========================================================
+   P1NOVA ERP
+   DASHBOARD - VIBRANT ENTERPRISE THEME
+   FINAL COLOR & STATUS POLISH
+========================================================= */
+
+
+/* =========================================================
+   DASHBOARD BACKGROUND
+========================================================= */
+
+.dashboard-page {
+  background:
+    radial-gradient(
+      circle at 8% 18%,
+      rgba(37, 99, 235, 0.13),
+      transparent 190px
+    ),
+    radial-gradient(
+      circle at 92% 12%,
+      rgba(59, 130, 246, 0.12),
+      transparent 210px
+    ),
+    linear-gradient(
+      180deg,
+      #eaf4ff 0%,
+      #f5faff 48%,
+      #edf6ff 100%
+    ) !important;
+}
+
+
+/* =========================================================
+   HERO TOWERS
+========================================================= */
+
+.dashboard-container > .dashboard-header::after {
+  content: "";
+
+  position: absolute;
+
+  right: 38px;
+  top: 48px;
+
+  width: 92px;
+  height: 82px;
+
+  background:
+    linear-gradient(#2478e8, #2478e8) 0 44px / 22px 38px no-repeat,
+    linear-gradient(#3385ed, #3385ed) 30px 25px / 22px 57px no-repeat,
+    linear-gradient(#2563eb, #2563eb) 60px 4px / 22px 78px no-repeat;
+
+  border-radius: 3px;
+
+  filter:
+    drop-shadow(0 8px 12px rgba(37, 99, 235, 0.18));
+
+  opacity: 0.95;
+
+  pointer-events: none;
+}
+
+
+/* soft glow behind towers */
+
+.dashboard-container > .dashboard-header::before {
+  background:
+    radial-gradient(
+      circle,
+      rgba(66, 133, 235, 0.12) 0%,
+      rgba(66, 133, 235, 0.05) 45%,
+      transparent 72%
+    ) !important;
+}
+
+
+/* =========================================================
+   STAT CARDS - VIBRANT WAVES
+========================================================= */
+
+.dashboard-container
+  > .dashboard-stats
+  > .dashboard-stat-card {
+  background: #ffffff !important;
+
+  border-color: #d8e7f8 !important;
+
+  box-shadow:
+    0 6px 20px rgba(37, 99, 235, 0.07),
+    0 1px 3px rgba(15, 23, 42, 0.04) !important;
+}
+
+
+/* Employee */
+
+.dashboard-container
+  > .dashboard-stats
+  > .dashboard-stat-employee::after {
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(37, 99, 235, 0.17),
+      rgba(37, 99, 235, 0.05) 65%,
+      transparent 70%
+    ) !important;
+}
+
+
+/* Present */
+
+.dashboard-container
+  > .dashboard-stats
+  > .dashboard-stat-attendance::after {
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(16, 185, 129, 0.18),
+      rgba(16, 185, 129, 0.055) 65%,
+      transparent 70%
+    ) !important;
+}
+
+
+/* Absent */
+
+.dashboard-container
+  > .dashboard-stats
+  > .dashboard-stat-absent::after {
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(239, 68, 68, 0.16),
+      rgba(239, 68, 68, 0.05) 65%,
+      transparent 70%
+    ) !important;
+}
+
+
+/* Leave */
+
+.dashboard-container
+  > .dashboard-stats
+  > .dashboard-stat-leave::after {
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(245, 158, 11, 0.18),
+      rgba(245, 158, 11, 0.055) 65%,
+      transparent 70%
+    ) !important;
+}
+
+
+/* =========================================================
+   STAT TITLES / VALUES
+========================================================= */
+
+.dashboard-container .dashboard-stat-title {
+  color: #496581 !important;
+}
+
+.dashboard-container .dashboard-stat-value {
+  color: #0b3475 !important;
+}
+
+
+/* =========================================================
+   STAT ICONS - STRONGER COLORS
+========================================================= */
+
+.dashboard-container
+  .dashboard-stat-employee
+  .dashboard-stat-icon {
+  background: linear-gradient(
+    145deg,
+    #dcecff,
+    #c9e0ff
+  ) !important;
+
+  color: #1670df !important;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(37, 99, 235, 0.08);
+}
+
+
+.dashboard-container
+  .dashboard-stat-attendance
+  .dashboard-stat-icon {
+  background: linear-gradient(
+    145deg,
+    #d9f9ed,
+    #c6f1e2
+  ) !important;
+
+  color: #0fa96d !important;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(16, 185, 129, 0.08);
+}
+
+
+.dashboard-container
+  .dashboard-stat-absent
+  .dashboard-stat-icon {
+  background: linear-gradient(
+    145deg,
+    #ffe4e7,
+    #ffd3d8
+  ) !important;
+
+  color: #dc3f48 !important;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(239, 68, 68, 0.08);
+}
+
+
+.dashboard-container
+  .dashboard-stat-leave
+  .dashboard-stat-icon {
+  background: linear-gradient(
+    145deg,
+    #fff0dc,
+    #ffe4bd
+  ) !important;
+
+  color: #e78b20 !important;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(245, 158, 11, 0.08);
+}
+
+
+/* =========================================================
+   ATTENDANCE PANEL
+========================================================= */
+
+.dashboard-container .attendance-overview {
+  border-color: #d5e5f7 !important;
+
+  box-shadow:
+    0 7px 22px rgba(37, 99, 235, 0.075) !important;
+}
+
+
+.dashboard-container .attendance-overview-header {
+  background:
+    linear-gradient(
+      180deg,
+      #ffffff 0%,
+      #fbfdff 100%
+    ) !important;
+}
+
+
+.dashboard-container .attendance-overview-label {
+  color: #1674d4 !important;
+}
+
+
+.dashboard-container .attendance-overview-header h2 {
+  color: #0d3774 !important;
+}
+
+
+/* =========================================================
+   ATTENDANCE CIRCLE
+========================================================= */
+
+.dashboard-container .attendance-circle {
+  background:
+    conic-gradient(
+      #16b978 var(--attendance-percent),
+      #dce9f6 var(--attendance-percent)
+    ) !important;
+
+  box-shadow:
+    0 8px 24px rgba(22, 185, 120, 0.10);
+}
+
+
+.dashboard-container .attendance-circle-inner strong {
+  color: #0d3774 !important;
+}
+
+
+/* =========================================================
+   ATTENDANCE STATUS
+========================================================= */
+
+.dashboard-container .attendance-dot-present {
+  background: #12b878 !important;
+
+  box-shadow:
+    0 0 0 4px rgba(18, 184, 120, 0.12);
+}
+
+
+.dashboard-container .attendance-dot-absent {
+  background: #ed4b4b !important;
+
+  box-shadow:
+    0 0 0 4px rgba(237, 75, 75, 0.10);
+}
+
+
+.dashboard-container .attendance-dot-total {
+  background: #6f8eaf !important;
+
+  box-shadow:
+    0 0 0 4px rgba(111, 142, 175, 0.10);
+}
+
+
+.dashboard-container .attendance-number-item strong {
+  color: #123a75 !important;
+}
+
+
+.dashboard-container .attendance-number-item small {
+  color: #6d87a5 !important;
+}
+
+
+/* =========================================================
+   QUICK ACTIONS PANEL
+========================================================= */
+
+.dashboard-container .quick-actions-panel {
+  border-color: #d5e5f7 !important;
+
+  box-shadow:
+    0 7px 22px rgba(37, 99, 235, 0.075) !important;
+}
+
+
+.dashboard-container .quick-actions-label {
+  color: #1674d4 !important;
+}
+
+
+.dashboard-container .quick-actions-header h2 {
+  color: #0d3774 !important;
+}
+
+
+.dashboard-container .quick-actions-header p {
+  color: #7088a5 !important;
+}
+
+
+/* =========================================================
+   QUICK ACTION - BLUE
+========================================================= */
+
+.dashboard-container .quick-action-employee {
+  background:
+    linear-gradient(
+      135deg,
+      #eaf4ff,
+      #e2efff
+    ) !important;
+
+  border-color: #d4e7ff !important;
+}
+
+
+.dashboard-container .quick-action-employee .quick-action-icon {
+  background:
+    linear-gradient(
+      145deg,
+      #d4e8ff,
+      #c4ddff
+    ) !important;
+
+  color: #1674df !important;
+}
+
+
+/* =========================================================
+   QUICK ACTION - GREEN
+========================================================= */
+
+.dashboard-container .quick-action-attendance {
+  background:
+    linear-gradient(
+      135deg,
+      #e8faf3,
+      #dcf7ec
+    ) !important;
+
+  border-color: #d1f0e3 !important;
+}
+
+
+.dashboard-container .quick-action-attendance .quick-action-icon {
+  background:
+    linear-gradient(
+      145deg,
+      #d0f5e6,
+      #bff0dc
+    ) !important;
+
+  color: #0fa96d !important;
+}
+
+
+/* =========================================================
+   QUICK ACTION - ORANGE
+========================================================= */
+
+.dashboard-container .quick-action-leave {
+  background:
+    linear-gradient(
+      135deg,
+      #fff4e6,
+      #ffeed9
+    ) !important;
+
+  border-color: #ffe4c7 !important;
+}
+
+
+.dashboard-container .quick-action-leave .quick-action-icon {
+  background:
+    linear-gradient(
+      145deg,
+      #ffe8ca,
+      #ffddae
+    ) !important;
+
+  color: #e58a20 !important;
+}
+
+
+/* =========================================================
+   QUICK ACTION - PURPLE
+========================================================= */
+
+.dashboard-container .quick-action-payroll {
+  background:
+    linear-gradient(
+      135deg,
+      #f4ecff,
+      #eee3ff
+    ) !important;
+
+  border-color: #e6d8ff !important;
+}
+
+
+.dashboard-container .quick-action-payroll .quick-action-icon {
+  background:
+    linear-gradient(
+      145deg,
+      #e8d9ff,
+      #ddccff
+    ) !important;
+
+  color: #7139d5 !important;
+}
+
+
+/* =========================================================
+   QUICK ACTION TEXT
+========================================================= */
+
+.dashboard-container .quick-action-content strong {
+  color: #143d78 !important;
+}
+
+.dashboard-container .quick-action-content small {
+  color: #6e86a3 !important;
+}
+
+.dashboard-container .quick-action-arrow {
+  color: #6c8caf !important;
+}
+
+
+/* =========================================================
+   RECENT EMPLOYEES
+========================================================= */
+
+.dashboard-container > .recent-employees {
+  border-color: #d5e5f7 !important;
+
+  box-shadow:
+    0 7px 22px rgba(37, 99, 235, 0.065) !important;
+}
+
+
+.dashboard-container .recent-employees-label {
+  color: #1674d4 !important;
+}
+
+
+.dashboard-container .recent-employees-header h2 {
+  color: #0d3774 !important;
+}
+
+
+.dashboard-container .recent-employees-view-button {
+  color: #1674df !important;
+}
+
+
+/* =========================================================
+   CARD HOVER
+========================================================= */
+
+.dashboard-container
+  > .dashboard-stats
+  > .dashboard-stat-card:hover,
+.dashboard-container
+  .quick-action-item:hover {
+  box-shadow:
+    0 12px 28px rgba(37, 99, 235, 0.13) !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE TOWER
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .dashboard-container > .dashboard-header::after {
+    right: 20px;
+    transform: scale(0.82);
+    transform-origin: right center;
+  }
+}
+
+
+@media (max-width: 650px) {
+
+  .dashboard-container > .dashboard-header::after {
+    display: none;
+  }
+}

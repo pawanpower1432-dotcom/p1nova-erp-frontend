@@ -1,0 +1,190 @@
+/* =========================================================
+   P1NOVA ERP
+   DASHBOARD HEADER
+========================================================= */
+
+.dashboard-header {
+  width: 100%;
+  min-width: 0;
+
+  margin-bottom: 18px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADER TEXT
+========================================================= */
+
+.dashboard-header-text {
+  width: 100%;
+  min-width: 0;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.dashboard-header-eyebrow {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #2164a5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  line-height: 1.2;
+
+  letter-spacing: 1.8px;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.dashboard-header-text h1 {
+  margin: 0;
+
+  color: #132c55;
+
+  font-size: 29px;
+  font-weight: 800;
+
+  line-height: 1.2;
+
+  letter-spacing: -0.6px;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.dashboard-header-text p {
+  margin: 7px 0 0;
+
+  color: #7f8da2;
+
+  font-size: 11.5px;
+  font-weight: 500;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .dashboard-header {
+    margin-bottom: 16px;
+  }
+
+
+  .dashboard-header-eyebrow {
+    font-size: 8.5px;
+
+    letter-spacing: 1.5px;
+  }
+
+
+  .dashboard-header-text h1 {
+    font-size: 27px;
+  }
+
+
+  .dashboard-header-text p {
+    font-size: 11px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .dashboard-header {
+    margin-bottom: 14px;
+  }
+
+
+  .dashboard-header-eyebrow {
+    margin-bottom: 5px;
+
+    font-size: 8px;
+
+    letter-spacing: 1.3px;
+  }
+
+
+  .dashboard-header-text h1 {
+    font-size: 24px;
+
+    letter-spacing: -0.4px;
+  }
+
+
+  .dashboard-header-text p {
+    margin-top: 6px;
+
+    font-size: 10px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .dashboard-header {
+    margin-bottom: 12px;
+  }
+
+
+  .dashboard-header-eyebrow {
+    font-size: 7.5px;
+
+    letter-spacing: 1.1px;
+  }
+
+
+  .dashboard-header-text h1 {
+    font-size: 22px;
+  }
+
+
+  .dashboard-header-text p {
+    font-size: 9px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dashboard-header,
+  .dashboard-header * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}

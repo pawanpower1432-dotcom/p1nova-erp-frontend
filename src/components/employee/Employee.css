@@ -1,0 +1,379 @@
+/* =========================================================
+   P1NOVA ERP
+   EMPLOYEE MODULE
+   GREEN / TEAL ENTERPRISE THEME
+   SIDEBAR & HEADER NOT TOUCHED
+========================================================= */
+
+
+/* =========================================================
+   EMPLOYEE PAGE
+========================================================= */
+
+.employee-page {
+    width: 100%;
+    min-width: 0;
+    min-height: 100%;
+    padding: 24px 28px 32px;
+
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(
+            circle at 92% 8%,
+            rgba(16, 185, 129, 0.08),
+            transparent 190px
+        ),
+        radial-gradient(
+            circle at 8% 30%,
+            rgba(20, 184, 166, 0.06),
+            transparent 170px
+        ),
+        linear-gradient(
+            180deg,
+            #f0fbf8 0%,
+            #f7fcfb 48%,
+            #eef9f6 100%
+        );
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.employee-page-header {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+
+    margin-bottom: 24px;
+
+    box-sizing: border-box;
+}
+
+
+.employee-page-header h1 {
+    margin: 0;
+
+    color: #083f3a;
+
+    font-size: 27px;
+    font-weight: 800;
+
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+
+.employee-page-header p {
+    margin: 7px 0 0;
+
+    color: #66817d;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   ADD EMPLOYEE BUTTON
+========================================================= */
+
+.employee-add-button {
+    min-height: 42px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 0 18px;
+
+    border: 1px solid #08a878;
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0bb486 0%,
+            #079b74 100%
+        );
+
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 750;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 16px rgba(8, 168, 120, 0.20);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.employee-add-button span {
+    font-size: 17px;
+    line-height: 1;
+}
+
+
+.employee-add-button:hover:not(:disabled) {
+    background:
+        linear-gradient(
+            135deg,
+            #08a879 0%,
+            #078e6b 100%
+        );
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 9px 22px rgba(8, 168, 120, 0.27);
+}
+
+
+.employee-add-button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+
+.employee-add-button:focus-visible {
+    outline: none;
+
+    box-shadow:
+        0 0 0 3px rgba(16, 185, 129, 0.14),
+        0 6px 16px rgba(8, 168, 120, 0.20);
+}
+
+
+.employee-add-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   MESSAGES
+========================================================= */
+
+.employee-message {
+    width: 100%;
+    min-height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 14px;
+
+    margin-bottom: 20px;
+    padding: 10px 14px;
+
+    box-sizing: border-box;
+
+    border-radius: 9px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* message close button */
+
+.employee-message button {
+    flex-shrink: 0;
+
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    font-size: 20px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    opacity: 0.75;
+
+    transition: opacity 0.2s ease;
+}
+
+
+.employee-message button:hover {
+    opacity: 1;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.employee-error {
+    border: 1px solid #fecaca;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff5f5,
+            #fffafa
+        );
+
+    color: #b42318;
+
+    box-shadow:
+        0 4px 12px rgba(185, 28, 28, 0.05);
+}
+
+
+.employee-error button {
+    color: #b42318;
+}
+
+
+/* =========================================================
+   SUCCESS
+========================================================= */
+
+.employee-success {
+    border: 1px solid #b7ead8;
+
+    background:
+        linear-gradient(
+            135deg,
+            #effcf7,
+            #f7fffb
+        );
+
+    color: #087f5b;
+
+    box-shadow:
+        0 4px 12px rgba(8, 127, 91, 0.05);
+}
+
+
+.employee-success button {
+    color: #087f5b;
+}
+
+
+/* =========================================================
+   EMPLOYEE MODULE GLOBAL CARD SUPPORT
+========================================================= */
+
+.employee-page .panel,
+.employee-page .employee-panel,
+.employee-page .employee-card {
+    border-color: #d7ebe5;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    box-shadow:
+        0 5px 18px rgba(8, 120, 100, 0.055);
+}
+
+
+/* =========================================================
+   SELECTION / FOCUS
+========================================================= */
+
+.employee-page input:focus,
+.employee-page select:focus,
+.employee-page textarea:focus {
+    border-color: #55c9ad;
+
+    box-shadow:
+        0 0 0 3px rgba(16, 185, 129, 0.09);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .employee-page {
+        padding: 22px 20px 30px;
+    }
+
+    .employee-page-header h1 {
+        font-size: 25px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .employee-page {
+        padding: 18px 16px 26px;
+    }
+
+    .employee-page-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 14px;
+
+        margin-bottom: 20px;
+    }
+
+    .employee-page-header h1 {
+        font-size: 23px;
+    }
+
+    .employee-page-header p {
+        font-size: 12px;
+    }
+
+    .employee-add-button {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 450px) {
+
+    .employee-page {
+        padding: 15px 12px 22px;
+    }
+
+    .employee-page-header h1 {
+        font-size: 21px;
+    }
+
+    .employee-add-button {
+        min-height: 40px;
+    }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .employee-page *,
+    .employee-page *::before,
+    .employee-page *::after {
+        transition: none !important;
+    }
+}

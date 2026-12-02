@@ -1,0 +1,1659 @@
+/* =========================================================
+   EMPLOYEE TABLE — PART 1
+   PROFESSIONAL ENTERPRISE LIGHT THEME
+   9 COLUMN TABLE
+========================================================= */
+
+.employee-table-section {
+    width: 100%;
+    min-width: 0;
+    margin-top: 24px;
+
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 8px 28px rgba(30, 64, 175, 0.07);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   TOOLBAR
+========================================================= */
+
+.employee-table-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    min-height: 72px;
+    padding: 15px 20px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #e2ebf5;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #fbfdff 100%
+        );
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.employee-table-title {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 0;
+}
+
+.employee-table-title h2 {
+    margin: 0;
+
+    color: #17365f;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    line-height: 1.2;
+}
+
+.employee-table-title span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 25px;
+
+    padding: 0 10px;
+
+    border: 1px solid #bfd8f3;
+    border-radius: 999px;
+
+    background: #edf6ff;
+    color: #2563a8;
+
+    font-size: 10px;
+    font-weight: 750;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   TOOL AREA
+========================================================= */
+
+.employee-table-tools {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.employee-search {
+    display: flex;
+    align-items: center;
+
+    width: 230px;
+    height: 40px;
+
+    padding: 0 12px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #c8d9eb;
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    transition:
+        border-color 0.18s ease,
+        box-shadow 0.18s ease;
+}
+
+.employee-search:focus-within {
+    border-color: #60a5fa;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.09);
+}
+
+.employee-search-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 20px;
+    margin-right: 6px;
+
+    color: #5d82b0;
+
+    font-size: 17px;
+    line-height: 1;
+}
+
+.employee-search input {
+    width: 100%;
+    min-width: 0;
+
+    padding: 0;
+
+    border: 0;
+    outline: 0;
+
+    background: transparent;
+
+    color: #243b63;
+
+    font-family: inherit;
+    font-size: 11px;
+}
+
+.employee-search input::placeholder {
+    color: #8fa5c0;
+}
+
+
+/* =========================================================
+   FILTER
+========================================================= */
+
+.employee-filter {
+    width: 135px;
+    height: 40px;
+
+    padding: 0 10px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #c8d9eb;
+    border-radius: 9px;
+
+    background: #ffffff;
+    color: #355474;
+
+    font-family: inherit;
+    font-size: 11px;
+
+    outline: none;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.18s ease,
+        box-shadow 0.18s ease;
+}
+
+.employee-filter:focus {
+    border-color: #60a5fa;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.07);
+}
+
+
+/* =========================================================
+   TOOL BUTTONS
+========================================================= */
+
+.employee-tool-button,
+.employee-tool-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 40px;
+
+    padding: 0 14px;
+
+    box-sizing: border-box;
+
+    border-radius: 9px;
+
+    font-family: inherit;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition:
+        background 0.18s ease,
+        border-color 0.18s ease,
+        box-shadow 0.18s ease,
+        transform 0.18s ease;
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.employee-tool-button {
+    border: 1px solid #c8d9eb;
+
+    background: #ffffff;
+
+    color: #355474;
+}
+
+.employee-tool-button:hover:not(:disabled) {
+    background: #f1f7ff;
+
+    border-color: #a9c6e8;
+
+    color: #2457a6;
+}
+
+.employee-tool-button:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.employee-tool-primary {
+    gap: 7px;
+
+    border: 1px solid #2563eb;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb 0%,
+            #1d4ed8 100%
+        );
+
+    color: #ffffff;
+
+    box-shadow:
+        0 5px 14px rgba(37, 99, 235, 0.18);
+}
+
+.employee-tool-primary span {
+    font-size: 16px;
+    font-weight: 400;
+
+    line-height: 1;
+}
+
+.employee-tool-primary:hover:not(:disabled) {
+    background:
+        linear-gradient(
+            135deg,
+            #1d4ed8 0%,
+            #1e40af 100%
+        );
+
+    border-color: #1e40af;
+
+    box-shadow:
+        0 7px 18px rgba(37, 99, 235, 0.24);
+
+    transform: translateY(-1px);
+}
+
+.employee-tool-primary:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   TABLE SCROLL
+========================================================= */
+
+.employee-table-container {
+    width: 100%;
+    max-width: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    -webkit-overflow-scrolling: touch;
+
+    scrollbar-width: thin;
+    scrollbar-color: #b8cde3 #eef4fa;
+}
+
+.employee-table-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.employee-table-container::-webkit-scrollbar-track {
+    background: #eef4fa;
+}
+
+.employee-table-container::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+
+    background: #b8cde3;
+}
+
+.employee-table-container::-webkit-scrollbar-thumb:hover {
+    background: #91afd0;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.employee-table-container table {
+    width: 100%;
+    min-width: 1275px;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    table-layout: fixed;
+}
+
+
+/* =========================================================
+   COLUMN WIDTHS
+========================================================= */
+
+.employee-column {
+    width: 210px;
+}
+
+.id-column {
+    width: 65px;
+}
+
+.department-column {
+    width: 175px;
+}
+
+.shift-column {
+    width: 120px;
+    min-width: 120px;
+}
+
+.designation-column {
+    width: 165px;
+}
+
+.email-column {
+    width: 215px;
+}
+
+.phone-column {
+    width: 125px;
+}
+
+.status-column {
+    width: 120px;
+    min-width: 120px;
+}
+
+.action-column {
+    width: 80px;
+    min-width: 80px;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.employee-table-container th {
+    height: 50px;
+
+    padding: 0 18px;
+
+    box-sizing: border-box;
+
+    text-align: left;
+    vertical-align: middle;
+
+    background:
+        linear-gradient(
+            180deg,
+            #edf5ff 0%,
+            #e5effa 100%
+        );
+
+    color: #355b88;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: 0.45px;
+
+    white-space: nowrap;
+
+    border-bottom: 1px solid #cddded;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+
+/* =========================================================
+   MULTI-COLOR HEADER ACCENTS
+========================================================= */
+
+.employee-table-container th:nth-child(1) {
+    color: #315f95;
+}
+
+.employee-table-container th:nth-child(2) {
+    color: #5169a6;
+}
+
+.employee-table-container th:nth-child(3) {
+    color: #087f86;
+}
+
+.employee-table-container th:nth-child(4) {
+    color: #2878b8;
+}
+
+.employee-table-container th:nth-child(5) {
+    color: #6857a8;
+}
+
+.employee-table-container th:nth-child(6) {
+    color: #42627f;
+}
+
+.employee-table-container th:nth-child(7) {
+    color: #53718d;
+}
+
+.employee-table-container th:nth-child(8) {
+    color: #25805f;
+}
+
+.employee-table-container th:nth-child(9) {
+    color: #b35d69;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.employee-table-container td {
+    height: 66px;
+
+    padding: 0 18px;
+
+    box-sizing: border-box;
+
+    text-align: left;
+    vertical-align: middle;
+
+    color: #526a89;
+
+    font-size: 12px;
+
+    border-bottom: 1px solid #e3ebf5;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    background: #ffffff;
+
+    transition:
+        background 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+
+/* =========================================================
+   SUBTLE ROW STRIPING
+========================================================= */
+
+.employee-table-container tbody tr:nth-child(even) td {
+    background: #fbfdff;
+}
+
+.employee-table-container tbody tr {
+    transition:
+        background 0.15s ease;
+}
+
+.employee-table-container tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.employee-table-container tbody tr:hover td {
+    background: #f0f6ff;
+}
+
+
+/* =========================================================
+   EMPLOYEE INFO
+========================================================= */
+
+.employee-info {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    min-width: 0;
+}
+
+.employee-info strong {
+    min-width: 0;
+
+    overflow: hidden;
+
+    color: #173765;
+
+    font-size: 12px;
+    font-weight: 750;
+
+    line-height: 1.2;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+
+/* =========================================================
+   AVATAR
+========================================================= */
+
+.employee-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    flex: 0 0 38px;
+
+    border: 1px solid #b9d5f5;
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e5f1ff 0%,
+            #dcecff 100%
+        );
+
+    color: #2563eb;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 2px 7px rgba(37, 99, 235, 0.08);
+}
+
+.employee-photo {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    background: #eef4fb;
+}
+
+
+/* =========================================================
+   ID COLUMN
+========================================================= */
+
+.employee-table-container th:nth-child(2),
+.employee-table-container td:nth-child(2) {
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+/* =========================================================
+   SHIFT COLUMN — EXACT CENTERING
+========================================================= */
+
+.employee-table-container th:nth-child(4),
+.employee-table-container td:nth-child(4) {
+    width: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+
+/* =========================================================
+   SHIFT BADGE
+========================================================= */
+
+.employee-shift-badge {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    width: 105px;
+    height: 29px;
+
+    margin: 0 auto;
+    padding: 0 8px;
+
+    box-sizing: border-box;
+
+    border: 1px solid transparent;
+    border-radius: 999px;
+
+    font-size: 9.5px;
+    font-weight: 800;
+
+    line-height: 1;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   SHIFT DOT
+========================================================= */
+
+.shift-dot {
+    display: block;
+
+    width: 7px;
+    height: 7px;
+
+    min-width: 7px;
+    min-height: 7px;
+
+    flex: 0 0 7px;
+
+    border-radius: 50%;
+}
+
+
+/* =========================================================
+   SHIFT TEXT
+========================================================= */
+
+.shift-text {
+    display: block;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   SHIFT 1 — BLUE / CYAN
+========================================================= */
+
+.shift-shift_1,
+.shift-shift-1 {
+    background: #eaf5ff;
+
+    border-color: #b9dcf7;
+
+    color: #17679b;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.shift-shift_1 .shift-dot,
+.shift-shift-1 .shift-dot {
+    background: #2693d6;
+}
+
+
+/* =========================================================
+   SHIFT 2 — VIOLET
+========================================================= */
+
+.shift-shift_2,
+.shift-shift-2 {
+    background: #f1edff;
+
+    border-color: #d1c5f5;
+
+    color: #6651a5;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.shift-shift_2 .shift-dot,
+.shift-shift-2 .shift-dot {
+    background: #7c5bd6;
+}
+
+
+/* =========================================================
+   NOT ASSIGNED
+========================================================= */
+
+.shift-not-assigned {
+    background: #f5f7fa;
+
+    border-color: #d8e0e9;
+
+    color: #75869a;
+}
+
+.shift-not-assigned .shift-dot {
+    background: #9aa9b8;
+}
+
+/* =========================================================
+   STATUS COLUMN — EXACT CENTERING
+========================================================= */
+
+.employee-table-container th:nth-child(8),
+.employee-table-container td:nth-child(8) {
+    width: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+
+/* =========================================================
+   ACTION COLUMN — EXACT CENTERING
+========================================================= */
+
+.employee-table-container th:nth-child(9),
+.employee-table-container td:nth-child(9) {
+    width: 80px !important;
+    min-width: 80px !important;
+    max-width: 80px !important;
+
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+
+    text-align: center !important;
+    vertical-align: middle !important;
+
+    overflow: visible !important;
+}
+
+
+/* =========================================================
+   STATUS CELL
+========================================================= */
+
+.employee-table-container td:nth-child(8) {
+    overflow: visible !important;
+
+    text-overflow: clip !important;
+}
+
+
+/* =========================================================
+   STATUS BADGE
+========================================================= */
+
+.status-badge {
+    position: relative;
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 92px !important;
+    height: 32px !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+
+    border: 1px solid transparent;
+
+    border-radius: 999px !important;
+
+    font-size: 11px !important;
+    font-weight: 800 !important;
+
+    line-height: 1 !important;
+
+    text-align: center !important;
+
+    white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   ORIGINAL DOT HIDDEN
+========================================================= */
+
+.status-badge .status-dot {
+    display: none !important;
+}
+
+
+/* =========================================================
+   STATUS TEXT
+========================================================= */
+
+.status-badge .status-text {
+    position: static !important;
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    height: 100% !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    transform: none !important;
+
+    font-size: 11px !important;
+    font-weight: 800 !important;
+
+    line-height: 1 !important;
+
+    text-align: center !important;
+
+    white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   STATUS DOT
+========================================================= */
+
+.status-badge .status-text::before {
+    content: "" !important;
+
+    display: inline-block !important;
+
+    width: 8px !important;
+    height: 8px !important;
+
+    min-width: 8px !important;
+    min-height: 8px !important;
+
+    margin-right: 7px !important;
+
+    border-radius: 50% !important;
+
+    flex: 0 0 8px !important;
+}
+
+
+/* =========================================================
+   ACTIVE
+========================================================= */
+
+.status-active {
+    background: #e5f8ee !important;
+
+    border-color: #b8e7cb !important;
+
+    color: #087443 !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.status-active .status-text::before {
+    background: #159957 !important;
+
+    box-shadow:
+        0 0 0 2px rgba(21, 153, 87, 0.08);
+}
+
+
+/* =========================================================
+   INACTIVE
+========================================================= */
+
+.status-inactive {
+    background: #fff4e8 !important;
+
+    border-color: #f4d3ad !important;
+
+    color: #c45a12 !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.status-inactive .status-text::before {
+    background: #ed7d18 !important;
+
+    box-shadow:
+        0 0 0 2px rgba(237, 125, 24, 0.08);
+}
+
+
+/* =========================================================
+   TERMINATED
+========================================================= */
+
+.status-terminated {
+    background: #ffebee !important;
+
+    border-color: #f1bbc3 !important;
+
+    color: #bd2635 !important;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.status-terminated .status-text::before {
+    background: #dc3545 !important;
+
+    box-shadow:
+        0 0 0 2px rgba(220, 53, 69, 0.08);
+}
+
+
+/* =========================================================
+   UNKNOWN STATUS
+========================================================= */
+
+.status-unknown {
+    background: #f3f6f9 !important;
+
+    border-color: #d7e0e8 !important;
+
+    color: #68798b !important;
+}
+
+.status-unknown .status-text::before {
+    background: #94a3b8 !important;
+}
+
+
+/* =========================================================
+   ACTION CELL
+========================================================= */
+
+.employee-action-wrapper {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+}
+
+
+/* =========================================================
+   ACTION BUTTON
+========================================================= */
+
+.status-action-button {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 3px;
+
+    width: 36px;
+    height: 36px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    box-sizing: border-box;
+
+    border: 1px solid #cbdced;
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 2px 6px rgba(30, 64, 175, 0.04);
+
+    transition:
+        background 0.18s ease,
+        border-color 0.18s ease,
+        box-shadow 0.18s ease,
+        transform 0.18s ease;
+}
+
+.status-action-button:hover {
+    background: #eef6ff;
+
+    border-color: #93c5fd;
+
+    box-shadow:
+        0 5px 13px rgba(37, 99, 235, 0.12);
+
+    transform: translateY(-1px);
+}
+
+.status-action-button:active {
+    transform: translateY(0);
+}
+
+.status-action-button:focus-visible {
+    outline: 0;
+
+    border-color: #60a5fa;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+/* =========================================================
+   ACTION DOTS
+========================================================= */
+
+.status-action-button span {
+    display: block;
+
+    width: 4px;
+    height: 4px;
+
+    margin: 0;
+
+    border-radius: 50%;
+
+    background: #557392;
+}
+
+
+/* =========================================================
+   GLOBAL ACTION MENU
+========================================================= */
+
+.employee-action-menu {
+    position: fixed !important;
+
+    z-index: 2147483647 !important;
+
+    width: 210px;
+    min-width: 210px;
+
+    padding: 8px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d7e4f2;
+
+    border-radius: 13px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 20px 45px rgba(15, 23, 42, 0.15),
+        0 5px 16px rgba(37, 99, 235, 0.08);
+
+    animation:
+        employeeActionMenuIn 0.14s ease-out;
+}
+
+@keyframes employeeActionMenuIn {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-4px)
+            scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================================
+   ACTION TITLE
+========================================================= */
+
+.employee-action-title {
+    padding: 9px 11px 10px;
+
+    margin-bottom: 4px;
+
+    color: #173765;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    border-bottom: 1px solid #e5edf7;
+}
+
+
+/* =========================================================
+   ACTION MENU BUTTONS
+========================================================= */
+
+.employee-action-menu button {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    width: 100%;
+    min-height: 38px;
+
+    padding: 8px 10px;
+
+    box-sizing: border-box;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background: transparent;
+
+    text-align: left;
+
+    font-family: inherit;
+
+    font-size: 12px;
+    font-weight: 650;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        transform 0.15s ease;
+}
+
+.employee-action-menu button:hover {
+    transform: translateX(2px);
+}
+
+
+/* =========================================================
+   ACTION DOTS
+========================================================= */
+
+.action-status-dot,
+.action-edit-dot {
+    display: block;
+
+    width: 7px;
+    height: 7px;
+
+    flex: 0 0 7px;
+
+    border-radius: 50%;
+}
+
+
+/* =========================================================
+   ACTIVE ACTION
+========================================================= */
+
+.employee-action-menu .action-active {
+    color: #15803d;
+}
+
+.employee-action-menu .action-active:hover {
+    background: #ecfdf5;
+}
+
+.employee-action-menu .action-active .action-status-dot {
+    background: #22c55e;
+}
+
+
+/* =========================================================
+   INACTIVE ACTION
+========================================================= */
+
+.employee-action-menu .action-inactive {
+    color: #c2410c;
+}
+
+.employee-action-menu .action-inactive:hover {
+    background: #fff7ed;
+}
+
+.employee-action-menu .action-inactive .action-status-dot {
+    background: #f97316;
+}
+
+
+/* =========================================================
+   TERMINATED ACTION
+========================================================= */
+
+.employee-action-menu .action-terminated {
+    color: #dc2626;
+}
+
+.employee-action-menu .action-terminated:hover {
+    background: #fef2f2;
+}
+
+.employee-action-menu .action-terminated .action-status-dot {
+    background: #ef4444;
+}
+
+
+/* =========================================================
+   EDIT ACTION
+========================================================= */
+
+.employee-action-menu .action-edit {
+    margin-top: 4px;
+
+    padding-top: 10px;
+
+    border-top: 1px solid #e5edf7;
+
+    color: #2563eb;
+}
+
+.employee-action-menu .action-edit:hover {
+    background: #eff6ff;
+}
+
+.employee-action-menu .action-edit .action-edit-dot {
+    background: #2563eb;
+}
+
+
+/* =========================================================
+   EMPTY / LOADING
+========================================================= */
+
+.employee-table-state {
+    height: 180px !important;
+
+    padding: 20px !important;
+
+    box-sizing: border-box;
+
+    text-align: center !important;
+
+    color: #8299b4 !important;
+
+    font-size: 13px !important;
+
+    background: #ffffff !important;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.employee-table-footer {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    min-height: 58px;
+
+    padding: 0 20px;
+
+    box-sizing: border-box;
+
+    border-top: 1px solid #dfe8f2;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f9fbfe 0%,
+            #f3f7fc 100%
+        );
+}
+
+.employee-records-info,
+.employee-record-info {
+    color: #7188a5;
+
+    font-size: 11px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   PAGINATION
+========================================================= */
+
+.employee-pagination {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+.employee-pagination select {
+    height: 32px;
+
+    padding: 0 8px;
+
+    border: 1px solid #cbdced;
+
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: #405a7e;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+.employee-pagination select:focus {
+    border-color: #60a5fa;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.07);
+}
+
+.employee-pagination button {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    padding: 0;
+
+    border: 1px solid #cbdced;
+
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: #405a7e;
+
+    font-family: inherit;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        border-color 0.15s ease,
+        color 0.15s ease,
+        transform 0.15s ease;
+}
+
+.employee-pagination button:hover:not(:disabled) {
+    background: #eff6ff;
+
+    border-color: #93c5fd;
+
+    color: #2563eb;
+
+    transform: translateY(-1px);
+}
+
+.employee-pagination button:disabled {
+    opacity: 0.4;
+
+    cursor: not-allowed;
+}
+
+.employee-pagination span {
+    min-width: 42px;
+
+    color: #58708f;
+
+    font-size: 11px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .employee-table-toolbar {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .employee-table-tools {
+        width: 100%;
+
+        justify-content: flex-start;
+
+        flex-wrap: wrap;
+    }
+
+    .employee-search {
+        width: 230px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .employee-table-section {
+        margin-top: 18px;
+
+        border-radius: 14px;
+    }
+
+    .employee-table-toolbar {
+        padding: 15px;
+    }
+
+    .employee-table-title {
+        width: 100%;
+
+        justify-content: space-between;
+    }
+
+    .employee-table-title h2 {
+        font-size: 16px;
+    }
+
+    .employee-table-tools {
+        width: 100%;
+
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+    .employee-search {
+        width: 100%;
+    }
+
+    .employee-filter,
+    .employee-tool-button,
+    .employee-tool-primary {
+        width: 100%;
+    }
+
+    .employee-table-container table {
+        min-width: 1275px;
+    }
+
+    .employee-table-container th {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .employee-table-container td {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .employee-table-footer {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        padding: 14px 15px;
+    }
+
+    .employee-records-info,
+    .employee-record-info {
+        white-space: normal;
+    }
+
+    .employee-pagination {
+        width: 100%;
+
+        justify-content: flex-end;
+    }
+
+    .employee-action-menu {
+        width: 195px;
+        min-width: 195px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .employee-table-title {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 7px;
+    }
+
+    .employee-pagination {
+        justify-content: space-between;
+    }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .employee-table-container tbody tr,
+    .employee-search,
+    .employee-tool-button,
+    .employee-tool-primary,
+    .status-action-button,
+    .employee-action-menu,
+    .employee-action-menu button,
+    .employee-pagination button {
+        transition: none;
+
+        animation: none;
+    }
+}
+
+/* =========================================================
+   SHIFT CELL — REMOVE ELLIPSIS
+========================================================= */
+
+.employee-table-container td:nth-child(4) {
+    overflow: visible !important;
+
+    text-overflow: clip !important;
+
+    white-space: nowrap !important;
+
+    text-align: center !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* Keep shift capsule fully visible */
+.employee-table-container td:nth-child(4)
+.employee-shift-badge {
+    max-width: 105px;
+
+    overflow: visible !important;
+
+    text-overflow: clip !important;
+}

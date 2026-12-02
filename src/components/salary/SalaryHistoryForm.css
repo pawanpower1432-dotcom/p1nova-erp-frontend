@@ -1,0 +1,638 @@
+/* =========================================================
+   P1NOVA ERP
+   SALARY HISTORY FORM
+   PROFESSIONAL MULTI-COLOR THEME
+   ========================================================= */
+
+
+/* =========================================================
+   FORM CARD
+   ========================================================= */
+
+.salary-form-card {
+  position: relative;
+
+  width: 100%;
+
+  margin-bottom: 24px;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 12px 30px rgba(30, 64, 175, 0.08),
+    0 3px 8px rgba(15, 23, 42, 0.04);
+}
+
+
+/* =========================================================
+   TOP MULTI-COLOR ACCENT
+   ========================================================= */
+
+.salary-form-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 4px;
+
+  background: linear-gradient(
+    90deg,
+    #2563eb 0%,
+    #4f46e5 35%,
+    #7c3aed 65%,
+    #059669 100%
+  );
+}
+
+
+/* =========================================================
+   FORM HEADER
+   ========================================================= */
+
+.salary-form-card .form-header {
+  min-height: 88px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 22px 26px;
+
+  box-sizing: border-box;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #f8fbff 100%
+  );
+
+  border-bottom: 1px solid #e8edf4;
+}
+
+
+.salary-form-card .form-header h2 {
+  margin: 0;
+
+  color: #172b4d;
+
+  font-size: 21px;
+
+  font-weight: 800;
+
+  letter-spacing: -0.3px;
+}
+
+
+/* Small blue icon beside title */
+
+.salary-form-card .form-header h2::before {
+  content: "₹";
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+
+  margin-right: 10px;
+
+  vertical-align: -8px;
+
+  border-radius: 10px;
+
+  background: #eff6ff;
+
+  border: 1px solid #dbeafe;
+
+  color: #2563eb;
+
+  font-size: 16px;
+
+  font-weight: 800;
+}
+
+
+.salary-form-card .form-header p {
+  margin: 5px 0 0 44px;
+
+  color: #7b8798;
+
+  font-size: 13px;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+   ========================================================= */
+
+.salary-form-card .close-button {
+  width: 36px;
+  height: 36px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 9px;
+
+  background: #f8fafc;
+
+  color: #64748b;
+
+  font-size: 22px;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+.salary-form-card .close-button:hover {
+  background: #fff1f2;
+
+  color: #dc2626;
+
+  border-color: #fecdd3;
+
+  transform: rotate(3deg);
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.salary-form-card form {
+  padding: 26px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   FORM GRID
+   ========================================================= */
+
+.salary-form-card .form-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 20px;
+}
+
+
+/* =========================================================
+   FORM GROUP
+   ========================================================= */
+
+.salary-form-card .form-group {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+  min-width: 0;
+}
+
+
+.salary-form-card .form-group label {
+  color: #344054;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.1px;
+}
+
+
+/* Required indicator if later added */
+
+.salary-form-card .form-group label span {
+  color: #dc2626;
+}
+
+
+/* =========================================================
+   COMMON INPUT STYLE
+   ========================================================= */
+
+.salary-form-card input,
+.salary-form-card select {
+  width: 100%;
+
+  height: 46px;
+
+  padding: 0 13px;
+
+  box-sizing: border-box;
+
+  outline: none;
+
+  border-radius: 9px;
+
+  border: 1px solid #dce3ec;
+
+  background: #ffffff;
+
+  color: #273449;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  font-weight: 500;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+/* =========================================================
+   EMPLOYEE — BLUE
+   ========================================================= */
+
+.salary-form-card
+.form-group:nth-child(1)
+select {
+  background: #f8fbff;
+
+  border-color: #cfe0fb;
+}
+
+
+.salary-form-card
+.form-group:nth-child(1)
+select:focus {
+  background: #ffffff;
+
+  border-color: #5b8def;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+
+/* =========================================================
+   MONTHLY SALARY — GREEN
+   ========================================================= */
+
+.salary-form-card
+.form-group:nth-child(2)
+input {
+  background: #f7fdf9;
+
+  border-color: #c9ead9;
+}
+
+
+.salary-form-card
+.form-group:nth-child(2)
+input:focus {
+  background: #ffffff;
+
+  border-color: #34a77a;
+
+  box-shadow:
+    0 0 0 3px rgba(5, 150, 105, 0.10);
+}
+
+
+/* =========================================================
+   EFFECTIVE FROM — VIOLET
+   ========================================================= */
+
+.salary-form-card
+.form-group:nth-child(3)
+input {
+  background: #faf9ff;
+
+  border-color: #ddd6fe;
+}
+
+
+.salary-form-card
+.form-group:nth-child(3)
+input:focus {
+  background: #ffffff;
+
+  border-color: #8b5cf6;
+
+  box-shadow:
+    0 0 0 3px rgba(124, 58, 237, 0.10);
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+   ========================================================= */
+
+.salary-form-card input::placeholder {
+  color: #98a2b3;
+
+  font-weight: 450;
+}
+
+
+/* =========================================================
+   DISABLED FIELDS
+   ========================================================= */
+
+.salary-form-card input:disabled,
+.salary-form-card select:disabled {
+  background: #f3f5f8;
+
+  color: #7b8798;
+
+  border-color: #e2e8f0;
+
+  cursor: not-allowed;
+
+  opacity: 0.85;
+}
+
+
+/* =========================================================
+   SELECT ARROW
+   ========================================================= */
+
+.salary-form-card select {
+  cursor: pointer;
+}
+
+
+.salary-form-card select:disabled {
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+   ========================================================= */
+
+.salary-form-card .form-actions {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 11px;
+
+  margin-top: 26px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #edf1f5;
+}
+
+
+/* =========================================================
+   CANCEL BUTTON
+   ========================================================= */
+
+.salary-form-card .secondary-button {
+  min-width: 105px;
+
+  height: 42px;
+
+  padding: 0 18px;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  border: 1px solid #cbd5e1;
+
+  color: #475569;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+}
+
+
+.salary-form-card .secondary-button:hover {
+  background: #f8fafc;
+
+  border-color: #94a3b8;
+
+  color: #1e293b;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   SAVE / UPDATE BUTTON
+   ========================================================= */
+
+.salary-form-card .primary-button {
+  min-width: 125px;
+
+  height: 42px;
+
+  padding: 0 19px;
+
+  border: 0;
+
+  border-radius: 9px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb 0%,
+    #4f46e5 100%
+  );
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  font-weight: 750;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 6px 15px rgba(37, 99, 235, 0.18);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+
+.salary-form-card .primary-button:hover {
+  transform: translateY(-1px);
+
+  filter: brightness(1.03);
+
+  box-shadow:
+    0 9px 20px rgba(37, 99, 235, 0.24);
+}
+
+
+.salary-form-card .primary-button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   FOCUS ACCESSIBILITY
+   ========================================================= */
+
+.salary-form-card
+input:focus-visible,
+.salary-form-card
+select:focus-visible,
+.salary-form-card
+button:focus-visible {
+  outline: none;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 900px
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .salary-form-card .form-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 650px
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+  .salary-form-card .form-header {
+    padding: 20px;
+  }
+
+  .salary-form-card form {
+    padding: 20px;
+  }
+
+  .salary-form-card .form-grid {
+    grid-template-columns: 1fr;
+
+    gap: 17px;
+  }
+
+  .salary-form-card .form-header h2 {
+    font-size: 19px;
+  }
+
+  .salary-form-card .form-header p {
+    margin-left: 0;
+
+    font-size: 12px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .salary-form-card {
+    border-radius: 13px;
+  }
+
+  .salary-form-card .form-header {
+    min-height: 78px;
+
+    padding: 17px;
+  }
+
+  .salary-form-card form {
+    padding: 17px;
+  }
+
+  .salary-form-card .form-header h2 {
+    font-size: 18px;
+  }
+
+  .salary-form-card .form-header h2::before {
+    width: 30px;
+    height: 30px;
+
+    margin-right: 7px;
+
+    font-size: 14px;
+
+    vertical-align: -7px;
+  }
+
+  .salary-form-card .close-button {
+    width: 33px;
+    height: 33px;
+  }
+
+  .salary-form-card .form-actions {
+    flex-direction: column-reverse;
+
+    align-items: stretch;
+
+    margin-top: 22px;
+  }
+
+  .salary-form-card .secondary-button,
+  .salary-form-card .primary-button {
+    width: 100%;
+  }
+
+}

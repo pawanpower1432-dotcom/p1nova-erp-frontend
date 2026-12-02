@@ -1,0 +1,1458 @@
+/* =========================================================
+   P1NOVA ERP
+   HOLIDAY MANAGEMENT
+   PROFESSIONAL MULTI-COLOR THEME
+   ========================================================= */
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.holiday-page {
+  width: 100%;
+  min-height: 100%;
+  box-sizing: border-box;
+
+  padding: 28px 30px 36px;
+
+  background: linear-gradient(
+    135deg,
+    #f4f9ff 0%,
+    #f8f9ff 48%,
+    #f5fcfa 100%
+  );
+
+  color: #172b4d;
+
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.holiday-page-header {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+  margin-bottom: 24px;
+
+  box-sizing: border-box;
+}
+
+
+/* ---------- TITLE ---------- */
+
+.holiday-title-section {
+  position: relative;
+
+  flex: 1;
+  min-width: 0;
+
+  padding-left: 0;
+}
+
+
+/* Calendar icon beside heading */
+.holiday-title-section::before {
+  content: "▣";
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  margin-right: 12px;
+
+  vertical-align: -7px;
+
+  border-radius: 11px;
+
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #e0e7ff
+  );
+
+  color: #2563eb;
+
+  font-size: 21px;
+  font-weight: 800;
+
+  border: 1px solid #c7dcff;
+
+  box-shadow:
+    0 5px 14px rgba(37, 99, 235, 0.10);
+}
+
+
+.holiday-title-section h1 {
+  margin: 0;
+
+  display: inline;
+
+  color: #16233f;
+
+  font-size: 28px;
+  line-height: 1.25;
+
+  font-weight: 800;
+
+  letter-spacing: -0.6px;
+}
+
+
+.holiday-title-section p {
+  margin: 7px 0 0;
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  color: #667085;
+
+  font-weight: 450;
+}
+
+
+/* =========================================================
+   ADD HOLIDAY BUTTON
+   ========================================================= */
+
+.holiday-add-button {
+  flex-shrink: 0;
+
+  min-width: 160px;
+  height: 46px;
+
+  padding: 0 21px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #1677e8 0%,
+    #2563eb 52%,
+    #4f46e5 100%
+  );
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 750;
+
+  letter-spacing: 0.1px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(37, 99, 235, 0.20),
+    0 3px 7px rgba(79, 70, 229, 0.10);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+
+.holiday-add-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+
+  filter: brightness(1.02);
+
+  box-shadow:
+    0 12px 27px rgba(37, 99, 235, 0.27),
+    0 4px 10px rgba(79, 70, 229, 0.14);
+}
+
+
+.holiday-add-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+.holiday-add-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.holiday-error {
+  width: 100%;
+
+  display: flex;
+  align-items: flex-start;
+
+  gap: 12px;
+
+  margin-bottom: 18px;
+  padding: 14px 16px;
+
+  box-sizing: border-box;
+
+  background: #fff5f5;
+
+  border: 1px solid #fecaca;
+  border-radius: 11px;
+
+  color: #991b1b;
+}
+
+
+.holiday-error .holiday-message-icon {
+  width: 26px;
+  height: 26px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #fee2e2;
+
+  color: #dc2626;
+
+  font-size: 13px;
+  font-weight: 800;
+}
+
+
+.holiday-error strong {
+  display: block;
+
+  margin-bottom: 2px;
+
+  color: #991b1b;
+
+  font-size: 13px;
+  font-weight: 750;
+}
+
+
+.holiday-error p {
+  margin: 0;
+
+  color: #b42318;
+
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   SUCCESS MESSAGE
+   ========================================================= */
+
+.holiday-success {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  margin-bottom: 18px;
+  padding: 13px 16px;
+
+  box-sizing: border-box;
+
+  background: #f0fdf4;
+
+  border: 1px solid #bbf7d0;
+  border-radius: 11px;
+}
+
+
+.holiday-success .holiday-message-icon {
+  width: 26px;
+  height: 26px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #dcfce7;
+
+  color: #16a34a;
+
+  font-size: 13px;
+  font-weight: 800;
+}
+
+
+.holiday-success p {
+  margin: 0;
+
+  color: #166534;
+
+  font-size: 13px;
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+   ========================================================= */
+
+.holiday-summary-card {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 15px !important;
+
+  box-shadow:
+    0 7px 20px rgba(30, 64, 175, 0.06),
+    0 2px 6px rgba(15, 23, 42, 0.035) !important;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease !important;
+}
+
+
+.holiday-summary-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 26px rgba(30, 64, 175, 0.09),
+    0 3px 8px rgba(15, 23, 42, 0.04) !important;
+}
+
+
+/* ---------- TOTAL ---------- */
+
+.holiday-summary-card:nth-child(1) {
+  background: linear-gradient(
+    135deg,
+    #eff6ff 0%,
+    #ffffff 100%
+  ) !important;
+
+  border-color: #bfdbfe !important;
+}
+
+
+.holiday-summary-card:nth-child(1) .holiday-summary-label {
+  color: #2563eb !important;
+}
+
+
+.holiday-summary-card:nth-child(1) strong {
+  color: #172554 !important;
+}
+
+
+/* ---------- NATIONAL ---------- */
+
+.holiday-summary-card:nth-child(2) {
+  background: linear-gradient(
+    135deg,
+    #f5f3ff 0%,
+    #ffffff 100%
+  ) !important;
+
+  border-color: #ddd6fe !important;
+}
+
+
+.holiday-summary-card:nth-child(2) .holiday-summary-label {
+  color: #7c3aed !important;
+}
+
+
+.holiday-summary-card:nth-child(2) strong {
+  color: #312e81 !important;
+}
+
+
+/* ---------- FESTIVAL ---------- */
+
+.holiday-summary-card:nth-child(3) {
+  background: linear-gradient(
+    135deg,
+    #ecfdf5 0%,
+    #ffffff 100%
+  ) !important;
+
+  border-color: #a7f3d0 !important;
+}
+
+
+.holiday-summary-card:nth-child(3) .holiday-summary-label {
+  color: #059669 !important;
+}
+
+
+.holiday-summary-card:nth-child(3) strong {
+  color: #064e3b !important;
+}
+
+
+/* ---------- COMPANY ---------- */
+
+.holiday-summary-card:nth-child(4) {
+  background: linear-gradient(
+    135deg,
+    #fff7ed 0%,
+    #ffffff 100%
+  ) !important;
+
+  border-color: #fed7aa !important;
+}
+
+
+.holiday-summary-card:nth-child(4) .holiday-summary-label {
+  color: #ea580c !important;
+}
+
+
+.holiday-summary-card:nth-child(4) strong {
+  color: #7c2d12 !important;
+}
+
+
+/* =========================================================
+   HOLIDAY TABLE CARD
+   ========================================================= */
+
+.holiday-table-card {
+  width: 100%;
+
+  overflow: hidden;
+
+  margin-top: 2px;
+
+  background: rgba(255, 255, 255, 0.97) !important;
+
+  border: 1px solid #e3eaf3 !important;
+
+  border-radius: 16px !important;
+
+  box-shadow:
+    0 12px 32px rgba(30, 64, 175, 0.065),
+    0 2px 8px rgba(15, 23, 42, 0.035) !important;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.holiday-table-header {
+  min-height: 96px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 20px 28px;
+
+  box-sizing: border-box;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #fafdff 100%
+  ) !important;
+
+  border-bottom: 1px solid #e7ecf3 !important;
+}
+
+
+/* Holiday Calendar heading */
+
+.holiday-table-header h2 {
+  margin: 0;
+
+  color: #172b4d;
+
+  font-size: 23px;
+
+  font-weight: 800;
+
+  letter-spacing: -0.35px;
+}
+
+
+.holiday-table-header h2::before {
+  content: "▣";
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  margin-right: 11px;
+
+  vertical-align: -9px;
+
+  border-radius: 11px;
+
+  background: #eff6ff;
+
+  color: #1677e8;
+
+  border: 1px solid #dbeafe;
+
+  font-size: 19px;
+}
+
+
+.holiday-table-header p {
+  margin: 5px 0 0 49px;
+
+  color: #7b8798;
+
+  font-size: 13px;
+}
+
+
+/* ---------- COUNT ---------- */
+
+.holiday-table-count {
+  flex-shrink: 0;
+
+  padding: 10px 16px;
+
+  border-radius: 11px;
+
+  background: #eff6ff;
+
+  border: 1px solid #dbeafe;
+
+  color: #2563eb;
+
+  font-size: 13px;
+
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   FILTER BAR
+   ========================================================= */
+
+.holiday-filter-bar {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  padding: 18px 28px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #edf1f5;
+}
+
+
+.holiday-search-box {
+  flex: 1;
+
+  min-width: 260px;
+
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0 14px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #dce3ec;
+
+  border-radius: 10px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.holiday-search-box:focus-within {
+  border-color: #7c9ff5;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.09);
+}
+
+
+.holiday-search-icon {
+  flex-shrink: 0;
+
+  color: #64748b;
+
+  font-size: 22px;
+}
+
+
+.holiday-search-box input {
+  width: 100%;
+
+  border: 0;
+  outline: 0;
+
+  background: transparent;
+
+  color: #273449;
+
+  font-size: 13px;
+}
+
+
+.holiday-search-box input::placeholder {
+  color: #98a2b3;
+}
+
+
+/* ---------- TYPE FILTER ---------- */
+
+.holiday-type-filter {
+  width: 225px;
+
+  height: 46px;
+
+  padding: 0 14px;
+
+  border: 1px solid #dce3ec;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #273449;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  outline: none;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 2px 6px rgba(15, 23, 42, 0.025);
+}
+
+
+.holiday-type-filter:focus {
+  border-color: #7c9ff5;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.09);
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.holiday-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+
+.holiday-table {
+  width: 1350px;
+
+  min-width: 1350px;
+
+  table-layout: fixed;
+
+  border-collapse: collapse;
+
+  background: #ffffff;
+}
+
+
+/* Column widths */
+
+.holiday-table th:nth-child(1),
+.holiday-table td:nth-child(1) {
+  width: 80px;
+}
+
+
+.holiday-table th:nth-child(2),
+.holiday-table td:nth-child(2) {
+  width: 260px;
+}
+
+
+.holiday-table th:nth-child(3),
+.holiday-table td:nth-child(3) {
+  width: 180px;
+}
+
+
+.holiday-table th:nth-child(4),
+.holiday-table td:nth-child(4) {
+  width: 160px;
+}
+
+
+.holiday-table th:nth-child(5),
+.holiday-table td:nth-child(5) {
+  width: 390px;
+}
+
+
+.holiday-table th:nth-child(6),
+.holiday-table td:nth-child(6) {
+  width: 280px;
+}
+
+
+/* =========================================================
+   TABLE HEADER — WHITE BACKGROUND
+   MULTI-COLOR TEXT
+   ========================================================= */
+
+.holiday-table thead {
+  background: #ffffff;
+}
+
+
+.holiday-table thead th {
+  height: 58px;
+
+  padding: 0 14px;
+
+  background: #ffffff;
+
+  text-align: center;
+
+  font-size: 12px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.45px;
+
+  text-transform: uppercase;
+
+  border-bottom: 2px solid #e7edf4;
+}
+
+
+/* Holiday */
+
+.holiday-table thead th:nth-child(1) {
+  color: #2563eb;
+
+  border-bottom-color: #bfdbfe;
+}
+
+
+/* Date */
+
+.holiday-table thead th:nth-child(2) {
+  color: #7c3aed;
+
+  border-bottom-color: #ddd6fe;
+}
+
+
+/* Type */
+
+.holiday-table thead th:nth-child(3) {
+  color: #059669;
+
+  border-bottom-color: #a7f3d0;
+}
+
+
+/* Description */
+
+.holiday-table thead th:nth-child(4) {
+  color: #64748b;
+
+  border-bottom-color: #cbd5e1;
+}
+
+
+/* Actions */
+
+.holiday-table thead th:nth-child(5) {
+  color: #ea580c;
+
+  border-bottom-color: #fed7aa;
+}
+
+
+/* =========================================================
+   TABLE BODY
+   ========================================================= */
+
+.holiday-table tbody tr {
+  background: #ffffff;
+
+  transition:
+    background 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+
+.holiday-table tbody tr:hover {
+  background: #f8fbff;
+
+  box-shadow:
+    inset 4px 0 0 #2563eb;
+}
+
+
+.holiday-table tbody td {
+  height: 88px;
+
+  padding: 12px 14px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+  vertical-align: middle;
+
+  color: #344054;
+
+  font-size: 13px;
+
+  border-bottom: 1px solid #edf1f5;
+}
+
+
+/* =========================================================
+   HOLIDAY NAME CELL
+   ========================================================= */
+
+.holiday-name-cell {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  text-align: left;
+}
+
+
+.holiday-calendar-icon {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: linear-gradient(
+    135deg,
+    #eff6ff,
+    #eef2ff
+  );
+
+  border: 1px solid #dbe7ff;
+
+  color: #2563eb;
+
+  font-size: 20px;
+
+  box-shadow:
+    0 3px 8px rgba(37, 99, 235, 0.08);
+}
+
+
+.holiday-name-cell strong {
+  display: block;
+
+  color: #1d2939;
+
+  font-size: 14px;
+
+  font-weight: 750;
+}
+
+
+.holiday-name-cell small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================================
+   ID
+   ========================================================= */
+
+.holiday-record-id {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 48px;
+
+  padding: 6px 9px;
+
+  border-radius: 8px;
+
+  background: #eff6ff;
+
+  border: 1px solid #dbeafe;
+
+  color: #2563eb;
+
+  font-size: 12px;
+
+  font-weight: 750;
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.holiday-date {
+  color: #4f46e5;
+
+  font-weight: 650;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   TYPE BADGES
+   ========================================================= */
+
+.holiday-type-badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  min-width: 105px;
+
+  padding: 8px 13px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+
+  font-weight: 750;
+}
+
+
+.holiday-type-dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* National */
+
+.holiday-type-badge.national {
+  background: #eff6ff;
+
+  color: #1d4ed8;
+
+  border: 1px solid #bfdbfe;
+}
+
+
+/* Festival */
+
+.holiday-type-badge.festival {
+  background: #ecfdf5;
+
+  color: #047857;
+
+  border: 1px solid #a7f3d0;
+}
+
+
+/* Company */
+
+.holiday-type-badge.company {
+  background: #fff7ed;
+
+  color: #c2410c;
+
+  border: 1px solid #fed7aa;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.holiday-description {
+  display: block;
+
+  max-width: 360px;
+
+  margin: 0 auto;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+
+  color: #667085;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+   ========================================================= */
+
+.holiday-row-actions {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+}
+
+
+.holiday-edit-button,
+.holiday-delete-button {
+  min-width: 82px;
+
+  height: 38px;
+
+  padding: 0 14px;
+
+  border-radius: 9px;
+
+  font-size: 12px;
+
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+}
+
+
+/* ---------- EDIT ---------- */
+
+.holiday-edit-button {
+  background: #eff6ff;
+
+  color: #2563eb;
+
+  border: 1px solid #bfdbfe;
+}
+
+
+.holiday-edit-button:hover:not(:disabled) {
+  background: #2563eb;
+
+  color: #ffffff;
+
+  border-color: #2563eb;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 12px rgba(37, 99, 235, 0.20);
+}
+
+
+/* ---------- DELETE ---------- */
+
+.holiday-delete-button {
+  background: #fff1f2;
+
+  color: #dc2626;
+
+  border: 1px solid #fecdd3;
+}
+
+
+.holiday-delete-button:hover:not(:disabled) {
+  background: #dc2626;
+
+  color: #ffffff;
+
+  border-color: #dc2626;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 12px rgba(220, 38, 38, 0.20);
+}
+
+
+.holiday-edit-button:disabled,
+.holiday-delete-button:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.holiday-loading {
+  min-height: 230px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+}
+
+
+.holiday-spinner {
+  width: 34px;
+  height: 34px;
+
+  border: 3px solid #dbeafe;
+
+  border-top-color: #2563eb;
+
+  border-radius: 50%;
+
+  animation:
+    holiday-spin 0.8s linear infinite;
+}
+
+
+.holiday-loading p {
+  margin: 0;
+
+  color: #667085;
+
+  font-size: 13px;
+}
+
+
+@keyframes holiday-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.holiday-empty {
+  min-height: 280px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px;
+
+  text-align: center;
+}
+
+
+.holiday-empty-icon {
+  width: 64px;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 12px;
+
+  border-radius: 16px;
+
+  background: #eff6ff;
+
+  font-size: 30px;
+}
+
+
+.holiday-empty h3 {
+  margin: 0 0 6px;
+
+  color: #172b4d;
+
+  font-size: 17px;
+}
+
+
+.holiday-empty p {
+  margin: 0 0 18px;
+
+  color: #7b8798;
+
+  font-size: 13px;
+}
+
+
+.holiday-empty-button {
+  height: 40px;
+
+  padding: 0 17px;
+
+  border: 0;
+
+  border-radius: 9px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLE SCROLLBAR
+   ========================================================= */
+
+.holiday-table-wrapper::-webkit-scrollbar {
+  height: 9px;
+}
+
+
+.holiday-table-wrapper::-webkit-scrollbar-track {
+  background: #eef2f7;
+
+  border-radius: 10px;
+}
+
+
+.holiday-table-wrapper::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    90deg,
+    #94a3b8,
+    #64748b
+  );
+
+  border-radius: 10px;
+}
+
+
+.holiday-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 1100px
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .holiday-page {
+    padding: 24px 22px 32px;
+  }
+
+  .holiday-title-section h1 {
+    font-size: 26px;
+  }
+
+  .holiday-add-button {
+    min-width: 145px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 800px
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .holiday-page {
+    padding: 22px 18px 30px;
+  }
+
+  .holiday-page-header {
+    align-items: flex-start;
+  }
+
+  .holiday-title-section h1 {
+    font-size: 24px;
+  }
+
+  .holiday-title-section::before {
+    width: 34px;
+    height: 34px;
+
+    font-size: 18px;
+
+    margin-right: 9px;
+  }
+
+  .holiday-title-section p {
+    font-size: 13px;
+  }
+
+  .holiday-table-header {
+    padding: 18px 20px;
+  }
+
+  .holiday-filter-bar {
+    padding: 16px 20px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 650px
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+  .holiday-page-header {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 16px;
+  }
+
+  .holiday-add-button {
+    width: 100%;
+  }
+
+  .holiday-filter-bar {
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .holiday-search-box {
+    width: 100%;
+
+    min-width: 0;
+  }
+
+  .holiday-type-filter {
+    width: 100%;
+  }
+
+  .holiday-table-header {
+    align-items: flex-start;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .holiday-page {
+    padding: 18px 12px 24px;
+  }
+
+  .holiday-title-section h1 {
+    font-size: 22px;
+  }
+
+  .holiday-title-section p {
+    font-size: 12px;
+  }
+
+  .holiday-table-header h2 {
+    font-size: 20px;
+  }
+
+  .holiday-table-header p {
+    margin-left: 0;
+  }
+
+  .holiday-table-count {
+    padding: 8px 11px;
+
+    font-size: 12px;
+  }
+
+}

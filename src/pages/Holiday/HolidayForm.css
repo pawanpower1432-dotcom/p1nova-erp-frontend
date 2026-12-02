@@ -1,0 +1,785 @@
+/* =========================================================
+   P1NOVA ERP
+   HOLIDAY MANAGEMENT
+   ADD / EDIT HOLIDAY MODAL
+   PREMIUM MULTI-COLOR THEME
+   ========================================================= */
+
+
+/* =========================================================
+   MODAL OVERLAY
+   ========================================================= */
+
+.holiday-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  background: rgba(15, 23, 42, 0.42);
+
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.holiday-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 620px;
+  max-height: calc(100vh - 48px);
+
+  overflow-y: auto;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #dfe6ef;
+  border-radius: 18px;
+
+  box-shadow:
+    0 20px 45px rgba(15, 23, 42, 0.16),
+    0 6px 16px rgba(15, 23, 42, 0.08);
+
+  animation: holidayModalOpen 0.22s ease-out;
+}
+
+
+/* =========================================================
+   MODAL OPEN ANIMATION
+   ========================================================= */
+
+@keyframes holidayModalOpen {
+
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+}
+
+
+/* =========================================================
+   MODAL TOP ACCENT
+   ========================================================= */
+
+.holiday-modal::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 4px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb 0%,
+      #7c3aed 35%,
+      #059669 68%,
+      #ea580c 100%
+    );
+
+  border-radius: 18px 18px 0 0;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+   ========================================================= */
+
+.holiday-modal-header {
+  min-height: 94px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 25px 26px 20px;
+
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fbff,
+      #faf9ff,
+      #f8fcfb
+    );
+
+  border-bottom: 1px solid #e7edf4;
+}
+
+
+/* =========================================================
+   HEADER TITLE
+   ========================================================= */
+
+.holiday-modal-header h2 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 21px;
+  font-weight: 800;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.25px;
+}
+
+.holiday-modal-header h2::before {
+  content: "✦";
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  margin-right: 10px;
+
+  color: #2563eb;
+
+  background: #eff6ff;
+
+  border: 1px solid #dbeafe;
+  border-radius: 9px;
+
+  font-size: 15px;
+
+  vertical-align: -5px;
+}
+
+
+/* =========================================================
+   HEADER DESCRIPTION
+   ========================================================= */
+
+.holiday-modal-header p {
+  margin: 6px 0 0;
+
+  color: #718096;
+
+  font-size: 13px;
+  font-weight: 400;
+
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+   ========================================================= */
+
+.holiday-modal-close {
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #64748b;
+
+  background: #ffffff;
+
+  border: 1px solid #d7e0eb;
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: 400;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    color 0.18s ease,
+    background 0.18s ease,
+    border-color 0.18s ease,
+    transform 0.15s ease;
+}
+
+.holiday-modal-close:hover:not(:disabled) {
+  color: #dc2626;
+
+  background: #fff1f2;
+
+  border-color: #fda4af;
+
+  transform: rotate(3deg);
+}
+
+.holiday-modal-close:active:not(:disabled) {
+  transform: scale(0.94);
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.holiday-form {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 20px 22px;
+
+  padding: 24px 26px 26px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   FORM ERROR
+   ========================================================= */
+
+.holiday-form-error {
+  grid-column: 1 / -1;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 44px;
+
+  padding: 10px 13px;
+
+  box-sizing: border-box;
+
+  color: #be123c;
+
+  background:
+    linear-gradient(
+      100deg,
+      #fff1f2,
+      #fff8f8
+    );
+
+  border: 1px solid #fecdd3;
+  border-left: 4px solid #e11d48;
+
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   FORM FIELD
+   ========================================================= */
+
+.holiday-form-field {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+/* =========================================================
+   DESCRIPTION FULL WIDTH
+   ========================================================= */
+
+.holiday-form-field:nth-of-type(4) {
+  grid-column: 1 / -1;
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.holiday-form-field label {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  color: #344054;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  line-height: 1.4;
+}
+
+
+/* Required star */
+
+.holiday-form-field label > span:not(.optional-label) {
+  color: #e11d48;
+
+  font-size: 13px;
+}
+
+
+/* Optional */
+
+.holiday-form-field .optional-label {
+  margin-left: 4px;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   INPUT / SELECT / TEXTAREA
+   ========================================================= */
+
+.holiday-form-field input,
+.holiday-form-field select,
+.holiday-form-field textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  color: #344054;
+
+  background: #fbfdff;
+
+  border: 1px solid #d5deea;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* =========================================================
+   INPUT / SELECT
+   ========================================================= */
+
+.holiday-form-field input,
+.holiday-form-field select {
+  height: 47px;
+
+  padding: 0 13px;
+}
+
+
+/* =========================================================
+   INDIVIDUAL FIELD TINTS
+   ========================================================= */
+
+.holiday-form-field:nth-of-type(1) input {
+  background: #f8fbff;
+}
+
+.holiday-form-field:nth-of-type(2) input {
+  background: #f8faff;
+}
+
+.holiday-form-field:nth-of-type(3) select {
+  background: #faf8ff;
+}
+
+.holiday-form-field:nth-of-type(4) textarea {
+  background: #fffaf7;
+}
+
+
+/* =========================================================
+   HOVER
+   ========================================================= */
+
+.holiday-form-field:nth-of-type(1) input:hover:not(:disabled) {
+  border-color: #93c5fd;
+}
+
+.holiday-form-field:nth-of-type(2) input:hover:not(:disabled) {
+  border-color: #a5b4fc;
+}
+
+.holiday-form-field:nth-of-type(3) select:hover:not(:disabled) {
+  border-color: #c4b5fd;
+}
+
+.holiday-form-field:nth-of-type(4) textarea:hover:not(:disabled) {
+  border-color: #fdba74;
+}
+
+
+/* =========================================================
+   FOCUS
+   ========================================================= */
+
+.holiday-form-field input:focus,
+.holiday-form-field select:focus,
+.holiday-form-field textarea:focus {
+  outline: none;
+
+  background: #ffffff;
+
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.09);
+}
+
+
+/* =========================================================
+   TEXTAREA
+   ========================================================= */
+
+.holiday-form-field textarea {
+  min-height: 108px;
+
+  padding: 12px 13px;
+
+  resize: vertical;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+   ========================================================= */
+
+.holiday-form-field input::placeholder,
+.holiday-form-field textarea::placeholder {
+  color: #98a2b3;
+}
+
+
+/* =========================================================
+   DESCRIPTION COUNTER
+   ========================================================= */
+
+.holiday-form-field small {
+  align-self: flex-end;
+
+  margin-top: -2px;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   DISABLED
+   ========================================================= */
+
+.holiday-form-field input:disabled,
+.holiday-form-field select:disabled,
+.holiday-form-field textarea:disabled {
+  color: #98a2b3;
+
+  background: #f8fafc;
+
+  cursor: not-allowed;
+
+  opacity: 0.8;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+   ========================================================= */
+
+.holiday-form-actions {
+  grid-column: 1 / -1;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  padding-top: 6px;
+
+  border-top: 1px solid #edf1f5;
+}
+
+
+/* =========================================================
+   COMMON BUTTON
+   ========================================================= */
+
+.holiday-form-actions button {
+  min-width: 120px;
+  height: 43px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 17px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.15s ease;
+}
+
+
+/* =========================================================
+   CANCEL
+   ========================================================= */
+
+.holiday-cancel-button {
+  color: #475569;
+
+  background: #ffffff;
+
+  border: 1px solid #cbd5e1;
+}
+
+.holiday-cancel-button:hover:not(:disabled) {
+  color: #334155;
+
+  background: #f8fafc;
+
+  border-color: #94a3b8;
+
+  box-shadow:
+    0 4px 10px rgba(71, 85, 105, 0.08);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   CREATE / UPDATE
+   ========================================================= */
+
+.holiday-submit-button {
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #4f46e5
+    );
+
+  border: 1px solid #4f46e5;
+
+  box-shadow:
+    0 5px 13px rgba(79, 70, 229, 0.20);
+}
+
+.holiday-submit-button:hover:not(:disabled) {
+  background:
+    linear-gradient(
+      135deg,
+      #1d4ed8,
+      #4338ca
+    );
+
+  box-shadow:
+    0 7px 17px rgba(79, 70, 229, 0.26);
+
+  transform: translateY(-1px);
+}
+
+.holiday-submit-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   DISABLED BUTTONS
+   ========================================================= */
+
+.holiday-form-actions button:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   FOCUS VISIBLE
+   ========================================================= */
+
+.holiday-modal-close:focus-visible,
+.holiday-form-actions button:focus-visible {
+  outline: 2px solid rgba(37, 99, 235, 0.35);
+
+  outline-offset: 2px;
+}
+
+
+/* =========================================================
+   MODAL SCROLLBAR
+   ========================================================= */
+
+.holiday-modal::-webkit-scrollbar {
+  width: 7px;
+}
+
+.holiday-modal::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+.holiday-modal::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+
+  border-radius: 10px;
+}
+
+.holiday-modal::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+/* =========================================================
+   RESPONSIVE — 650px
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+  .holiday-modal-overlay {
+    padding: 16px;
+  }
+
+  .holiday-modal {
+    max-height: calc(100vh - 32px);
+
+    border-radius: 15px;
+  }
+
+  .holiday-modal-header {
+    padding: 21px 20px 18px;
+  }
+
+  .holiday-form {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+
+    padding: 20px;
+  }
+
+  .holiday-form-field:nth-of-type(4) {
+    grid-column: auto;
+  }
+
+  .holiday-form-actions {
+    grid-column: auto;
+
+    flex-direction: column-reverse;
+
+    align-items: stretch;
+  }
+
+  .holiday-form-actions button {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE — 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .holiday-modal-overlay {
+    padding: 10px;
+  }
+
+  .holiday-modal {
+    max-height: calc(100vh - 20px);
+
+    border-radius: 13px;
+  }
+
+  .holiday-modal-header {
+    min-height: 82px;
+
+    padding: 18px 16px;
+  }
+
+  .holiday-modal-header h2 {
+    font-size: 18px;
+  }
+
+  .holiday-modal-header h2::before {
+    width: 28px;
+    height: 28px;
+
+    margin-right: 7px;
+
+    font-size: 13px;
+  }
+
+  .holiday-modal-header p {
+    font-size: 11px;
+  }
+
+  .holiday-modal-close {
+    width: 34px;
+    height: 34px;
+
+    font-size: 21px;
+  }
+
+  .holiday-form {
+    padding: 17px 16px 19px;
+  }
+
+}
